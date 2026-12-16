@@ -1,0 +1,201 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+:root {
+  --font-scale: 1;
+  --bg: #f2f2f7;
+  --surface: #ffffff;
+  --surface-2: #f2f2f7;
+  --ink: #1c1c1e;
+  --ink-2: #48484a;
+  --hairline: #c6c6c8;
+  --accent: #2e7d4f;
+  --accent-press: #256641;
+  --accent-soft: #e3f2e8;
+  --on-accent: #ffffff;
+  --ok: #1f7a3e;
+  --ok-soft: #e2f4e7;
+  --bad: #b3261e;
+  --bad-soft: #fbe7e5;
+  --warn: #7a4f00;
+  --warn-soft: #fff3d6;
+  /* impact areas */
+  --i-decarb: #c2412d;
+  --i-qol: #6b3f7a;
+  --i-eco: #4f7a22;
+  /* credit categories (one palette for every diagram) */
+  --c-process: #2e7d4f;
+  --c-ip: #8e3b46;
+  --c-lt: #b45f14;
+  --c-ss: #4f7a22;
+  --c-we: #1a6873;
+  --c-ea: #c2412d;
+  --c-mr: #7a5230;
+  --c-eq: #6b3f7a;
+  --c-pr: #52627f;
+  /* certification levels */
+  --lvl-none: #c7c7cc;
+  --lvl-cert: #8fbf9f;
+  --lvl-silver: #a7aeb8;
+  --lvl-gold: #d4a72c;
+  --lvl-plat: #5e6a75;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --surface-2: #2c2c2e;
+    --ink: #f2f2f7;
+    --ink-2: #d1d1d6;
+    --hairline: #48484a;
+    --accent: #5bc27e;
+    --accent-press: #74d092;
+    --accent-soft: #173322;
+    --on-accent: #06240f;
+    --ok: #6fd08f;
+    --ok-soft: #14301d;
+    --bad: #ff8a80;
+    --bad-soft: #3a1715;
+    --warn: #ffcc66;
+    --warn-soft: #3a2e10;
+    --i-decarb: #f2735c;
+    --i-qol: #c69bd6;
+    --i-eco: #9bc25a;
+    --c-process: #5bc27e;
+    --c-ip: #e07b88;
+    --c-lt: #f0954a;
+    --c-ss: #9bc25a;
+    --c-we: #4fb8c4;
+    --c-ea: #f2735c;
+    --c-mr: #c99a70;
+    --c-eq: #c69bd6;
+    --c-pr: #9aaacb;
+    --lvl-none: #48484a;
+    --lvl-cert: #4e8a62;
+    --lvl-silver: #8e96a0;
+    --lvl-gold: #c9a23a;
+    --lvl-plat: #a9b4bf;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #000000;
+  --surface: #1c1c1e;
+  --surface-2: #2c2c2e;
+  --ink: #f2f2f7;
+  --ink-2: #d1d1d6;
+  --hairline: #48484a;
+  --accent: #5bc27e;
+  --accent-press: #74d092;
+  --accent-soft: #173322;
+  --on-accent: #06240f;
+  --ok: #6fd08f;
+  --ok-soft: #14301d;
+  --bad: #ff8a80;
+  --bad-soft: #3a1715;
+  --warn: #ffcc66;
+  --warn-soft: #3a2e10;
+  --i-decarb: #f2735c;
+  --i-qol: #c69bd6;
+  --i-eco: #9bc25a;
+  --c-process: #5bc27e;
+  --c-ip: #e07b88;
+  --c-lt: #f0954a;
+  --c-ss: #9bc25a;
+  --c-we: #4fb8c4;
+  --c-ea: #f2735c;
+  --c-mr: #c99a70;
+  --c-eq: #c69bd6;
+  --c-pr: #9aaacb;
+  --lvl-none: #48484a;
+  --lvl-cert: #4e8a62;
+  --lvl-silver: #8e96a0;
+  --lvl-gold: #c9a23a;
+  --lvl-plat: #a9b4bf;
+  color-scheme: dark;
+}
+
+:root[data-text='large'] {
+  --font-scale: 1.12;
+}
+:root[data-text='larger'] {
+  --font-scale: 1.25;
+}
+
+html {
+  /* Base text is 17px (iOS body size), scaled by the text-size setting. */
+  font-size: calc(17px * var(--font-scale));
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.45;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+svg.diagram {
+  width: 100%;
+  height: auto;
+  display: block;
+  font-family: inherit;
+}
+
+/* Text sizes in rem so the setting scales everything. Nothing smaller than 0.88rem (15px). */
+.t-large-title {
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.t-title {
+  font-size: 1.3rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.t-headline {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.t-foot {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+.t-caps {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 12px);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

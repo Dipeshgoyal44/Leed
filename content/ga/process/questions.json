@@ -1,0 +1,2417 @@
+[
+  {
+    "id": "ga-proc-l01-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "recall",
+    "stem": "Which of these does LEED certify?",
+    "options": [
+      {
+        "text": "A building product that meets LEED standards",
+        "correct": false,
+        "why": "Wrong: LEED doesn't certify, endorse or promote products. Products can only help a project earn credits."
+      },
+      {
+        "text": "A company with a strong sustainability policy",
+        "correct": false,
+        "why": "Wrong: LEED doesn't certify companies."
+      },
+      {
+        "text": "A building project, such as a new office",
+        "correct": true,
+        "why": "Right: LEED certifies projects: buildings, interiors and existing buildings in operation."
+      },
+      {
+        "text": "A green building consultant",
+        "correct": false,
+        "why": "Wrong: people earn LEED credentials by passing a GBCI exam. That's credentialing, not project certification."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "recall",
+    "stem": "Which description of LEED is accurate?",
+    "options": [
+      {
+        "text": "A mandatory building code",
+        "correct": false,
+        "why": "Wrong: LEED is voluntary. Project teams choose to pursue it."
+      },
+      {
+        "text": "A voluntary, market-driven, consensus-based framework",
+        "correct": true,
+        "why": "Right: that is how USGBC describes LEED."
+      },
+      {
+        "text": "A product-labelling scheme for green materials",
+        "correct": false,
+        "why": "Wrong: LEED doesn't label or certify products."
+      },
+      {
+        "text": "A government regulation for public buildings",
+        "correct": false,
+        "why": "Wrong: LEED is a voluntary tool developed by USGBC, not a regulation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "application",
+    "stem": "A supplier says their insulation is \"LEED certified\" and will \"earn you a LEED credit\". What's the best response?",
+    "options": [
+      {
+        "text": "Specify it: a LEED-certified product earns the credit automatically",
+        "correct": false,
+        "why": "Wrong: there's no such thing as a LEED-certified product, and no product earns a credit by itself."
+      },
+      {
+        "text": "Ask for their LEED certificate number to upload",
+        "correct": false,
+        "why": "Wrong: products don't receive LEED certificates."
+      },
+      {
+        "text": "Explain LEED certifies projects, and ask for product data that could support your project's credits",
+        "correct": true,
+        "why": "Right: LEED certifies projects only. Product information can help a project document credits."
+      },
+      {
+        "text": "Use it only if you're aiming for Platinum",
+        "correct": false,
+        "why": "Wrong: Platinum has specific decarbonization requirements; nothing about certified products."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "recall",
+    "stem": "Your Green Associate exam is based on which LEED version?",
+    "options": [
+      {
+        "text": "LEED v4",
+        "correct": false,
+        "why": "Wrong: v4 is still open for project registration but isn't the basis of the current exam."
+      },
+      {
+        "text": "LEED v4.1",
+        "correct": false,
+        "why": "Wrong: v4.1 is still open for registration, but the exam tests v5."
+      },
+      {
+        "text": "LEED v5",
+        "correct": true,
+        "why": "Right: the handbook states the current exam is based on the LEED v5 rating system."
+      },
+      {
+        "text": "LEED v1.0",
+        "correct": false,
+        "why": "Wrong: v1.0 was the first version, launched in 1998."
+      }
+    ],
+    "sources": [
+      {
+        "id": "ga-handbook",
+        "where": "Exam version"
+      },
+      {
+        "id": "rs-selection",
+        "where": "Open rating systems"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "analysis",
+    "stem": "A team chooses an infill site beside a rail station, specifies low-carbon concrete and installs efficient heat pumps. In the diagram, which panel does the **site choice** belong to?",
+    "diagram": {
+      "id": "three-wheres",
+      "props": {
+        "lettered": true
+      }
+    },
+    "options": [
+      {
+        "text": "A: where we build",
+        "correct": true,
+        "why": "Right: site choice is about patterns of development, the \"where\"."
+      },
+      {
+        "text": "B: how we build",
+        "correct": false,
+        "why": "Wrong: \"how\" is construction and materials, like the low-carbon concrete."
+      },
+      {
+        "text": "C: how it runs",
+        "correct": false,
+        "why": "Wrong: operation over the building's life fits the heat pumps, not the site."
+      },
+      {
+        "text": "None: LEED doesn't consider location",
+        "correct": false,
+        "why": "Wrong: LEED includes a whole Location and Transportation category."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: The Case for Green Building"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "recall",
+    "stem": "In what year did USGBC launch the first version of LEED (LEED for New Construction v1.0)?",
+    "options": [
+      {
+        "text": "1998",
+        "correct": true,
+        "why": "Right: the Reference Guide gives 1998 for LEED NC v1.0."
+      },
+      {
+        "text": "2007",
+        "correct": false,
+        "why": "Wrong: that's around when GBCI was set up, not when LEED launched."
+      },
+      {
+        "text": "2015",
+        "correct": false,
+        "why": "Wrong: LEED NC v1.0 launched in 1998."
+      },
+      {
+        "text": "2025",
+        "correct": false,
+        "why": "Wrong: LEED NC v1.0 launched in 1998."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "level": "application",
+    "stem": "Which of these could be certified under a LEED v5 rating system?",
+    "options": [
+      {
+        "text": "A new brand of low-emitting paint",
+        "correct": false,
+        "why": "Wrong: products can't be LEED certified."
+      },
+      {
+        "text": "An architecture practice, as a business",
+        "correct": false,
+        "why": "Wrong: LEED doesn't certify companies."
+      },
+      {
+        "text": "A tenant's office fit-out on one floor",
+        "correct": true,
+        "why": "Right: interior fit-outs can be certified under LEED ID+C: Commercial Interiors."
+      },
+      {
+        "text": "A green cleaning contractor",
+        "correct": false,
+        "why": "Wrong: LEED doesn't certify services."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED; Getting Started: Rating System Selection"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "recall",
+    "stem": "Which organisation carries out the technical review of a LEED application?",
+    "options": [
+      {
+        "text": "USGBC",
+        "correct": false,
+        "why": "Wrong: USGBC develops LEED; it doesn't review applications."
+      },
+      {
+        "text": "GBCI",
+        "correct": true,
+        "why": "Right: GBCI independently verifies projects against LEED."
+      },
+      {
+        "text": "Prometric",
+        "correct": false,
+        "why": "Wrong: Prometric delivers GBCI's exams. It has no role in project review."
+      },
+      {
+        "text": "The project's own LEED AP",
+        "correct": false,
+        "why": "Wrong: a LEED AP is part of the project team; review must be independent."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: Benefits of Using LEED; LEED Certification Process"
+      },
+      {
+        "id": "cert-guide",
+        "where": "Review"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "recall",
+    "stem": "What is the final step before a new LEED version is adopted?",
+    "options": [
+      {
+        "text": "GBCI reviewers approve it",
+        "correct": false,
+        "why": "Wrong: GBCI verifies projects; it doesn't approve new rating systems."
+      },
+      {
+        "text": "A ratification vote by USGBC members",
+        "correct": true,
+        "why": "Right: after the Consensus Committees approve it, the version goes to USGBC members for a ratification vote."
+      },
+      {
+        "text": "A government agency adopts it",
+        "correct": false,
+        "why": "Wrong: LEED is voluntary and developed by USGBC, not by government."
+      },
+      {
+        "text": "Prometric publishes it",
+        "correct": false,
+        "why": "Wrong: Prometric only delivers exams."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "application",
+    "stem": "A colleague asks who administers the LEED Green Associate credential. What should you tell them?",
+    "options": [
+      {
+        "text": "Prometric",
+        "correct": false,
+        "why": "Wrong: Prometric delivers the exam, but the credential is administered by GBCI."
+      },
+      {
+        "text": "GBCI",
+        "correct": true,
+        "why": "Right: GBCI manages LEED professional credentialing, including the exam and credential maintenance."
+      },
+      {
+        "text": "The USGBC Board of Directors",
+        "correct": false,
+        "why": "Wrong: the Board reviews rating system changes; it doesn't run credentials."
+      },
+      {
+        "text": "Their local building authority",
+        "correct": false,
+        "why": "Wrong: LEED credentials have nothing to do with local authorities."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      },
+      {
+        "id": "ga-handbook",
+        "where": "Registering for your exam"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "recall",
+    "stem": "Which principles guide how LEED is developed, according to the Foundations of LEED?",
+    "options": [
+      {
+        "text": "Speed, simplicity and low cost",
+        "correct": false,
+        "why": "Wrong: these aren't the stated principles."
+      },
+      {
+        "text": "Transparency, openness and inclusiveness",
+        "correct": true,
+        "why": "Right: the Reference Guide names these three principles from the Foundations of LEED."
+      },
+      {
+        "text": "Confidentiality, expertise and independence",
+        "correct": false,
+        "why": "Wrong: development is open, not confidential."
+      },
+      {
+        "text": "Regulation, enforcement and penalties",
+        "correct": false,
+        "why": "Wrong: LEED is voluntary; it isn't enforced like a regulation."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED; History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "analysis",
+    "stem": "Why was GBCI set up as a body separate from USGBC?",
+    "options": [
+      {
+        "text": "So the organisation that checks projects is independent of the one that writes the rules",
+        "correct": true,
+        "why": "Right: GBCI was created to manage certification and credentialing independently, protecting quality and integrity."
+      },
+      {
+        "text": "So that credits can be written faster",
+        "correct": false,
+        "why": "Wrong: GBCI doesn't write credits."
+      },
+      {
+        "text": "Because USGBC is a government regulator",
+        "correct": false,
+        "why": "Wrong: USGBC isn't a regulator, and LEED is voluntary."
+      },
+      {
+        "text": "So that teams can choose which body reviews them",
+        "correct": false,
+        "why": "Wrong: GBCI carries out LEED reviews; teams don't pick a reviewer body."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      },
+      {
+        "id": "gbci-about",
+        "where": "About GBCI"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "recall",
+    "stem": "GBCI administers several certification programmes. Which of these is NOT one of them?",
+    "options": [
+      {
+        "text": "WELL",
+        "correct": false,
+        "why": "Wrong: GBCI lists WELL among the programmes it administers."
+      },
+      {
+        "text": "ENERGY STAR",
+        "correct": true,
+        "why": "Right: ENERGY STAR isn't on GBCI's list. GBCI lists LEED, EDGE, PEER, WELL, SITES, Sustainability Excellence, Parksmart and TRUE."
+      },
+      {
+        "text": "SITES",
+        "correct": false,
+        "why": "Wrong: SITES is on GBCI's list."
+      },
+      {
+        "text": "TRUE",
+        "correct": false,
+        "why": "Wrong: TRUE is on GBCI's list."
+      }
+    ],
+    "sources": [
+      {
+        "id": "gbci-about",
+        "where": "About GBCI"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "level": "recall",
+    "stem": "The diagram shows how a new LEED version is made. Which body is at step X, approving the changes just before the member vote?",
+    "diagram": {
+      "id": "dev-flow",
+      "props": {
+        "mask": "consensus"
+      }
+    },
+    "options": [
+      {
+        "text": "GBCI",
+        "correct": false,
+        "why": "Wrong: GBCI verifies projects; it isn't part of approving a new version."
+      },
+      {
+        "text": "Consensus Committees",
+        "correct": true,
+        "why": "Right: changes are approved by the Consensus Committees, then go to members for ratification."
+      },
+      {
+        "text": "Prometric",
+        "correct": false,
+        "why": "Wrong: Prometric delivers exams only."
+      },
+      {
+        "text": "Individual project teams",
+        "correct": false,
+        "why": "Wrong: project teams use LEED; they don't approve new versions."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l03",
+    "level": "recall",
+    "stem": "A project meets every prerequisite and earns 58 points. What level does it achieve?",
+    "options": [
+      {
+        "text": "Certified",
+        "correct": false,
+        "why": "Wrong: Certified is 40–49. 58 is past that band."
+      },
+      {
+        "text": "Silver",
+        "correct": true,
+        "why": "Right: Silver covers 50–59."
+      },
+      {
+        "text": "Gold",
+        "correct": false,
+        "why": "Wrong: Gold starts at 60, two points higher."
+      },
+      {
+        "text": "Platinum",
+        "correct": false,
+        "why": "Wrong: Platinum needs 80+ plus the v5 decarbonization requirements."
+      }
+    ],
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Certify: Certification levels"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l03",
+    "level": "application",
+    "stem": "To save money, a team drops Fundamental Commissioning (a prerequisite) but targets credits worth 70 points. What happens?",
+    "options": [
+      {
+        "text": "It earns Gold, because 70 is in the 60–79 band",
+        "correct": false,
+        "why": "Wrong: points only count once every prerequisite is met."
+      },
+      {
+        "text": "It earns Silver: a missing prerequisite costs 10 points",
+        "correct": false,
+        "why": "Wrong: there's no point penalty. A missing prerequisite blocks certification altogether."
+      },
+      {
+        "text": "It can't be certified until the prerequisite is met",
+        "correct": true,
+        "why": "Right: every prerequisite is mandatory, whatever the point total."
+      },
+      {
+        "text": "It earns Certified, the lowest level",
+        "correct": false,
+        "why": "Wrong: even Certified needs every prerequisite."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED; Rating System Scorecards (EAp3 Required)"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc-nc",
+    "lessonId": "ga-proc-l03",
+    "level": "recall",
+    "stem": "This chart shows the points available per category in BD+C: New Construction. Which category is bar X, the largest?",
+    "diagram": {
+      "id": "category-bars",
+      "props": {
+        "maskLargest": true
+      }
+    },
+    "options": [
+      {
+        "text": "Energy and Atmosphere",
+        "correct": true,
+        "why": "Right: EA has 33 points, the most of any category."
+      },
+      {
+        "text": "Materials and Resources",
+        "correct": false,
+        "why": "Wrong: MR has 18 in New Construction (21 in Core and Shell)."
+      },
+      {
+        "text": "Location and Transportation",
+        "correct": false,
+        "why": "Wrong: LT has 15."
+      },
+      {
+        "text": "Indoor Environmental Quality",
+        "correct": false,
+        "why": "Wrong: EQ has 13 in New Construction."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Scorecards: Credit Category View"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc-nc",
+    "lessonId": "ga-proc-l03",
+    "level": "application",
+    "stem": "A New Construction project meets every prerequisite and earns 86 points, but hasn't met the Reduce Embodied Carbon requirement for Platinum. Which statement is correct?",
+    "options": [
+      {
+        "text": "It is Platinum, because 86 is above 80",
+        "correct": false,
+        "why": "Wrong: in v5, points alone aren't enough for Platinum."
+      },
+      {
+        "text": "It doesn't meet the v5 Platinum requirements",
+        "correct": true,
+        "why": "Right: Platinum also needs required results in Electrification, Enhanced Energy Efficiency, Renewable Energy and Reduce Embodied Carbon."
+      },
+      {
+        "text": "It must add 10 more points to make up for embodied carbon",
+        "correct": false,
+        "why": "Wrong: extra points can't stand in for the specific Platinum requirements."
+      },
+      {
+        "text": "Embodied carbon only matters for Core and Shell projects",
+        "correct": false,
+        "why": "Wrong: both New Construction and Core and Shell list Reduce Embodied Carbon in their Platinum requirements."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "LEED Platinum Requirements; Appendix I"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l03",
+    "level": "recall",
+    "stem": "In LEED v5, the older Innovation category has evolved into which credit category?",
+    "options": [
+      {
+        "text": "Regional Priority",
+        "correct": false,
+        "why": "Wrong: in v5, Regional Priority is one pathway inside Project Priorities, not a category of its own."
+      },
+      {
+        "text": "Project Priorities",
+        "correct": true,
+        "why": "Right: Project Priorities (PR) took over from Innovation and adds pathways such as regional priority, pilot credits and exemplary performance."
+      },
+      {
+        "text": "Integrative Process, Planning and Assessments",
+        "correct": false,
+        "why": "Wrong: IP is a separate category about early, whole-team planning and assessments."
+      },
+      {
+        "text": "Quality of Life",
+        "correct": false,
+        "why": "Wrong: quality of life is one of v5's three impact areas, not a credit category."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Project Priorities: Overview; PRc1"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l03",
+    "level": "application",
+    "stem": "The marker shows a project's total points, with all prerequisites met. What level is it?",
+    "diagram": {
+      "id": "points-bar",
+      "props": {
+        "marker": 49
+      }
+    },
+    "options": [
+      {
+        "text": "Not certified",
+        "correct": false,
+        "why": "Wrong: 49 is above the 40-point minimum."
+      },
+      {
+        "text": "Certified",
+        "correct": true,
+        "why": "Right: 49 is the top of the Certified band (40–49)."
+      },
+      {
+        "text": "Silver",
+        "correct": false,
+        "why": "Wrong: Silver starts at 50, one point higher."
+      },
+      {
+        "text": "Gold",
+        "correct": false,
+        "why": "Wrong: Gold starts at 60."
+      }
+    ],
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Certify: Certification levels"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l03",
+    "level": "recall",
+    "stem": "How many points in total are available in LEED v5 BD+C?",
+    "options": [
+      {
+        "text": "100",
+        "correct": false,
+        "why": "Wrong: the total is 110. Don't confuse it with the 100 questions on the exam."
+      },
+      {
+        "text": "110",
+        "correct": true,
+        "why": "Right: both New Construction and Core and Shell scorecards total 110 points."
+      },
+      {
+        "text": "80",
+        "correct": false,
+        "why": "Wrong: 80 is where Platinum starts, not the total."
+      },
+      {
+        "text": "120",
+        "correct": false,
+        "why": "Wrong: the total is 110."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Scorecards"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l04",
+    "level": "recall",
+    "stem": "To use BD+C: New Construction, at least how much of the gross floor area must be complete?",
+    "options": [
+      {
+        "text": "40%",
+        "correct": false,
+        "why": "Wrong: 40% is the Core and Shell threshold, for incomplete floor area."
+      },
+      {
+        "text": "50%",
+        "correct": false,
+        "why": "Wrong: the New Construction threshold is 60% complete."
+      },
+      {
+        "text": "60%",
+        "correct": true,
+        "why": "Right: New Construction applies where at least 60% of the gross floor area is complete."
+      },
+      {
+        "text": "100%",
+        "correct": false,
+        "why": "Wrong: New Construction allows up to 40% incomplete space."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Rating System Selection; Projects with Incomplete Space"
+      },
+      {
+        "id": "rs-selection",
+        "where": "LEED v5 BD+C"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l04",
+    "level": "application",
+    "stem": "In this new building, the shaded floors will be fully fitted out by the developer; the rest are left as shell for future tenants. Which rating system fits?",
+    "diagram": {
+      "id": "nc-vs-cs",
+      "props": {
+        "complete": 30
+      }
+    },
+    "options": [
+      {
+        "text": "BD+C: New Construction",
+        "correct": false,
+        "why": "Wrong: New Construction needs at least 60% complete. Here only 30% is."
+      },
+      {
+        "text": "BD+C: Core and Shell",
+        "correct": true,
+        "why": "Right: 70% of the floor area is incomplete, which is more than Core and Shell's 40% minimum."
+      },
+      {
+        "text": "ID+C: Commercial Interiors",
+        "correct": false,
+        "why": "Wrong: ID+C is for interior-only projects, without the shell or site."
+      },
+      {
+        "text": "O+M: Existing Buildings",
+        "correct": false,
+        "why": "Wrong: O+M is for buildings that have been occupied for at least a year."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Rating System Selection"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l04",
+    "level": "application",
+    "stem": "A team assigns each square foot to a rating system: 70% suits BD+C: New Construction and 30% suits ID+C. What should they do?",
+    "options": [
+      {
+        "text": "Certify 70% under New Construction and 30% under ID+C",
+        "correct": false,
+        "why": "Wrong: the entire gross floor area must be certified under one rating system."
+      },
+      {
+        "text": "Use New Construction for the whole project",
+        "correct": true,
+        "why": "Right: over 60% → use that rating system, for the whole floor area."
+      },
+      {
+        "text": "Choose freely; it's up to the team",
+        "correct": false,
+        "why": "Wrong: free choice applies only when a system fits between 40% and 60%."
+      },
+      {
+        "text": "Use ID+C, because interiors take priority",
+        "correct": false,
+        "why": "Wrong: under 40% → that system should not be used."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rs-selection",
+        "where": "40/60 rule"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "om",
+    "lessonId": "ga-proc-l04",
+    "level": "recall",
+    "stem": "O+M: Existing Buildings is for whole buildings that have been fully operational and occupied for at least how long?",
+    "options": [
+      {
+        "text": "90 days",
+        "correct": false,
+        "why": "Wrong: the minimum is one year."
+      },
+      {
+        "text": "Six months",
+        "correct": false,
+        "why": "Wrong: the minimum is one year."
+      },
+      {
+        "text": "One year",
+        "correct": true,
+        "why": "Right: O+M is for buildings fully operational and occupied for at least one year."
+      },
+      {
+        "text": "Two years",
+        "correct": false,
+        "why": "Wrong: the minimum is one year."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: LEED for Building Operations and Maintenance"
+      },
+      {
+        "id": "rs-selection",
+        "where": "LEED v5 O+M"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l04",
+    "level": "application",
+    "stem": "A BD+C project is 75% residential and 25% retail. Which project-type requirements apply where credits have them?",
+    "options": [
+      {
+        "text": "Residential",
+        "correct": true,
+        "why": "Right: project-type requirements apply when that type is 60% or more of the gross floor area."
+      },
+      {
+        "text": "Retail",
+        "correct": false,
+        "why": "Wrong: retail is only 25%, below the 60% trigger."
+      },
+      {
+        "text": "Both residential and retail",
+        "correct": false,
+        "why": "Wrong: only the type at 60% or more applies."
+      },
+      {
+        "text": "Neither: mixed-use projects are exempt",
+        "correct": false,
+        "why": "Wrong: there's no mixed-use exemption; the 60% rule decides."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Project Type Requirements"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l04",
+    "level": "application",
+    "stem": "A rating system fits the share of gross floor area shown by the marker. What does USGBC's guidance say?",
+    "diagram": {
+      "id": "forty-sixty",
+      "props": {
+        "marker": 50
+      }
+    },
+    "options": [
+      {
+        "text": "It must be used",
+        "correct": false,
+        "why": "Wrong: it must be used only above 60%."
+      },
+      {
+        "text": "It must not be used",
+        "correct": false,
+        "why": "Wrong: it shouldn't be used only below 40%."
+      },
+      {
+        "text": "The team assesses its own situation and decides",
+        "correct": true,
+        "why": "Right: between 40% and 60%, teams decide which rating system is most applicable."
+      },
+      {
+        "text": "Split the project between two rating systems",
+        "correct": false,
+        "why": "Wrong: the whole gross floor area is certified under one rating system."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rs-selection",
+        "where": "40/60 rule"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l04",
+    "level": "analysis",
+    "stem": "A developer plans a new three-storey multi-family apartment building and asks about LEED v5 BD+C. What's the key point?",
+    "options": [
+      {
+        "text": "Use BD+C: New Construction, as for any new building",
+        "correct": false,
+        "why": "Wrong: BD+C excludes multi-family residential buildings under four storeys."
+      },
+      {
+        "text": "Use BD+C: Core and Shell, as residential units are fitted later",
+        "correct": false,
+        "why": "Wrong: Core and Shell has the same exclusion for low-rise multi-family residential."
+      },
+      {
+        "text": "BD+C doesn't apply: multi-family buildings under four storeys are outside its scope",
+        "correct": true,
+        "why": "Right: both BD+C systems exclude single-family and multi-family residential buildings under four storeys."
+      },
+      {
+        "text": "Use ID+C, because apartments are interiors",
+        "correct": false,
+        "why": "Wrong: ID+C is for commercial interior fit-outs with no shell or site scope."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Rating System Selection"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-q08",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "idc",
+    "lessonId": "ga-proc-l04",
+    "level": "recall",
+    "stem": "A tenant is fitting out an office floor in an existing building, with no work on the exterior or site. Which rating system fits?",
+    "options": [
+      {
+        "text": "BD+C: New Construction",
+        "correct": false,
+        "why": "Wrong: BD+C covers whole buildings or whole additions."
+      },
+      {
+        "text": "BD+C: Core and Shell",
+        "correct": false,
+        "why": "Wrong: Core and Shell covers whole buildings with incomplete interiors."
+      },
+      {
+        "text": "ID+C: Commercial Interiors",
+        "correct": true,
+        "why": "Right: ID+C covers interior projects with no exterior shell or site scope."
+      },
+      {
+        "text": "O+M: Existing Buildings",
+        "correct": false,
+        "why": "Wrong: O+M is about improving operations of a whole occupied building, not a fit-out."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: LEED for Interior Design and Construction"
+      },
+      {
+        "id": "rs-selection",
+        "where": "LEED v5 ID+C"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "level": "recall",
+    "stem": "Which of these is a LEED v5 Minimum Program Requirement?",
+    "options": [
+      {
+        "text": "The project must earn at least 40 points",
+        "correct": false,
+        "why": "Wrong: 40 points is the Certified threshold, not a Minimum Program Requirement."
+      },
+      {
+        "text": "The project must be in a permanent location on existing land",
+        "correct": true,
+        "why": "Right: this is MPR 1."
+      },
+      {
+        "text": "A LEED AP must be on the project team",
+        "correct": false,
+        "why": "Wrong: having a LEED AP is an optional 1-point credit (PRc2), not an MPR."
+      },
+      {
+        "text": "The project must be in the United States",
+        "correct": false,
+        "why": "Wrong: there's no country restriction; LEED is used worldwide."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Minimum Program Requirements; PRc2 LEED AP"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "level": "recall",
+    "stem": "What is the minimum gross floor area for a LEED BD+C project?",
+    "options": [
+      {
+        "text": "250 sq ft (22 m²)",
+        "correct": false,
+        "why": "Wrong: that's the ID+C minimum."
+      },
+      {
+        "text": "1,000 sq ft (93 m²)",
+        "correct": true,
+        "why": "Right: BD+C and O+M projects need at least 1,000 sq ft (93 m²)."
+      },
+      {
+        "text": "5,000 sq ft (465 m²)",
+        "correct": false,
+        "why": "Wrong: the BD+C minimum is 1,000 sq ft."
+      },
+      {
+        "text": "There is no minimum",
+        "correct": false,
+        "why": "Wrong: MPR 3 sets minimum sizes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 3"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "level": "application",
+    "stem": "On this site plan, which area may be left outside the LEED boundary?",
+    "diagram": {
+      "id": "site-boundary",
+      "props": {
+        "lettered": true
+      }
+    },
+    "options": [
+      {
+        "text": "A: the building",
+        "correct": false,
+        "why": "Wrong: the building is the project itself."
+      },
+      {
+        "text": "B: the staff car park",
+        "correct": false,
+        "why": "Wrong: parking used by the project's occupants must be included."
+      },
+      {
+        "text": "C: the stormwater pond that serves the site",
+        "correct": false,
+        "why": "Wrong: stormwater treatment that supports the project must be included."
+      },
+      {
+        "text": "D: a neighbour's woodland that the project doesn't use or alter",
+        "correct": true,
+        "why": "Right: it's neither associated with the project's operation nor altered by construction."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 2"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "level": "application",
+    "stem": "A restaurant is built on a barge that can be towed to new moorings each season. Can it pursue LEED?",
+    "options": [
+      {
+        "text": "Yes, under BD+C: New Construction",
+        "correct": false,
+        "why": "Wrong: it fails MPR 1. It's designed to move."
+      },
+      {
+        "text": "Yes, if it stays put during the review period",
+        "correct": false,
+        "why": "Wrong: anything designed to move at any point in its life is excluded."
+      },
+      {
+        "text": "No: projects designed to move can't pursue LEED",
+        "correct": true,
+        "why": "Right: MPR 1 requires a permanent location on existing land."
+      },
+      {
+        "text": "Only under ID+C",
+        "correct": false,
+        "why": "Wrong: MPR 1 applies to every LEED project."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 1"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "level": "application",
+    "stem": "Only one wing of a hospital was certified LEED Gold. What must the hospital's marketing do?",
+    "options": [
+      {
+        "text": "Nothing: certifying one wing lets the whole hospital be called LEED Gold",
+        "correct": false,
+        "why": "Wrong: materials must accurately show the certified scope."
+      },
+      {
+        "text": "Make clear which part is certified, distinct from the rest",
+        "correct": true,
+        "why": "Right: MPR 2 requires promotional materials to distinguish the certifying project from non-certifying space."
+      },
+      {
+        "text": "Avoid mentioning LEED at all",
+        "correct": false,
+        "why": "Wrong: the project can promote its certification, as long as it's accurate."
+      },
+      {
+        "text": "Ask GBCI to certify the rest without review",
+        "correct": false,
+        "why": "Wrong: there's no such route; each project is reviewed."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 2"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "idc",
+    "lessonId": "ga-proc-l05",
+    "level": "recall",
+    "stem": "What is the minimum gross floor area for a LEED ID+C project?",
+    "options": [
+      {
+        "text": "100 sq ft (9 m²)",
+        "correct": false,
+        "why": "Wrong: the ID+C minimum is 250 sq ft."
+      },
+      {
+        "text": "250 sq ft (22 m²)",
+        "correct": true,
+        "why": "Right: ID+C projects need at least 250 sq ft (22 m²)."
+      },
+      {
+        "text": "1,000 sq ft (93 m²)",
+        "correct": false,
+        "why": "Wrong: that's the BD+C and O+M minimum."
+      },
+      {
+        "text": "2,500 sq ft (232 m²)",
+        "correct": false,
+        "why": "Wrong: the ID+C minimum is 250 sq ft."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 3"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "level": "analysis",
+    "stem": "During construction the contractor regraded and replanted a strip of land next to the building. The team wants to leave that strip out of the LEED boundary to simplify site credits. Is that acceptable?",
+    "options": [
+      {
+        "text": "Yes: the boundary can be drawn anywhere",
+        "correct": false,
+        "why": "Wrong: MPR 2 says boundaries must be reasonable."
+      },
+      {
+        "text": "Yes, as long as the building itself is inside",
+        "correct": false,
+        "why": "Wrong: contiguous land that was altered by construction must also be included."
+      },
+      {
+        "text": "No: land altered by construction must be inside the boundary",
+        "correct": true,
+        "why": "Right: MPR 2 includes land altered as a result of construction, and boundaries can't exclude land to gain a credit advantage."
+      },
+      {
+        "text": "Only if GBCI approves it in the final review",
+        "correct": false,
+        "why": "Wrong: the rule is set by MPR 2; it isn't negotiated at review."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 2"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l06",
+    "level": "recall",
+    "stem": "What are the three impact areas of LEED v5?",
+    "options": [
+      {
+        "text": "Energy, water and waste",
+        "correct": false,
+        "why": "Wrong: these are topics within categories, not the impact areas."
+      },
+      {
+        "text": "Decarbonization; quality of life; ecological conservation and restoration",
+        "correct": true,
+        "why": "Right: every v5 credit and prerequisite links to at least one of these."
+      },
+      {
+        "text": "Site, building and occupants",
+        "correct": false,
+        "why": "Wrong: these aren't the v5 impact areas."
+      },
+      {
+        "text": "Cost, comfort and compliance",
+        "correct": false,
+        "why": "Wrong: these aren't the v5 impact areas."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: LEED's Goals"
+      },
+      {
+        "id": "usgbc-v5",
+        "where": "Impact areas"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l06",
+    "level": "recall",
+    "stem": "Which of these is a LEED v5 credit category, rather than an impact area?",
+    "options": [
+      {
+        "text": "Quality of life",
+        "correct": false,
+        "why": "Wrong: that's an impact area."
+      },
+      {
+        "text": "Decarbonization",
+        "correct": false,
+        "why": "Wrong: that's an impact area."
+      },
+      {
+        "text": "Project Priorities",
+        "correct": true,
+        "why": "Right: Project Priorities (PR) is one of the eight credit categories."
+      },
+      {
+        "text": "Ecological conservation and restoration",
+        "correct": false,
+        "why": "Wrong: that's an impact area."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Credit Categories"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l06",
+    "level": "application",
+    "stem": "Where does Compact and Connected Development sit in this diagram of the three impact areas?",
+    "diagram": {
+      "id": "impact-venn",
+      "props": {
+        "quiz": true
+      }
+    },
+    "options": [
+      {
+        "text": "Decarbonization only",
+        "correct": false,
+        "why": "Wrong: the scorecard also tags it to quality of life and ecology."
+      },
+      {
+        "text": "Quality of life only",
+        "correct": false,
+        "why": "Wrong: it's tagged to all three impact areas."
+      },
+      {
+        "text": "Ecological conservation and restoration only",
+        "correct": false,
+        "why": "Wrong: it's tagged to all three impact areas."
+      },
+      {
+        "text": "The centre, where all three overlap",
+        "correct": true,
+        "why": "Right: the BD+C scorecard lists it under decarbonization, quality of life and ecological conservation and restoration."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Scorecards: Impact Area View"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l06",
+    "level": "application",
+    "stem": "Reducing refrigerant leaks and using low-global-warming refrigerants mainly supports which impact area?",
+    "options": [
+      {
+        "text": "Decarbonization",
+        "correct": true,
+        "why": "Right: USGBC lists refrigerant emissions among the emissions targeted by decarbonization."
+      },
+      {
+        "text": "Quality of life",
+        "correct": false,
+        "why": "Wrong: in the BD+C scorecard, the refrigerant credits are tagged to decarbonization."
+      },
+      {
+        "text": "Ecological conservation and restoration",
+        "correct": false,
+        "why": "Wrong: in the BD+C scorecard, the refrigerant credits are tagged to decarbonization."
+      },
+      {
+        "text": "None: refrigerants aren't covered by LEED v5",
+        "correct": false,
+        "why": "Wrong: EA has a refrigerant prerequisite and credit."
+      }
+    ],
+    "sources": [
+      {
+        "id": "usgbc-v5",
+        "where": "Decarbonization"
+      },
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Scorecards: Impact Area View"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l06",
+    "level": "analysis",
+    "stem": "Choosing a compact site beside a rail station is most likely to create a synergy between which areas?",
+    "options": [
+      {
+        "text": "Location and Transportation, and less parking and paving on site",
+        "correct": true,
+        "why": "Right: good transit access supports LT credits and can reduce parking footprint, which also means less hardscape (helping heat island reduction)."
+      },
+      {
+        "text": "Water Efficiency and Indoor Environmental Quality",
+        "correct": false,
+        "why": "Wrong: a transit-side site has no direct link between these two."
+      },
+      {
+        "text": "Materials and Resources and refrigerant management",
+        "correct": false,
+        "why": "Wrong: site location doesn't directly drive these."
+      },
+      {
+        "text": "No synergy: location only affects one credit",
+        "correct": false,
+        "why": "Wrong: location decisions ripple into several credits and impact areas."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Location and Transportation: Overview; Scorecards"
+      },
+      {
+        "id": "ga-handbook",
+        "where": "Knowledge domains: LT (reduction in parking footprint)"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l06",
+    "level": "recall",
+    "stem": "In LEED v5, what does the category code \"IP\" stand for?",
+    "options": [
+      {
+        "text": "Innovation and Priorities",
+        "correct": false,
+        "why": "Wrong: innovation is now covered by Project Priorities (PR)."
+      },
+      {
+        "text": "Integrative Process, Planning and Assessments",
+        "correct": true,
+        "why": "Right: IP covers early, interdisciplinary planning and assessments."
+      },
+      {
+        "text": "Indoor Pollution",
+        "correct": false,
+        "why": "Wrong: indoor air is part of Indoor Environmental Quality (EQ)."
+      },
+      {
+        "text": "Integrated Performance",
+        "correct": false,
+        "why": "Wrong: that's not a LEED category name."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Credit Categories"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l06",
+    "level": "recall",
+    "stem": "Which credit category focuses on embodied carbon, healthier materials and reducing waste?",
+    "options": [
+      {
+        "text": "Energy and Atmosphere",
+        "correct": false,
+        "why": "Wrong: EA covers operational energy, electrification, renewables and refrigerants."
+      },
+      {
+        "text": "Materials and Resources",
+        "correct": true,
+        "why": "Right: MR focuses on embodied carbon, human and environmental health, and a circular economy."
+      },
+      {
+        "text": "Sustainable Sites",
+        "correct": false,
+        "why": "Wrong: SS deals with the site's ecology, rainwater and heat island."
+      },
+      {
+        "text": "Indoor Environmental Quality",
+        "correct": false,
+        "why": "Wrong: EQ is about the indoor environment for occupants."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Materials and Resources: Overview"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-q08",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l06",
+    "level": "application",
+    "stem": "The Occupant Experience credit (daylight, views, acoustics, thermal comfort) is tagged to which impact area in the BD+C scorecard?",
+    "options": [
+      {
+        "text": "Decarbonization",
+        "correct": false,
+        "why": "Wrong: it isn't listed under decarbonization."
+      },
+      {
+        "text": "Quality of life",
+        "correct": true,
+        "why": "Right: it's listed under quality of life."
+      },
+      {
+        "text": "Ecological conservation and restoration",
+        "correct": false,
+        "why": "Wrong: it isn't listed under ecology."
+      },
+      {
+        "text": "All three",
+        "correct": false,
+        "why": "Wrong: in the scorecard it appears under quality of life only."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Scorecards: Impact Area View"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "recall",
+    "stem": "Which part of the LEED certification process is optional?",
+    "options": [
+      {
+        "text": "Meeting all prerequisites",
+        "correct": false,
+        "why": "Wrong: prerequisites are always mandatory."
+      },
+      {
+        "text": "The preliminary review",
+        "correct": false,
+        "why": "Wrong: every submitted application goes through the preliminary review first."
+      },
+      {
+        "text": "The final review",
+        "correct": true,
+        "why": "Right: teams can accept the preliminary review as final, so the final review is optional."
+      },
+      {
+        "text": "Registering the project",
+        "correct": false,
+        "why": "Wrong: registration is the required first formal step."
+      }
+    ],
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Review"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "recall",
+    "stem": "How long does GBCI usually take to return a preliminary review (standard, not expedited)?",
+    "options": [
+      {
+        "text": "5 business days",
+        "correct": false,
+        "why": "Wrong: the standard time is 20–25 business days."
+      },
+      {
+        "text": "10–12 business days",
+        "correct": false,
+        "why": "Wrong: that's the expedited review, which costs extra."
+      },
+      {
+        "text": "20–25 business days",
+        "correct": true,
+        "why": "Right: GBCI responds within 20–25 business days."
+      },
+      {
+        "text": "60 business days",
+        "correct": false,
+        "why": "Wrong: the standard time is 20–25 business days."
+      }
+    ],
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Review; Expedited review"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "recall",
+    "stem": "Who has ultimate control of a LEED application, and receives GBCI's responses ahead of other team members?",
+    "options": [
+      {
+        "text": "The project administrator",
+        "correct": false,
+        "why": "Wrong: the administrator manages the application, but the owner has ultimate control."
+      },
+      {
+        "text": "The owner",
+        "correct": true,
+        "why": "Right: the owner has legal authority, and GBCI responds to the owner over any other team member."
+      },
+      {
+        "text": "The LEED AP on the team",
+        "correct": false,
+        "why": "Wrong: a LEED AP has no special legal role in the application."
+      },
+      {
+        "text": "The GBCI reviewer",
+        "correct": false,
+        "why": "Wrong: the reviewer assesses the application; they don't control it."
+      }
+    ],
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Register: Project team roles"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "recall",
+    "stem": "In this certification flow, what is step X, between confirming the Minimum Program Requirements and designing to the credits?",
+    "diagram": {
+      "id": "cert-steps",
+      "props": {
+        "mask": "register"
+      }
+    },
+    "options": [
+      {
+        "text": "Register the project",
+        "correct": true,
+        "why": "Right: after confirming the MPRs, the team registers the project (on Arc for v5)."
+      },
+      {
+        "text": "Final review",
+        "correct": false,
+        "why": "Wrong: review comes after documentation is submitted."
+      },
+      {
+        "text": "Ratification vote",
+        "correct": false,
+        "why": "Wrong: that's how a new LEED version is adopted, not a project step."
+      },
+      {
+        "text": "Receive the plaque",
+        "correct": false,
+        "why": "Wrong: that's after certification."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: LEED Certification Process"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "application",
+    "stem": "A team isn't sure whether BD+C or ID+C is right for its project. When is the best time to consult GBCI?",
+    "options": [
+      {
+        "text": "Before registration",
+        "correct": true,
+        "why": "Right: consulting before registering avoids GBCI finding, at preliminary review, that the wrong rating system was chosen."
+      },
+      {
+        "text": "During the preliminary review",
+        "correct": false,
+        "why": "Wrong: by then GBCI may already find the rating system inappropriate."
+      },
+      {
+        "text": "After certification",
+        "correct": false,
+        "why": "Wrong: that's far too late."
+      },
+      {
+        "text": "There's no need: teams can switch freely at any time",
+        "correct": false,
+        "why": "Wrong: the guidance is to settle it before registering."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Rating System Selection"
+      },
+      {
+        "id": "rs-selection",
+        "where": "Select a LEED rating system"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "recall",
+    "stem": "How is a LEED rating system updated between full versions?",
+    "options": [
+      {
+        "text": "Through addenda",
+        "correct": true,
+        "why": "Right: updates to LEED standards are published as addenda, and the exam is reviewed against them each year."
+      },
+      {
+        "text": "A new version is issued every year",
+        "correct": false,
+        "why": "Wrong: full versions are not annual; addenda handle updates in between."
+      },
+      {
+        "text": "GBCI reviewers change it case by case",
+        "correct": false,
+        "why": "Wrong: reviewers apply the rating system; they don't rewrite it."
+      },
+      {
+        "text": "It is never updated",
+        "correct": false,
+        "why": "Wrong: LEED evolves continuously, including through addenda."
+      }
+    ],
+    "sources": [
+      {
+        "id": "ga-handbook",
+        "where": "Exam maintenance"
+      },
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "analysis",
+    "stem": "A project outside the US has a strong local standard that does the same job as a standard LEED references. What should the team do?",
+    "options": [
+      {
+        "text": "Ignore the LEED standard and use the local one without telling anyone",
+        "correct": false,
+        "why": "Wrong: equivalencies must be documented, not assumed."
+      },
+      {
+        "text": "Check the project priorities library for an equivalency, or ask USGBC to decide one",
+        "correct": true,
+        "why": "Right: the library lists equivalencies and alternative compliance paths, and teams can ask USGBC to determine equivalency."
+      },
+      {
+        "text": "Give up the credit: only the referenced standard can ever be used",
+        "correct": false,
+        "why": "Wrong: LEED provides for equivalencies and alternative compliance paths."
+      },
+      {
+        "text": "Ask Prometric for a ruling",
+        "correct": false,
+        "why": "Wrong: Prometric only delivers exams."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Equivalencies"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-q08",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "level": "recall",
+    "stem": "Which statement about the supplemental (appeal) review is correct?",
+    "options": [
+      {
+        "text": "It's mandatory for every project",
+        "correct": false,
+        "why": "Wrong: it's optional."
+      },
+      {
+        "text": "It's optional and has a fee",
+        "correct": true,
+        "why": "Right: a supplemental (appeal) review is optional, and there's a fee for it."
+      },
+      {
+        "text": "It's free and replaces the preliminary review",
+        "correct": false,
+        "why": "Wrong: it comes after the final review and has a fee."
+      },
+      {
+        "text": "It can only be requested by USGBC",
+        "correct": false,
+        "why": "Wrong: the project team requests it."
+      }
+    ],
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Review: Supplemental (appeal) review"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "recall",
+    "stem": "Which of these is a regular building occupant?",
+    "options": [
+      {
+        "text": "A retail customer",
+        "correct": false,
+        "why": "Wrong: retail customers are visitors."
+      },
+      {
+        "text": "An overnight hotel guest",
+        "correct": true,
+        "why": "Right: overnight hotel guests are listed as regular building occupants."
+      },
+      {
+        "text": "A medical outpatient",
+        "correct": false,
+        "why": "Wrong: outpatients are visitors."
+      },
+      {
+        "text": "A university classroom student",
+        "correct": false,
+        "why": "Wrong: higher-education classroom students are visitors."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Project Occupancy"
+      },
+      {
+        "id": "usgbc-glossary-v5",
+        "where": "regular building occupants; visitors"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "recall",
+    "stem": "Which of these is a visitor?",
+    "options": [
+      {
+        "text": "A K–12 student",
+        "correct": false,
+        "why": "Wrong: K–12 students are regular occupants."
+      },
+      {
+        "text": "The building's janitor",
+        "correct": false,
+        "why": "Wrong: support staff such as janitors are regular occupants."
+      },
+      {
+        "text": "A medical outpatient",
+        "correct": true,
+        "why": "Right: outpatients are intermittent users, so they're visitors."
+      },
+      {
+        "text": "A dormitory resident",
+        "correct": false,
+        "why": "Wrong: residents are regular occupants."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Project Occupancy"
+      },
+      {
+        "id": "usgbc-glossary-v5",
+        "where": "visitors"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "application",
+    "stem": "The energy modeller uses 400 occupants; the water consultant uses 320 for the same building. What should the team do?",
+    "options": [
+      {
+        "text": "Keep both: each credit can use its own number",
+        "correct": false,
+        "why": "Wrong: occupancy counts should be used consistently throughout the application."
+      },
+      {
+        "text": "Agree one set of occupancy numbers and use it in every credit",
+        "correct": true,
+        "why": "Right: the Reference Guide stresses setting occupancy early and using it consistently."
+      },
+      {
+        "text": "Use whichever number earns more points in each credit",
+        "correct": false,
+        "why": "Wrong: that's inconsistent and would not stand up to review."
+      },
+      {
+        "text": "Leave occupancy out of the calculations",
+        "correct": false,
+        "why": "Wrong: many calculations depend on occupancy."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Project Occupancy"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "recall",
+    "stem": "In LEED occupancy calculations, what does \"peak\" mean?",
+    "options": [
+      {
+        "text": "The average number of people over a typical day",
+        "correct": false,
+        "why": "Wrong: that's the daily average."
+      },
+      {
+        "text": "The highest number of occupants expected in the project at one time",
+        "correct": true,
+        "why": "Right: peak is the most people present at once, for example at shift changes or events."
+      },
+      {
+        "text": "The number of regular occupants only",
+        "correct": false,
+        "why": "Wrong: peak isn't defined by occupant type."
+      },
+      {
+        "text": "The total number of people who use the building in a year",
+        "correct": false,
+        "why": "Wrong: peak is about one moment in time."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Average versus Peak Occupancy"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "recall",
+    "stem": "Which of these does the Reference Guide list as a benefit of LEED certification?",
+    "options": [
+      {
+        "text": "Exemption from local building codes",
+        "correct": false,
+        "why": "Wrong: LEED doesn't exempt a project from codes."
+      },
+      {
+        "text": "Qualifying for incentives such as tax rebates and zoning allowances, in many cities",
+        "correct": true,
+        "why": "Right: this is one of the listed benefits."
+      },
+      {
+        "text": "Guaranteed higher rents",
+        "correct": false,
+        "why": "Wrong: the guide lists higher asset value and lower operating costs, not guaranteed rents."
+      },
+      {
+        "text": "Automatic planning approval",
+        "correct": false,
+        "why": "Wrong: certification doesn't grant planning approval."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: Benefits of Using LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "application",
+    "stem": "A volunteer helps at a community centre once a week. How are they counted?",
+    "options": [
+      {
+        "text": "As a regular building occupant",
+        "correct": false,
+        "why": "Wrong: only daily volunteers count as regular occupants."
+      },
+      {
+        "text": "As a visitor",
+        "correct": true,
+        "why": "Right: volunteers who only use a building periodically, for example once a week, are visitors."
+      },
+      {
+        "text": "As staff",
+        "correct": false,
+        "why": "Wrong: LEED's two groups are regular occupants and visitors."
+      },
+      {
+        "text": "They're not counted at all",
+        "correct": false,
+        "why": "Wrong: visitors are counted, as a separate group."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Project Occupancy"
+      },
+      {
+        "id": "usgbc-glossary-v5",
+        "where": "visitors"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-q07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "level": "analysis",
+    "stem": "Early in design, the occupancy of a new office isn't known and can't reasonably be projected. What should the team do?",
+    "options": [
+      {
+        "text": "Wait until the building is occupied, then count",
+        "correct": false,
+        "why": "Wrong: design calculations need numbers now."
+      },
+      {
+        "text": "Use LEED's default occupancy counts (or ASHRAE 62.1 default densities)",
+        "correct": true,
+        "why": "Right: these defaults are given for when occupancy is unknown, and must then be used for both daily average and peak."
+      },
+      {
+        "text": "Estimate from the number of parking spaces",
+        "correct": false,
+        "why": "Wrong: that isn't a LEED method."
+      },
+      {
+        "text": "Leave occupancy out of the application",
+        "correct": false,
+        "why": "Wrong: many credits need occupancy."
+      }
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Default Occupancy Counts"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "lastChecked": "2026-12-16",
+  "ga": {
+    "title": "LEED Green Associate",
+    "source": {
+      "id": "ga-handbook",
+      "where": "Exam format; Exam language; Exam Results; Exam specifications; Eligibility; Exam language; Registration"
+    },
+    "facts": [
+      [
+        "Questions",
+        "100 multiple-choice, one correct answer each"
+      ],
+      [
+        "Time",
+        "2 hours of testing; plan for 2 hours 20 minutes in total"
+      ],
+      [
+        "Scored?",
+        "Scored and unscored questions are mixed at random, and you aren’t told which is which, so answer every question"
+      ],
+      [
+        "Score",
+        "Scaled 125–200; 170 or higher passes"
+      ],
+      [
+        "During the exam",
+        "You can change answers, skip questions and flag them for review"
+      ],
+      [
+        "Language",
+        "English only for now; translations are expected in 2027"
+      ],
+      [
+        "Where",
+        "At a Prometric test centre, or online with a remote proctor (no breaks allowed online)"
+      ],
+      [
+        "Eligibility",
+        "No prerequisite. GBCI recommends some exposure to LEED and green building first. Under 18s need parental consent"
+      ],
+      [
+        "Question types",
+        "Recall, Application and Analysis"
+      ],
+      [
+        "Keeping it",
+        "You agree to GBCI’s credential maintenance requirements when you register. The handbook points to the separate CMP guide for the details"
+      ]
+    ],
+    "domains_note": "The handbook lists question counts per domain that add up to 85, not 100. It doesn’t explain the difference."
+  },
+  "ap": {
+    "title": "LEED AP BD+C (later)",
+    "source": {
+      "id": "ap-handbook",
+      "where": "Eligibility requirements; Exam version; Exam format; Exam specifications"
+    },
+    "facts": [
+      [
+        "Eligibility",
+        "18 or older, and an active LEED Green Associate credential when you register (or an active LEED AP with specialty)"
+      ],
+      [
+        "Status (v5)",
+        "Beta: the testing-only phase runs 28 Oct 2026 to Feb 2027. Final exams are expected in February 2027. Beta results aren’t given straight away"
+      ],
+      [
+        "Questions",
+        "100 multiple-choice in 2 hours (2 hours 10 minutes with the optional tutorial during beta)"
+      ],
+      [
+        "Passing",
+        "170 or higher"
+      ],
+      [
+        "Combined exam",
+        "The handbook says the v5 beta exams are not offered in a combined Green Associate + AP format. Its eligibility note still mentions a combination exam, so check GBCI before relying on it"
+      ],
+      [
+        "After passing",
+        "Your Green Associate credential expires and is replaced by the LEED AP with specialty"
+      ],
+      [
+        "Main reference",
+        "LEED v5 Reference Guide for BD+C (July 2026 Edition)"
+      ]
+    ]
+  }
+}

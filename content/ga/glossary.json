@@ -1,0 +1,538 @@
+[
+  {
+    "term": "Leadership in Energy and Environmental Design",
+    "abbr": "LEED",
+    "definition": "USGBC's voluntary, market-driven, consensus-based green building rating system.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Preface"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "U.S. Green Building Council",
+    "abbr": "USGBC",
+    "definition": "The organisation that develops LEED.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Preface"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Green Business Certification Inc.",
+    "abbr": "GBCI",
+    "definition": "The independent body that reviews LEED projects and runs LEED professional credentials.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "gbci-about",
+      "where": "About GBCI"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Building Design and Construction",
+    "abbr": "BD+C",
+    "definition": "LEED rating system for new buildings and major renovations: New Construction, or Core and Shell.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Rating System Selection"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Interior Design and Construction",
+    "abbr": "ID+C",
+    "definition": "LEED rating system for interior fit-outs (Commercial Interiors) with no shell or site scope.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Rating System Selection"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Building Operations and Maintenance",
+    "abbr": "O+M",
+    "definition": "LEED rating system for existing buildings, occupied for at least a year, improving operations.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Rating System Selection"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "New Construction and Major Renovations",
+    "abbr": "NC",
+    "definition": "BD+C option for projects with at least 60% of gross floor area complete.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Rating System Selection"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Core and Shell Development",
+    "abbr": "CS",
+    "definition": "BD+C option for projects with at least 40% of gross floor area incomplete.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Rating System Selection"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Minimum Program Requirements",
+    "abbr": "MPR",
+    "definition": "The three conditions every LEED project must meet: permanent location on existing land, reasonable boundaries, minimum size.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Minimum Program Requirements"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Integrative Process, Planning and Assessments",
+    "abbr": "IP",
+    "definition": "Credit category for early, interdisciplinary planning and project assessments.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Location and Transportation",
+    "abbr": "LT",
+    "definition": "Credit category for location-efficient sites and transport choices.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Sustainable Sites",
+    "abbr": "SS",
+    "definition": "Credit category for site ecology, rainwater, heat island, light pollution and site resilience.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Water Efficiency",
+    "abbr": "WE",
+    "definition": "Credit category for reducing potable water use and metering water.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Energy and Atmosphere",
+    "abbr": "EA",
+    "definition": "Credit category for energy efficiency, electrification, renewables, commissioning and refrigerants.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Materials and Resources",
+    "abbr": "MR",
+    "definition": "Credit category for embodied carbon, material health, reuse and waste.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Indoor Environmental Quality",
+    "abbr": "EQ",
+    "definition": "Credit category for indoor air, light, sound, comfort and accessibility.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Credit Categories"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Project Priorities",
+    "abbr": "PR",
+    "definition": "v5 credit category that grew out of Innovation: regional priority, project-type, exemplary performance, pilot credits and innovative strategies.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Project Priorities"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "prerequisite",
+    "definition": "A mandatory requirement. Earns no points; every one must be met to be certified.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Preface; Scorecards"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "credit",
+    "definition": "An optional requirement that earns points toward a certification level.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Preface; Scorecards"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "impact area",
+    "definition": "One of v5's three central aims: decarbonization; quality of life; ecological conservation and restoration.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Preface: LEED's Goals"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "decarbonization",
+    "definition": "Reducing greenhouse gas emissions: operational, embodied, refrigerant and transportation.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-v5",
+      "where": "Decarbonization"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "quality of life",
+    "definition": "v5 impact area covering health, well-being, resilience and equity for occupants and communities.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-v5",
+      "where": "Quality of life"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "ecological conservation and restoration",
+    "definition": "v5 impact area: limit environmental damage and help restore ecosystems.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-v5",
+      "where": "Ecological conservation & restoration"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "LEED boundary",
+    "definition": "The limits of the LEED project, drawn to meet the Minimum Program Requirements and used consistently for every prerequisite and credit.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "project boundary"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "gross floor area",
+    "abbr": "GFA",
+    "definition": "The total floor area of the building, used for rating system selection, project types and size limits.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Rating System Selection"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "unverified"
+  },
+  {
+    "term": "40/60 rule",
+    "definition": "Guidance for choosing between rating systems: under 40% of floor area don't use; over 60% use; in between, the team decides.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rs-selection",
+      "where": "40/60 rule"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "regular building occupants",
+    "definition": "Routine users of a project: staff, residents, hotel guests, inpatients, K–12 students.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "regular building occupants"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "visitors",
+    "definition": "Intermittent users: retail customers, outpatients, occasional volunteers, university classroom students.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "visitors"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Arc",
+    "definition": "The platform where LEED v5 projects are registered and documented.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-v5",
+      "where": "The path to certification"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "addenda",
+    "definition": "Published updates to LEED standards between versions.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "ga-handbook",
+      "where": "Exam maintenance"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "preliminary review",
+    "definition": "GBCI's first review of a submitted application, returned within 20–25 business days.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "cert-guide",
+      "where": "Review"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "final review",
+    "definition": "Optional second review where the team responds to the preliminary review.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "cert-guide",
+      "where": "Review"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "supplemental (appeal) review",
+    "definition": "Optional further review after the final review, with a fee.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "cert-guide",
+      "where": "Review"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "equivalency",
+    "definition": "An accepted alternative to a referenced standard or compliance path, listed in the project priorities library or decided by USGBC.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Getting Started: Equivalencies"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "LEED AP",
+    "definition": "LEED Accredited Professional. A LEED AP with the right specialty on the team earns 1 point (PRc2).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "PRc2 LEED AP"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Prometric",
+    "definition": "The company that delivers GBCI's exams at test centres and online.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "ga-handbook",
+      "where": "Registration"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "Foundations of LEED",
+    "definition": "USGBC document setting out the principles behind LEED: transparency, openness and inclusiveness.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "Preface"
+    },
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  }
+]

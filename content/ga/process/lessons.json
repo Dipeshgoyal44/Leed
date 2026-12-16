@@ -1,0 +1,977 @@
+[
+  {
+    "id": "ga-proc-l01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "order": 1,
+    "title": "What green building and LEED are",
+    "subtitle": "The idea, the tool and what it certifies",
+    "minutes": 5,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "Where, how and what we build",
+        "body": [
+          "A building's impact comes from three places: **where** it sits (patterns of development), **how** it's built (construction and materials), and **how it runs** for its whole life (operation).",
+          "LEED asks about all three. That's why it covers site and transport as well as energy and materials."
+        ],
+        "diagram": {
+          "id": "three-wheres"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "LEED in one line",
+        "body": [
+          "[[LEED]] stands for Leadership in Energy and Environmental Design.",
+          "It's a **voluntary**, **market-driven**, **consensus-based** framework. Teams use it as a guideline while designing and as an assessment at the end."
+        ],
+        "diagram": {
+          "id": "leed-traits"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "What gets certified",
+        "body": [
+          "LEED certifies **projects**: buildings, interiors, existing buildings in operation, and cities.",
+          "It does **not** certify, endorse or promote products, services or companies. A product can only *help* a project earn a credit."
+        ],
+        "diagram": {
+          "id": "certifies-not"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Versions",
+        "body": [
+          "USGBC launched LEED for New Construction v1.0 in **1998**. Versions have been updated as practice and research move on.",
+          "**LEED v5** is the newest. v4 and v4.1 are still open for registration, but your exam is based on **v5 only**."
+        ],
+        "diagram": {
+          "id": "version-line"
+        }
+      },
+      {
+        "kind": "example",
+        "title": "On a real project",
+        "body": [
+          "A façade supplier tells your client their curtain wall is \"LEED certified\".",
+          "That can't be right: LEED doesn't certify products. What the supplier *can* offer is data (for example, on emissions or embodied carbon) that helps **your project** earn credits."
+        ],
+        "diagram": {
+          "id": "certifies-not",
+          "props": {
+            "focus": "product"
+          }
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "\"LEED is a building code.\"",
+            "fix": "It's voluntary. Codes are mandatory; LEED is chosen."
+          },
+          {
+            "trap": "\"This product is LEED certified.\"",
+            "fix": "LEED certifies projects, never products or companies."
+          },
+          {
+            "trap": "Mixing in v4 numbers",
+            "fix": "The exam is LEED v5. Ignore older credit names and points."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l01-q01",
+      "ga-proc-l01-q02",
+      "ga-proc-l01-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: The Case for Green Building, About LEED, History of LEED"
+      },
+      {
+        "id": "rs-selection",
+        "where": "LEED v5 / v4.1 / v4 open for registration"
+      },
+      {
+        "id": "ga-handbook",
+        "where": "Exam version"
+      },
+      {
+        "id": "usgbc-v5",
+        "where": "Rating systems available"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "order": 2,
+    "title": "USGBC and GBCI: who does what",
+    "subtitle": "Two organisations, two jobs",
+    "minutes": 5,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "Write the rules vs check the work",
+        "body": [
+          "[[USGBC]] (U.S. Green Building Council) **develops LEED**: the rating systems, reference guides and education.",
+          "[[GBCI]] (Green Business Certification Inc.) **independently verifies**: it reviews projects for certification and runs the professional credentials, including your exam."
+        ],
+        "diagram": {
+          "id": "usgbc-gbci"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Why keep them apart?",
+        "body": [
+          "USGBC set up GBCI as an **independent** body to manage certification and credentialing. Keeping checker and rule-writer separate protects quality and integrity.",
+          "GBCI also administers other programmes, such as WELL, SITES, TRUE, Parksmart, EDGE and PEER."
+        ],
+        "diagram": {
+          "id": "gbci-programs"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "How a new LEED version is made",
+        "body": [
+          "Volunteer groups and committees develop changes with USGBC staff. The LEED Steering Committee and USGBC Board review them. **Consensus Committees** approve them. Finally USGBC **members vote** to ratify.",
+          "The process follows the Foundations of LEED principles: **transparency, openness and inclusiveness**."
+        ],
+        "diagram": {
+          "id": "dev-flow"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "What USGBC is aiming for",
+        "body": [
+          "USGBC's stated mission is to scale actions that advance **building decarbonization**, **community resilience**, **ecosystem restoration** and **occupant well-being**.",
+          "Notice how this lines up with LEED v5's three impact areas (lesson 6)."
+        ],
+        "diagram": {
+          "id": "impact-three",
+          "props": {
+            "compact": true
+          }
+        }
+      },
+      {
+        "kind": "example",
+        "title": "On a real project",
+        "body": [
+          "Your office is on its first LEED project. The reviewer's comments on your documentation come from **GBCI**.",
+          "Your colleague asking how to book the Green Associate exam: GBCI runs it, delivered by Prometric at a test centre or online."
+        ],
+        "diagram": {
+          "id": "usgbc-gbci",
+          "props": {
+            "focus": "gbci"
+          }
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "\"USGBC reviews my LEED application.\"",
+            "fix": "GBCI does the review. USGBC writes the rating system."
+          },
+          {
+            "trap": "\"GBCI writes LEED credits.\"",
+            "fix": "Credits come from USGBC's volunteer-led, consensus process."
+          },
+          {
+            "trap": "Skipping the member vote",
+            "fix": "A new version is ratified by a vote of USGBC members."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l02-q01",
+      "ga-proc-l02-q02",
+      "ga-proc-l02-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED; Benefits of Using LEED (GBCI verification)"
+      },
+      {
+        "id": "gbci-about",
+        "where": "About GBCI"
+      },
+      {
+        "id": "usgbc-mission",
+        "where": "Mission and vision"
+      },
+      {
+        "id": "ga-handbook",
+        "where": "Identification requirements; Registration process (Prometric delivery)"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "order": 3,
+    "title": "How a project earns its LEED rating",
+    "subtitle": "Prerequisites, points and the four levels",
+    "minutes": 5,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "Must-dos first, then points",
+        "body": [
+          "**Prerequisites** are mandatory and earn nothing. **Credits** are optional, and they're where every point comes from.",
+          "Miss a single prerequisite and the project can't be certified, whatever its points."
+        ],
+        "diagram": {
+          "id": "prereq-credit-flow"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "110 points, four levels",
+        "body": [
+          "Certified 40–49 · Silver 50–59 · Gold 60–79 · Platinum 80+.",
+          "In v5, Platinum also has extra requirements (next screen but one)."
+        ],
+        "diagram": {
+          "id": "points-bar"
+        },
+        "table": {
+          "caption": "Certification levels",
+          "head": [
+            "Level",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Certified",
+              "40–49"
+            ],
+            [
+              "Silver",
+              "50–59"
+            ],
+            [
+              "Gold",
+              "60–79"
+            ],
+            [
+              "Platinum",
+              "80+ and extra v5 requirements"
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Energy holds the biggest share",
+        "body": [
+          "Points available per category in BD+C: New Construction. [[EA]] has 33 of the 110.",
+          "[[IP]] has just 1 point but three prerequisites. [[PR]] is new in v5."
+        ],
+        "diagram": {
+          "id": "category-bars"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Platinum needs four decarbonization targets",
+        "body": [
+          "All prerequisites + at least 80 points + required results in Electrification, Enhanced Energy Efficiency, Renewable Energy and Reduce Embodied Carbon.",
+          "These numbers are for **New Construction**. Core and Shell has its own (for example, 4 Electrification points instead of 5)."
+        ],
+        "diagram": {
+          "id": "platinum-tiles"
+        }
+      },
+      {
+        "kind": "example",
+        "title": "Your office scheme at Schematic Design",
+        "body": [
+          "Six-storey new-build office; the client wants Gold. The early scorecard: all prerequisites on track, 63 points targeted, 9 more \"maybe\".",
+          "63 is Gold, but only just. Teams usually target a cushion above the threshold because some credits can be denied in review. Prerequisites are never a cushion: all must be met."
+        ],
+        "table": {
+          "caption": "Early scorecard",
+          "head": [
+            "Item",
+            "Status"
+          ],
+          "rows": [
+            [
+              "All prerequisites",
+              "on track ✓"
+            ],
+            [
+              "Credits targeted",
+              "63 pts"
+            ],
+            [
+              "\"Maybe\" credits",
+              "+9 pts"
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "\"Prerequisites earn points.\"",
+            "fix": "They don't. They make the project eligible."
+          },
+          {
+            "trap": "\"Platinum = 80 points.\"",
+            "fix": "In v5 it's 80+ and the decarbonization requirements."
+          },
+          {
+            "trap": "Old category names",
+            "fix": "v5 has no Innovation category. Its ideas and Regional Priority now sit in Project Priorities."
+          },
+          {
+            "trap": "Band edges",
+            "fix": "49 is Certified, 50 Silver; 59 is Silver, 60 Gold; 79 is Gold."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l03-q01",
+      "ga-proc-l03-q02",
+      "ga-proc-l03-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED; Rating System Scorecards; LEED Platinum Requirements; Appendix I"
+      },
+      {
+        "id": "cert-guide",
+        "where": "Certify: Certification levels"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "order": 4,
+    "title": "Choosing the right rating system",
+    "subtitle": "BD+C, ID+C, O+M and the 40/60 rule",
+    "minutes": 6,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "The v5 family",
+        "body": [
+          "[[BD+C]]: new buildings and major renovations, either **New Construction** or **Core and Shell**.",
+          "[[ID+C]]: **Commercial Interiors** fit-outs. [[O+M]]: **Existing Buildings** in operation. Plus **LEED for Cities**."
+        ],
+        "diagram": {
+          "id": "rs-family"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "New Construction or Core and Shell?",
+        "body": [
+          "It turns on how much of the gross floor area is finished. **New Construction**: at least **60%** complete. **Core and Shell**: at least **40%** incomplete.",
+          "\"Incomplete\" means no basic floor, wall or ceiling finishes, or no MEP systems needed to occupy the space."
+        ],
+        "diagram": {
+          "id": "nc-vs-cs"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Interiors and existing buildings",
+        "body": [
+          "**ID+C: Commercial Interiors**: interior work only, with no scope on the exterior shell or site. The team installs the furnishings, fixtures and equipment.",
+          "**O+M: Existing Buildings**: whole buildings fully operational and occupied for at least **one year**, improving how they run."
+        ],
+        "table": {
+          "caption": "Which system, by scope",
+          "head": [
+            "Scope",
+            "Rating system"
+          ],
+          "rows": [
+            [
+              "New building, mostly fitted out",
+              "BD+C: New Construction"
+            ],
+            [
+              "New building, mostly shell",
+              "BD+C: Core and Shell"
+            ],
+            [
+              "Tenant fit-out only",
+              "ID+C: Commercial Interiors"
+            ],
+            [
+              "Occupied 1+ year, improving operations",
+              "O+M: Existing Buildings"
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "The 40/60 rule",
+        "body": [
+          "When more than one system seems to fit, assign each square foot to a system, then: **under 40%** → don't use that system; **over 60%** → use it; **40–60%** → the team decides.",
+          "The **whole** gross floor area is certified under **one** rating system."
+        ],
+        "diagram": {
+          "id": "forty-sixty"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Project types inside a system",
+        "body": [
+          "Some credits have extra rules for project types such as schools, healthcare, warehouses or residential. Those rules apply if the type makes up **60% or more** of the gross floor area.",
+          "Example: 75% residential and 25% retail → follow the residential requirements."
+        ],
+        "diagram": {
+          "id": "project-type-split"
+        }
+      },
+      {
+        "kind": "example",
+        "title": "Your speculative office",
+        "body": [
+          "An eight-storey office: the developer fits out the lobby and two floors; six floors are left as shell for future tenants. That's about 75% incomplete, so **BD+C: Core and Shell**.",
+          "Later, a tenant fitting out a floor could pursue **ID+C: Commercial Interiors** for their space."
+        ],
+        "diagram": {
+          "id": "nc-vs-cs",
+          "props": {
+            "complete": 25
+          }
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "Splitting one building across two systems",
+            "fix": "The entire gross floor area goes under a single rating system."
+          },
+          {
+            "trap": "Low-rise housing in BD+C",
+            "fix": "BD+C doesn't cover single-family or multi-family residential under four storeys."
+          },
+          {
+            "trap": "Not sure which system?",
+            "fix": "Check the guidance or consult GBCI before registering."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l04-q01",
+      "ga-proc-l04-q02",
+      "ga-proc-l04-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Getting Started: Rating System Selection; Project Type Requirements; Projects with Incomplete Space"
+      },
+      {
+        "id": "rs-selection",
+        "where": "40/60 rule; LEED v5 rating system descriptions"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "order": 5,
+    "title": "Minimum Program Requirements and the LEED boundary",
+    "subtitle": "The three entry conditions",
+    "minutes": 5,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "Three conditions before anything else",
+        "body": [
+          "[[MPR]]s are the minimum characteristics a project needs to pursue LEED at all. There are three:",
+          "**1** a permanent location on existing land · **2** reasonable LEED boundaries · **3** project size requirements."
+        ],
+        "diagram": {
+          "id": "mpr-three"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "MPR 1: permanent, on existing land",
+        "body": [
+          "LEED judges a project in its context, so it must stay put. Anything designed to move at any point in its life can't pursue LEED.",
+          "Existing land rules out artificial land masses, which can displace and disrupt ecosystems."
+        ],
+        "diagram": {
+          "id": "mpr-land"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "MPR 2: a reasonable boundary",
+        "body": [
+          "Include all contiguous land that supports the building's normal operation: land altered by construction, parking, sidewalks, septic or stormwater treatment, landscaping.",
+          "You can't cut out parts of the building or site to make a credit easier. Marketing must make clear what was certified."
+        ],
+        "diagram": {
+          "id": "site-boundary"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "MPR 3: minimum size",
+        "body": [
+          "**BD+C and O+M**: at least **1,000 sq ft (93 m²)** of gross floor area.",
+          "**ID+C**: at least **250 sq ft (22 m²)**."
+        ],
+        "diagram": {
+          "id": "size-compare"
+        }
+      },
+      {
+        "kind": "example",
+        "title": "The awkward car park",
+        "body": [
+          "Your client's site has a large surface car park used by the building's staff. The team suggests drawing the boundary around the building only, to improve the site credits.",
+          "Not allowed: the car park supports the building's typical operation, so it must sit inside the LEED boundary."
+        ],
+        "diagram": {
+          "id": "site-boundary",
+          "props": {
+            "highlight": "parking"
+          }
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "\"A relocatable classroom can be certified.\"",
+            "fix": "Anything designed to move fails MPR 1."
+          },
+          {
+            "trap": "Boundary drawn tight to dodge a credit",
+            "fix": "Boundaries can't unreasonably exclude land or building."
+          },
+          {
+            "trap": "Size numbers swapped",
+            "fix": "1,000 sq ft for BD+C and O+M; 250 sq ft for ID+C."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l05-q01",
+      "ga-proc-l05-q02",
+      "ga-proc-l05-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Minimum Program Requirements, MPR 1–3"
+      },
+      {
+        "id": "cert-guide",
+        "where": "Register: Minimum Program Requirements"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "order": 6,
+    "title": "Three impact areas, eight categories",
+    "subtitle": "How LEED v5 is organised",
+    "minutes": 6,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "The three impact areas",
+        "body": [
+          "**Decarbonization**: cut operational, embodied, refrigerant and transportation emissions.",
+          "**Quality of life**: health, well-being, resilience and equity. **Ecological conservation and restoration**: limit damage to nature and help restore ecosystems."
+        ],
+        "diagram": {
+          "id": "impact-three"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Every credit links to at least one",
+        "body": [
+          "In v5, every prerequisite and credit is tagged with the impact areas it supports. Some support all three.",
+          "Electrification is decarbonization only; Biodiverse Habitat is ecology only; Compact and Connected Development hits all three."
+        ],
+        "diagram": {
+          "id": "impact-venn"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "The eight credit categories",
+        "body": [
+          "Credits are grouped into eight categories, each with a short code. Tap any code to see its full name.",
+          "Impact areas say **why**; categories say **where in the building** the work happens."
+        ],
+        "diagram": {
+          "id": "category-grid"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "What each category is after",
+        "body": [
+          "Use this as a one-line memory hook for each category."
+        ],
+        "table": {
+          "caption": "Category goals",
+          "head": [
+            "Code",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "IP",
+              "Early, whole-team planning and assessments"
+            ],
+            [
+              "LT",
+              "Location-efficient sites, less car dependence"
+            ],
+            [
+              "SS",
+              "Site ecology, rainwater, heat island, resilience"
+            ],
+            [
+              "WE",
+              "Using less potable water, metering"
+            ],
+            [
+              "EA",
+              "Energy efficiency, electrification, renewables, refrigerants"
+            ],
+            [
+              "MR",
+              "Embodied carbon, healthier materials, less waste"
+            ],
+            [
+              "EQ",
+              "Air, light, sound, comfort, accessibility"
+            ],
+            [
+              "PR",
+              "Regional, project-type and innovative priorities"
+            ]
+          ]
+        }
+      },
+      {
+        "kind": "example",
+        "title": "Synergies on your transit-side scheme",
+        "body": [
+          "Your client picks a compact infill site beside a rail station. That one move supports LT credits, can mean less parking and paving, and so less heat island on site.",
+          "The exam calls these **synergies**. Spotting them early, with the whole team, is the point of the IP category."
+        ],
+        "diagram": {
+          "id": "synergy"
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "\"Quality of Life is a credit category.\"",
+            "fix": "It's an impact area. The categories are IP, LT, SS, WE, EA, MR, EQ, PR."
+          },
+          {
+            "trap": "\"Each credit belongs to exactly one impact area.\"",
+            "fix": "Many credits support two or all three."
+          },
+          {
+            "trap": "Looking for \"Innovation\"",
+            "fix": "It evolved into Project Priorities (PR) in v5."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l06-q01",
+      "ga-proc-l06-q02",
+      "ga-proc-l06-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: LEED's Goals; Getting Started: Credit Categories; Scorecards: Impact Area View; category overviews"
+      },
+      {
+        "id": "usgbc-v5",
+        "where": "Decarbonization / Quality of life / Ecological conservation & restoration"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "order": 7,
+    "title": "From registration to certificate",
+    "subtitle": "The certification process and reviews",
+    "minutes": 6,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "The path in order",
+        "body": [
+          "Set the scope → choose the rating system → confirm the MPRs → **register** (on the Arc platform for v5) → design and document → submit to **GBCI** → review → certified.",
+          "USGBC encourages BD+C teams to register early, ideally **before design**, so goals shape the design."
+        ],
+        "diagram": {
+          "id": "cert-steps"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Review rounds",
+        "body": [
+          "**Preliminary review**: GBCI replies within **20–25 business days**, marking items awarded or pending. The team can accept it as final, or go on to an optional **final review**.",
+          "A **supplemental (appeal) review** is also optional and has a fee. An **expedited review** (10–12 business days) costs extra."
+        ],
+        "diagram": {
+          "id": "review-rounds"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Who's who in the application",
+        "body": [
+          "The **owner** has legal authority over the application, and GBCI responds to the owner above anyone else.",
+          "The **project administrator** manages the application, assigns credits to team members, and checks and submits it. Whoever registers the project is the administrator at first."
+        ],
+        "diagram": {
+          "id": "team-roles"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "When the rules change or don't fit",
+        "body": [
+          "LEED is updated through **addenda**, and the exam is refreshed each year against them.",
+          "If a referenced standard doesn't fit a project, look for an **equivalency** or alternative compliance path in the project priorities library, or ask USGBC to decide one."
+        ],
+        "diagram": {
+          "id": "addenda-flow"
+        }
+      },
+      {
+        "kind": "example",
+        "title": "Your preliminary review comes back",
+        "body": [
+          "Most credits are awarded; two are pending because a drawing was missing. You're already at Gold without them.",
+          "Choice: **accept** the preliminary result as final, or **send the missing drawings** for the final review to try for those two credits."
+        ],
+        "diagram": {
+          "id": "review-rounds",
+          "props": {
+            "highlight": "choice"
+          }
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "\"The final review is mandatory.\"",
+            "fix": "It's optional. You can accept the preliminary review as final."
+          },
+          {
+            "trap": "\"USGBC reviews the application.\"",
+            "fix": "GBCI does the technical review (third-party verification)."
+          },
+          {
+            "trap": "Register after design",
+            "fix": "Registering early, ideally before design, is encouraged for BD+C."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l07-q01",
+      "ga-proc-l07-q02",
+      "ga-proc-l07-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: LEED Certification Process; Getting Started: Rating System Selection, Equivalencies"
+      },
+      {
+        "id": "cert-guide",
+        "where": "Register, Review sections"
+      },
+      {
+        "id": "ga-handbook",
+        "where": "Exam maintenance (addenda)"
+      },
+      {
+        "id": "usgbc-v5",
+        "where": "The path to certification (Arc)"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "order": 8,
+    "title": "Benefits, and who counts as an occupant",
+    "subtitle": "Why owners choose LEED · regular occupants vs visitors",
+    "minutes": 5,
+    "screens": [
+      {
+        "kind": "concept",
+        "title": "Why owners choose LEED",
+        "body": [
+          "The Reference Guide lists benefits across money, environment and people: lower operating costs and higher asset value; less waste to landfill; energy and water savings; habitat and biodiversity; market transparency; healthier, more productive spaces; lower greenhouse gas emissions; and access to incentives such as tax rebates and zoning allowances.",
+          "Tracking resource use also adds to research that later projects can build on."
+        ],
+        "diagram": {
+          "id": "benefits-grid"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Two kinds of occupant",
+        "body": [
+          "**Regular building occupants** are routine users, full- or part-time: staff, residents, hotel guests, inpatients, K–12 students.",
+          "**Visitors** are intermittent users: shoppers, outpatients, occasional volunteers, university classroom students."
+        ],
+        "diagram": {
+          "id": "occupants"
+        }
+      },
+      {
+        "kind": "concept",
+        "title": "Counting them",
+        "body": [
+          "Agree occupancy numbers early and use them consistently across the whole application. Use actual or predicted numbers where possible; if unknown, LEED gives default counts based on floor area.",
+          "Some credits use a **daily average**, others the **peak** (the most people in the building at one time)."
+        ],
+        "diagram": {
+          "id": "average-peak"
+        }
+      },
+      {
+        "kind": "example",
+        "title": "Your medical office building",
+        "body": [
+          "Doctors, nurses, reception staff and cleaners are **regular occupants**. Outpatients coming for appointments are **visitors**.",
+          "If you later design a hospital ward, **inpatients** staying overnight are regular occupants."
+        ],
+        "diagram": {
+          "id": "occupants",
+          "props": {
+            "scenario": "medical"
+          }
+        }
+      },
+      {
+        "kind": "traps",
+        "title": "Exam traps",
+        "body": [],
+        "traps": [
+          {
+            "trap": "Students are always visitors",
+            "fix": "K–12 students are regular occupants; university classroom students are visitors."
+          },
+          {
+            "trap": "Hotel guests are visitors",
+            "fix": "Overnight hotel guests are regular occupants."
+          },
+          {
+            "trap": "Different counts in different credits",
+            "fix": "Use one consistent set of occupancy numbers throughout."
+          }
+        ]
+      }
+    ],
+    "check": [
+      "ga-proc-l08-q01",
+      "ga-proc-l08-q02",
+      "ga-proc-l08-q03"
+    ],
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: Benefits of Using LEED; Getting Started: Project Occupancy"
+      },
+      {
+        "id": "usgbc-glossary-v5",
+        "where": "regular building occupants; visitors"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  }
+]

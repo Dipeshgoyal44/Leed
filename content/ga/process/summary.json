@@ -1,0 +1,48 @@
+{
+  "exam": "ga",
+  "domain": "process",
+  "title": "LEED Process on one page",
+  "blocks": [
+    {
+      "heading": "Who does what",
+      "points": ["USGBC writes LEED (volunteers → committees → member vote).", "GBCI reviews projects and runs credentials.", "LEED certifies projects, never products or companies."],
+      "diagram": { "id": "usgbc-gbci" }
+    },
+    {
+      "heading": "Getting a rating",
+      "points": ["All prerequisites (0 pts) + credits (points).", "110 points: Certified 40 · Silver 50 · Gold 60 · Platinum 80+.", "v5 Platinum adds Electrification, Efficiency, Renewables and Embodied Carbon targets."],
+      "diagram": { "id": "points-bar" }
+    },
+    {
+      "heading": "Choosing a rating system",
+      "points": ["BD+C (New Construction ≥60% complete; Core and Shell ≥40% incomplete) · ID+C · O+M (occupied ≥1 year).", "40/60 rule; one system for the whole floor area.", "Project-type rules apply at ≥60% of floor area."],
+      "diagram": { "id": "forty-sixty" }
+    },
+    {
+      "heading": "Minimum Program Requirements",
+      "points": ["Permanent location on existing land.", "Reasonable LEED boundary (include parking, landscaping, stormwater, land altered by construction).", "Size: 1,000 sq ft for BD+C and O+M; 250 sq ft for ID+C."],
+      "diagram": { "id": "site-boundary" }
+    },
+    {
+      "heading": "How v5 is organised",
+      "points": ["3 impact areas: decarbonization; quality of life; ecological conservation and restoration.", "8 categories: IP · LT · SS · WE · EA · MR · EQ · PR.", "Many credits support more than one impact area."],
+      "diagram": { "id": "impact-venn" }
+    },
+    {
+      "heading": "Certification steps",
+      "points": ["Scope → rating system → MPRs → register (Arc) → document → GBCI review → certified.", "Preliminary review (20–25 business days) → optional final → optional appeal (fee).", "Owner has control; project administrator manages."],
+      "diagram": { "id": "cert-steps" }
+    },
+    {
+      "heading": "Occupants",
+      "points": ["Regular: staff, residents, hotel guests, inpatients, K–12 students.", "Visitors: shoppers, outpatients, occasional volunteers, university classroom students.", "One consistent set of numbers; daily average vs peak."],
+      "diagram": { "id": "occupants" }
+    }
+  ],
+  "sources": [
+    { "id": "rg-bdc", "where": "Preface; Getting Started; MPRs; Scorecards; Appendix I" },
+    { "id": "cert-guide", "where": "Register; Review; Certify" },
+    { "id": "rs-selection", "where": "40/60 rule" }
+  ],
+  "lastChecked": "2026-12-16"
+}

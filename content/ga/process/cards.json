@@ -1,0 +1,572 @@
+[
+  {
+    "id": "ga-proc-l01-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "front": "What does LEED stand for?",
+    "back": "Leadership in Energy and Environmental Design.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "front": "Three words USGBC uses to describe LEED",
+    "back": "Voluntary · market-driven · consensus-based.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "front": "Can a product be LEED certified?",
+    "back": "No. LEED certifies projects, never products, services or companies.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: About LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l01-c04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l01",
+    "front": "First LEED version and year",
+    "back": "LEED for New Construction v1.0, 1998, by USGBC.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "front": "USGBC's job vs GBCI's job",
+    "back": "USGBC develops LEED. GBCI independently verifies projects and runs the professional credentials.",
+    "frontDiagram": {
+      "id": "usgbc-gbci"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface"
+      },
+      {
+        "id": "gbci-about",
+        "where": "About GBCI"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "front": "Last step before a new LEED version is adopted",
+    "back": "Ratification vote by USGBC members (after approval by the Consensus Committees).",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface: History of LEED"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "front": "Foundations of LEED: three principles",
+    "back": "Transparency · openness · inclusiveness.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l02-c04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l02",
+    "front": "Who delivers the Green Associate exam?",
+    "back": "Prometric, on GBCI's behalf: at a test centre or online with a remote proctor.",
+    "sources": [
+      {
+        "id": "ga-handbook",
+        "where": "Registration; Exam security"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l03",
+    "front": "Prerequisite vs credit",
+    "back": "Prerequisite: mandatory, 0 points. Credit: optional, earns points.",
+    "frontDiagram": {
+      "id": "prereq-credit-flow"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface; Scorecards"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l03",
+    "front": "The four levels and their points",
+    "back": "Certified 40–49 · Silver 50–59 · Gold 60–79 · Platinum 80+ (with extra v5 requirements).",
+    "frontDiagram": {
+      "id": "points-bar"
+    },
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Certification levels"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l03",
+    "front": "Total points in LEED v5 BD+C",
+    "back": "110.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Scorecards"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-c04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc-nc",
+    "lessonId": "ga-proc-l03",
+    "front": "Platinum extras, BD+C: New Construction",
+    "back": "Electrification 5 pts · Enhanced Energy Efficiency 8 pts · Renewable Energy 100% of site energy · Reduce Embodied Carbon 20%.",
+    "frontDiagram": {
+      "id": "platinum-tiles"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Appendix I"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l03-c05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l03",
+    "front": "What happened to the Innovation category in v5?",
+    "back": "It evolved into Project Priorities (PR). Regional Priority is now a pathway inside it.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Project Priorities: Overview; PRc1"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l04",
+    "front": "New Construction vs Core and Shell threshold",
+    "back": "NC: at least 60% of floor area complete. CS: at least 40% incomplete.",
+    "frontDiagram": {
+      "id": "nc-vs-cs"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Selection"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l04",
+    "front": "The 40/60 rule",
+    "back": "Under 40% → don't use that system. Over 60% → use it. 40–60% → team decides.",
+    "frontDiagram": {
+      "id": "forty-sixty"
+    },
+    "sources": [
+      {
+        "id": "rs-selection",
+        "where": "40/60 rule"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "om",
+    "lessonId": "ga-proc-l04",
+    "front": "O+M: Existing Buildings needs…",
+    "back": "A whole building fully operational and occupied for at least one year.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Selection"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-c04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l04",
+    "front": "When do project-type requirements apply?",
+    "back": "When that type is 60% or more of the gross floor area.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Project Type Requirements"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l04-c05",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc",
+    "lessonId": "ga-proc-l04",
+    "front": "BD+C excludes which housing?",
+    "back": "Single-family and multi-family residential buildings under four storeys.",
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Rating System Selection"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "front": "The three Minimum Program Requirements",
+    "back": "1 Permanent location on existing land · 2 Reasonable LEED boundaries · 3 Project size requirements.",
+    "frontDiagram": {
+      "id": "mpr-three"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPRs"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "front": "Minimum size: BD+C and O+M vs ID+C",
+    "back": "BD+C and O+M: 1,000 sq ft (93 m²). ID+C: 250 sq ft (22 m²).",
+    "frontDiagram": {
+      "id": "size-compare"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 3"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l05-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l05",
+    "front": "What must be inside the LEED boundary?",
+    "back": "All contiguous land that supports the project's normal operation: land altered by construction, parking, sidewalks, septic or stormwater treatment, landscaping.",
+    "frontDiagram": {
+      "id": "site-boundary"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "MPR 2"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l06",
+    "front": "LEED v5's three impact areas",
+    "back": "Decarbonization · quality of life · ecological conservation and restoration.",
+    "frontDiagram": {
+      "id": "impact-three"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Preface"
+      },
+      {
+        "id": "usgbc-v5",
+        "where": "Impact areas"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l06",
+    "front": "The eight credit categories (codes)",
+    "back": "IP · LT · SS · WE · EA · MR · EQ · PR.",
+    "frontDiagram": {
+      "id": "category-grid"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Credit Categories"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l06-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "bdc-nc",
+    "lessonId": "ga-proc-l06",
+    "front": "Which BD+C category has the most points?",
+    "back": "Energy and Atmosphere: 33 of 110 (New Construction).",
+    "frontDiagram": {
+      "id": "category-bars"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Scorecards"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "front": "GBCI review times",
+    "back": "Standard: 20–25 business days per review. Expedited (extra fee): 10–12.",
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Review"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "front": "Review rounds in order",
+    "back": "Preliminary → optional final → optional supplemental (appeal, fee).",
+    "frontDiagram": {
+      "id": "review-rounds"
+    },
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Review"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-c03",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "front": "Owner vs project administrator",
+    "back": "Owner: legal authority, ultimate control. Administrator: manages, checks and submits the application.",
+    "frontDiagram": {
+      "id": "team-roles"
+    },
+    "sources": [
+      {
+        "id": "cert-guide",
+        "where": "Project team roles"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l07-c04",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l07",
+    "front": "How LEED is updated between versions",
+    "back": "Addenda. Equivalencies and alternative paths go in the project priorities library.",
+    "sources": [
+      {
+        "id": "ga-handbook",
+        "where": "Exam maintenance"
+      },
+      {
+        "id": "rg-bdc",
+        "where": "Equivalencies"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-c01",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "front": "Regular occupant or visitor? Hotel guest · outpatient · K–12 student · university classroom student",
+    "back": "Hotel guest: regular · outpatient: visitor · K–12 student: regular · university classroom student: visitor.",
+    "frontDiagram": {
+      "id": "occupants"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Project Occupancy"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "id": "ga-proc-l08-c02",
+    "exam": "ga",
+    "domain": "process",
+    "ratingSystem": "general",
+    "lessonId": "ga-proc-l08",
+    "front": "Daily average vs peak occupancy",
+    "back": "Average: typical 24-hour day. Peak: the most people present at one time.",
+    "frontDiagram": {
+      "id": "average-peak"
+    },
+    "sources": [
+      {
+        "id": "rg-bdc",
+        "where": "Average versus Peak Occupancy"
+      }
+    ],
+    "lastChecked": "2026-12-16",
+    "status": "verified"
+  }
+]

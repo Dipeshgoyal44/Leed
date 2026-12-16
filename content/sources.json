@@ -1,0 +1,65 @@
+[
+  {
+    "id": "ga-handbook",
+    "title": "LEED Green Associate Candidate Handbook",
+    "publisher": "GBCI / USGBC",
+    "edition": "Updated September 2026",
+    "url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-green-associate-candidate-handbook"
+  },
+  {
+    "id": "ap-handbook",
+    "title": "LEED AP with Specialty Candidate Handbook",
+    "publisher": "GBCI / USGBC",
+    "edition": "Updated October 2026",
+    "url": "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-ap-with-specialty-candidate-handbook"
+  },
+  {
+    "id": "rg-bdc",
+    "title": "LEED v5 Reference Guide for Building Design and Construction",
+    "publisher": "USGBC",
+    "edition": "July 2026 Edition",
+    "note": "Paraphrased only. The guide's text is copyrighted and is not reproduced here."
+  },
+  {
+    "id": "cert-guide",
+    "title": "Guide to LEED Certification: Commercial",
+    "publisher": "USGBC",
+    "url": "https://www.usgbc.org/resources/guide-leed-certification-commerical"
+  },
+  {
+    "id": "rs-selection",
+    "title": "LEED Rating System Selection Guidance",
+    "publisher": "USGBC",
+    "url": "https://www.usgbc.org/leed-tools/rating-system-selection-guidance"
+  },
+  {
+    "id": "usgbc-v5",
+    "title": "LEED v5 (product page)",
+    "publisher": "USGBC",
+    "url": "https://www.usgbc.org/leed/v5"
+  },
+  {
+    "id": "usgbc-mission",
+    "title": "USGBC Mission and vision",
+    "publisher": "USGBC",
+    "url": "https://www.usgbc.org/about/mission-vision"
+  },
+  {
+    "id": "gbci-about",
+    "title": "About GBCI",
+    "publisher": "GBCI",
+    "url": "https://www.gbci.org/about"
+  },
+  {
+    "id": "usgbc-glossary-v5",
+    "title": "LEED v5 Glossary",
+    "publisher": "USGBC",
+    "url": "https://www.usgbc.org/glossary/v5"
+  },
+  {
+    "id": "app-example",
+    "title": "Illustrative example written for this app",
+    "publisher": "LEED Sprout",
+    "note": "A made-up project situation used to apply verified rules. Not a real project."
+  }
+]
