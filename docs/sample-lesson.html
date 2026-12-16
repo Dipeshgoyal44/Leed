@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>LEED Sprout: sample lesson preview</title>
+<style>
+  :root {
+    --bg: #F2F2F7; --card: #FFFFFF; --text: #1C1C1E; --muted: #3C3C43; --line: #D1D1D6;
+    --accent: #2E7D4F; --accent-soft: #E3F2E8; --ok: #1F7A3E; --ok-soft: #E2F4E7; --bad: #B3261E; --bad-soft: #FBE7E5;
+    --warn: #8A5A00; --warn-soft: #FFF3D6;
+    /* category colours: one set, used in every diagram */
+    --ip: #8E3B46; --lt: #C46A1B; --ss: #5B7F2A; --we: #1F6F7A; --ea: #C2412D; --mr: #7A5230; --eq: #6B3F7A; --pr: #5D6F8C;
+    --lvl-none: #C7C7CC; --lvl-cert: #8FBF9F; --lvl-silver: #A7AEB8; --lvl-gold: #D4A72C; --lvl-plat: #5E6A75;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000; --card: #1C1C1E; --text: #F2F2F7; --muted: #D1D1D6; --line: #3A3A3C;
+      --accent: #5BC27E; --accent-soft: #16301F; --ok: #6FD08F; --ok-soft: #14301D; --bad: #FF8A80; --bad-soft: #3A1715;
+      --warn: #FFCC66; --warn-soft: #3A2E10;
+      --ip: #D46B78; --lt: #F0954A; --ss: #9BC25A; --we: #4FB8C4; --ea: #F2735C; --mr: #C49268; --eq: #B88BC9; --pr: #9AAACB;
+      --lvl-none: #48484A; --lvl-cert: #4E8A62; --lvl-silver: #8E96A0; --lvl-gold: #C9A23A; --lvl-plat: #A9B4BF;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+  main { max-width: 480px; margin: 0 auto; padding: 12px 16px 48px; }
+  .note { background: var(--warn-soft); color: var(--text); border-radius: 12px; padding: 12px 14px; font-size: 15px; margin: 8px 0 20px; }
+  h1 { font-size: 34px; line-height: 1.15; font-weight: 700; margin: 8px 0 4px; letter-spacing: -0.4px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .screen-label { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 28px 4px 8px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px 16px; margin-bottom: 12px; }
+  .card h2 { font-size: 22px; line-height: 1.25; margin: 0 0 8px; }
+  .card p { margin: 0 0 10px; }
+  .card p:last-child { margin-bottom: 0; }
+  svg { display: block; width: 100%; height: auto; margin: 10px 0 12px; }
+  svg text { fill: var(--text); font-family: inherit; }
+  .chip { display: inline-block; font-size: 15px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin: 0 6px 6px 0; }
+  abbr { text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+  .src { font-size: 15px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; margin-top: 12px; }
+  .trap { background: var(--warn-soft); border-radius: 12px; padding: 12px 14px; margin: 8px 0; }
+  .trap b { color: var(--warn); }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 6px 0 10px; }
+  td, th { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 15px; color: var(--muted); font-weight: 600; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+  /* questions */
+  .q-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .q-stem { font-weight: 600; font-size: 18px; margin: 4px 0 12px; }
+  .opt { display: block; width: 100%; min-height: 52px; text-align: left; font: inherit; color: var(--text);
+    background: var(--bg); border: 2px solid transparent; border-radius: 12px; padding: 12px 14px; margin: 0 0 8px; cursor: pointer; }
+  .opt:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .opt.right { border-color: var(--ok); background: var(--ok-soft); }
+  .opt.wrong { border-color: var(--bad); background: var(--bad-soft); }
+  .why { display: none; font-size: 16px; margin: -2px 4px 10px; padding-left: 10px; border-left: 3px solid var(--line); }
+  .answered .why { display: block; }
+  .sure { display: none; margin: 12px 0 4px; }
+  .answered .sure { display: block; }
+  .sure-row { display: flex; gap: 8px; }
+  .sure-row button { flex: 1; min-height: 48px; font: inherit; font-size: 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+  .sure-row button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .report { margin-top: 12px; min-height: 44px; font: inherit; font-size: 16px; color: var(--accent); background: none; border: none; padding: 0; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+  <div class="note"><b>Design preview, not the app.</b> In the app each block below is its own full screen, and you swipe forward. Tap answers to see the feedback. This page follows your phone's light/dark setting.</div>
+
+  <p class="sub" style="margin:0">Green Associate · LEED Process · Lesson 3 · about 5 min</p>
+  <h1>How a project earns its LEED rating</h1>
+  <p class="sub">Prerequisites, points and the four levels</p>
+
+  <!-- SCREEN 1 -->
+  <div class="screen-label">Screen 1 of 6 · The two kinds of requirement</div>
+  <section class="card">
+    <h2>Must-dos first, then points</h2>
+    <svg viewBox="0 0 340 170" role="img" aria-labelledby="d1t d1d">
+      <title id="d1t">Prerequisites lead to credits, which lead to a rating</title>
+      <desc id="d1d">Three boxes from left to right. First: All prerequisites, required, worth 0 points. An arrow leads through a gate to the second: Credits, optional, earn points. A third arrow leads to: Total points decide the level.</desc>
+      <rect x="4" y="30" width="96" height="104" rx="12" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+      <text x="52" y="62" text-anchor="middle" font-size="14" font-weight="700">Prerequisites</text>
+      <text x="52" y="86" text-anchor="middle" font-size="13">ALL required</text>
+      <text x="52" y="106" text-anchor="middle" font-size="13">0 points</text>
+      <path d="M104 82 h28" stroke="var(--muted)" stroke-width="2.5" marker-end="url(#arr)"/>
+      <rect x="138" y="30" width="96" height="104" rx="12" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.5"/>
+      <text x="186" y="62" text-anchor="middle" font-size="14" font-weight="700">Credits</text>
+      <text x="186" y="86" text-anchor="middle" font-size="13">you choose</text>
+      <text x="186" y="106" text-anchor="middle" font-size="13">earn points</text>
+      <path d="M238 82 h28" stroke="var(--muted)" stroke-width="2.5" marker-end="url(#arr)"/>
+      <rect x="272" y="30" width="64" height="104" rx="12" fill="var(--accent)"/>
+      <text x="304" y="70" text-anchor="middle" font-size="13" font-weight="700" style="fill:#fff">Total</text>
+      <text x="304" y="90" text-anchor="middle" font-size="13" style="fill:#fff">→ level</text>
+      <text x="118" y="158" text-anchor="middle" font-size="12">miss one = no certification</text>
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="var(--muted)"/></marker></defs>
+    </svg>
+    <p><b>Prerequisites</b> are mandatory and earn nothing. <b>Credits</b> are optional and are where every point comes from.</p>
+    <p class="src">Source: LEED v5 Reference Guide BD+C (July 2026), Preface “About LEED” and Rating System Scorecards · checked 16 Dec 2026</p>
+  </section>
+
+  <!-- SCREEN 2 -->
+  <div class="screen-label">Screen 2 of 6 · The point scale</div>
+  <section class="card">
+    <h2>110 points, four levels</h2>
+    <svg viewBox="0 0 340 120" role="img" aria-labelledby="d2t d2d">
+      <title id="d2t">LEED certification levels on a 110-point bar</title>
+      <desc id="d2d">A bar from 0 to 110 points. 0 to 39: not certified. 40 to 49: Certified. 50 to 59: Silver. 60 to 79: Gold. 80 to 110: Platinum, marked with a star because v5 adds extra requirements.</desc>
+      <!-- scale: 0..110 -> 10..330 (2.909 px/pt) -->
+      <rect x="10"  y="40" width="116" height="34" fill="var(--lvl-none)" rx="6"/>
+      <rect x="126" y="40" width="29"  height="34" fill="var(--lvl-cert)"/>
+      <rect x="155" y="40" width="29"  height="34" fill="var(--lvl-silver)"/>
+      <rect x="184" y="40" width="58"  height="34" fill="var(--lvl-gold)"/>
+      <rect x="242" y="40" width="88"  height="34" fill="var(--lvl-plat)" rx="6"/>
+      <text x="68"  y="30" text-anchor="middle" font-size="12">not certified</text>
+      <text x="140" y="30" text-anchor="middle" font-size="12" font-weight="700">Cert.</text>
+      <text x="170" y="22" text-anchor="middle" font-size="12" font-weight="700">Silver</text>
+      <text x="213" y="30" text-anchor="middle" font-size="12" font-weight="700">Gold</text>
+      <text x="286" y="30" text-anchor="middle" font-size="12" font-weight="700">Platinum ★</text>
+      <g font-size="13" text-anchor="middle">
+        <text x="10" y="94">0</text><text x="126" y="94">40</text><text x="155" y="110">50</text>
+        <text x="184" y="94">60</text><text x="242" y="94">80</text><text x="330" y="94">110</text>
+      </g>
+    </svg>
+    <table aria-label="Certification levels">
+      <tr><td style="white-space:nowrap"><span class="dot" style="background:var(--lvl-cert)"></span>Certified</td><td class="n">40–49 pts</td></tr>
+      <tr><td style="white-space:nowrap"><span class="dot" style="background:var(--lvl-silver)"></span>Silver</td><td class="n">50–59 pts</td></tr>
+      <tr><td style="white-space:nowrap"><span class="dot" style="background:var(--lvl-gold)"></span>Gold</td><td class="n">60–79 pts</td></tr>
+      <tr><td style="white-space:nowrap"><span class="dot" style="background:var(--lvl-plat)"></span>Platinum ★</td><td class="n">80+ pts</td></tr>
+    </table>
+    <p>★ In v5, Platinum also has extra requirements (screen 4).</p>
+    <p class="src">Source: USGBC “Guide to LEED Certification: Commercial”, Certify section; 110 total from Reference Guide BD+C scorecards · checked 16 Dec 2026</p>
+  </section>
+
+  <!-- SCREEN 3 -->
+  <div class="screen-label">Screen 3 of 6 · Where the points are</div>
+  <section class="card">
+    <h2>Energy holds the biggest share</h2>
+    <p>BD+C: New Construction, points available per <abbr title="A group of related prerequisites and credits, such as Water Efficiency">category</abbr>:</p>
+    <svg viewBox="0 0 340 250" role="img" aria-labelledby="d3t d3d">
+      <title id="d3t">Points per category, LEED v5 BD+C New Construction</title>
+      <desc id="d3d">Horizontal bars. Energy and Atmosphere 33. Materials and Resources 18. Location and Transportation 15. Indoor Environmental Quality 13. Sustainable Sites 11. Project Priorities 10. Water Efficiency 9. Integrative Process, Planning and Assessments 1. Total 110.</desc>
+      <!-- 33 pts -> 230px ; 6.97 px/pt ; bars start x=58 -->
+      <g font-size="14">
+        <text x="0" y="22"  font-weight="700">EA</text><rect x="58" y="8"   width="230" height="20" rx="4" fill="var(--ea)"/><text x="294" y="23">33</text>
+        <text x="0" y="52"  font-weight="700">MR</text><rect x="58" y="38"  width="125" height="20" rx="4" fill="var(--mr)"/><text x="189" y="53">18</text>
+        <text x="0" y="82"  font-weight="700">LT</text><rect x="58" y="68"  width="105" height="20" rx="4" fill="var(--lt)"/><text x="169" y="83">15</text>
+        <text x="0" y="112" font-weight="700">EQ</text><rect x="58" y="98"  width="91"  height="20" rx="4" fill="var(--eq)"/><text x="155" y="113">13</text>
+        <text x="0" y="142" font-weight="700">SS</text><rect x="58" y="128" width="77"  height="20" rx="4" fill="var(--ss)"/><text x="141" y="143">11</text>
+        <text x="0" y="172" font-weight="700">PR</text><rect x="58" y="158" width="70"  height="20" rx="4" fill="var(--pr)"/><text x="134" y="173">10</text>
+        <text x="0" y="202" font-weight="700">WE</text><rect x="58" y="188" width="63"  height="20" rx="4" fill="var(--we)"/><text x="127" y="203">9</text>
+        <text x="0" y="232" font-weight="700">IP</text><rect x="58" y="218" width="7"   height="20" rx="2" fill="var(--ip)"/><text x="71"  y="233">1</text>
+      </g>
+    </svg>
+    <p>Tap any code for its full name. Note <abbr title="Integrative Process, Planning and Assessments">IP</abbr> has 1 point but three prerequisites, and <abbr title="Project Priorities: the v5 category that grew out of the old Innovation category">PR</abbr> is new in v5.</p>
+    <p class="src">Source: LEED v5 Reference Guide BD+C (July 2026), Rating System Scorecards, Credit Category View · checked 16 Dec 2026</p>
+  </section>
+
+  <!-- SCREEN 4 -->
+  <div class="screen-label">Screen 4 of 6 · Platinum is more than 80</div>
+  <section class="card">
+    <h2>Platinum also needs four decarbonization targets</h2>
+    <svg viewBox="0 0 340 200" role="img" aria-labelledby="d4t d4d">
+      <title id="d4t">Four extra requirements for LEED v5 Platinum, BD+C New Construction</title>
+      <desc id="d4d">Four tiles. Electrification credit: 5 points required. Enhanced Energy Efficiency credit: 8 points required. Renewable Energy credit: 100 percent of site energy from renewable tiers. Reduce Embodied Carbon credit: 20 percent reduction.</desc>
+      <g>
+        <rect x="2" y="2" width="164" height="92" rx="12" fill="none" stroke="var(--ea)" stroke-width="2.5"/>
+        <path d="M30 26 l-10 22 h10 l-6 20 l18 -28 h-10 l6 -14z" fill="var(--ea)"/>
+        <text x="54" y="34" font-size="13" font-weight="700">Electrification</text>
+        <text x="54" y="54" font-size="13">EAc1</text>
+        <text x="54" y="78" font-size="16" font-weight="700">5 pts</text>
+      </g>
+      <g>
+        <rect x="174" y="2" width="164" height="92" rx="12" fill="none" stroke="var(--ea)" stroke-width="2.5"/>
+        <path d="M190 66 a26 26 0 0 1 52 0" fill="none" stroke="var(--ea)" stroke-width="4"/><path d="M216 66 l14 -16" stroke="var(--ea)" stroke-width="4" stroke-linecap="round"/>
+        <text x="250" y="34" font-size="13" font-weight="700">Efficiency</text>
+        <text x="250" y="54" font-size="13">EAc3</text>
+        <text x="250" y="78" font-size="16" font-weight="700">8 pts</text>
+      </g>
+      <g>
+        <rect x="2" y="104" width="164" height="92" rx="12" fill="none" stroke="var(--ea)" stroke-width="2.5"/>
+        <circle cx="30" cy="150" r="9" fill="var(--ea)"/>
+        <g stroke="var(--ea)" stroke-width="3" stroke-linecap="round"><path d="M30 128v-6M30 178v-6M8 150h6M46 150h6M15 135l4 4M41 161l4 4M15 165l4-4M41 139l4-4"/></g>
+        <text x="58" y="136" font-size="13" font-weight="700">Renewables</text>
+        <text x="58" y="156" font-size="13">EAc4</text>
+        <text x="58" y="180" font-size="16" font-weight="700">100%</text>
+      </g>
+      <g>
+        <rect x="174" y="104" width="164" height="92" rx="12" fill="none" stroke="var(--mr)" stroke-width="2.5"/>
+        <rect x="186" y="132" width="36" height="10" fill="var(--mr)"/><rect x="186" y="150" width="36" height="10" fill="var(--mr)"/><rect x="186" y="168" width="22" height="10" fill="var(--mr)"/>
+        <text x="232" y="136" font-size="13" font-weight="700">Embodied CO₂</text>
+        <text x="232" y="156" font-size="13">MRc2</text>
+        <text x="232" y="180" font-size="16" font-weight="700">−20%</text>
+      </g>
+    </svg>
+    <p>All prerequisites + at least 80 points + these four. The numbers above are for <b>New Construction</b>; Core and Shell has its own (for example, 4 Electrification points).</p>
+    <p class="src">Source: LEED v5 Reference Guide BD+C (July 2026), “LEED Platinum Requirements” and Appendix I · checked 16 Dec 2026</p>
+  </section>
+
+  <!-- SCREEN 5 -->
+  <div class="screen-label">Screen 5 of 6 · On a real project</div>
+  <section class="card">
+    <h2>Your office scheme at Schematic Design</h2>
+    <p>Six-storey office, new build. The client wants Gold. Your consultant’s early scorecard:</p>
+    <table aria-label="Example scorecard">
+      <tr><th>Item</th><th class="n">Status</th></tr>
+      <tr><td>All prerequisites</td><td class="n">on track ✓</td></tr>
+      <tr><td>Credits targeted</td><td class="n">63 pts</td></tr>
+      <tr><td>“Maybe” credits</td><td class="n">+9 pts</td></tr>
+    </table>
+    <p>63 is Gold, but only just. Good teams target a cushion above the threshold, because some credits get denied in review. The prerequisites are not a cushion: they must all be met.</p>
+    <p class="src">Illustrative example written for this app (not from a real project).</p>
+  </section>
+
+  <!-- SCREEN 6 -->
+  <div class="screen-label">Screen 6 of 6 · Exam traps</div>
+  <section class="card">
+    <h2>Watch for these</h2>
+    <div class="trap"><b>⚠ “Prerequisites earn points.”</b> They don’t. They earn eligibility.</div>
+    <div class="trap"><b>⚠ “Platinum = 80 points.”</b> In v5 it’s 80+ <i>and</i> the decarbonization requirements.</div>
+    <div class="trap"><b>⚠ Old category names.</b> v5 has no Innovation category. Its ideas, and Regional Priority, live in <abbr title="Project Priorities">PR</abbr>.</div>
+    <div class="trap"><b>⚠ Silver vs Gold edges.</b> 59 is Silver; 60 is Gold.</div>
+    <p class="src">Source: as screens 1–4 · checked 16 Dec 2026</p>
+  </section>
+
+  <!-- QUESTIONS -->
+  <div class="screen-label">Quick check · 5 questions</div>
+  <p class="sub" style="margin:0 4px 10px">In the app, a lesson ends with 3 of these; the other 2 go into the practice bank. Shown together here so you can judge the style.</p>
+
+  <section class="card q" data-id="ga-proc-l03-q01">
+    <div class="q-meta"><span class="chip">Recall</span><span class="chip">LEED Process</span></div>
+    <p class="q-stem">A project meets every prerequisite and earns 58 points. What level does it achieve?</p>
+    <button class="opt" data-ok="0">Certified</button><p class="why">Wrong: Certified is 40–49. 58 is past that band.</p>
+    <button class="opt" data-ok="1">Silver</button><p class="why">Right: Silver covers 50–59.</p>
+    <button class="opt" data-ok="0">Gold</button><p class="why">Wrong: Gold starts at 60, two points higher.</p>
+    <button class="opt" data-ok="0">Platinum</button><p class="why">Wrong: Platinum needs 80+ plus the v5 decarbonization requirements.</p>
+    <div class="sure"><p style="margin:0 0 8px">How sure were you?</p><div class="sure-row"><button aria-pressed="false">Guessed</button><button aria-pressed="false">Fairly</button><button aria-pressed="false">Certain</button></div></div>
+    <button class="report">Report a problem</button>
+    <p class="src">ID ga-proc-l03-q01 · Source: USGBC Guide to LEED Certification: Commercial · checked 16 Dec 2026</p>
+  </section>
+
+  <section class="card q" data-id="ga-proc-l03-q02">
+    <div class="q-meta"><span class="chip">Scenario</span><span class="chip">LEED Process</span></div>
+    <p class="q-stem">To save money, a team drops Fundamental Commissioning (a prerequisite) but targets credits worth 70 points. What happens?</p>
+    <button class="opt" data-ok="0">It earns Gold, because 70 is in the 60–79 band.</button><p class="why">Wrong: points only count once every prerequisite is met.</p>
+    <button class="opt" data-ok="0">It earns Silver: a missing prerequisite costs 10 points.</button><p class="why">Wrong: there is no point penalty. A missing prerequisite blocks certification altogether.</p>
+    <button class="opt" data-ok="1">It cannot be certified until the prerequisite is met.</button><p class="why">Right: every prerequisite is mandatory, whatever the point total.</p>
+    <button class="opt" data-ok="0">It earns Certified, the lowest level.</button><p class="why">Wrong: even Certified needs every prerequisite.</p>
+    <div class="sure"><p style="margin:0 0 8px">How sure were you?</p><div class="sure-row"><button aria-pressed="false">Guessed</button><button aria-pressed="false">Fairly</button><button aria-pressed="false">Certain</button></div></div>
+    <button class="report">Report a problem</button>
+    <p class="src">ID ga-proc-l03-q02 · Source: Reference Guide BD+C (July 2026), Preface and Scorecards (EAp3 listed as Required) · checked 16 Dec 2026</p>
+  </section>
+
+  <section class="card q" data-id="ga-proc-l03-q03">
+    <div class="q-meta"><span class="chip">Diagram</span><span class="chip">LEED Process</span></div>
+    <p class="q-stem">This chart shows points available per category in BD+C: New Construction. Which category is bar X?</p>
+    <svg viewBox="0 0 340 110" role="img" aria-labelledby="dq3t dq3d">
+      <title id="dq3t">Bar chart with one highlighted bar labelled X</title>
+      <desc id="dq3d">Four unlabelled grey bars of medium length and one long highlighted bar labelled X, the longest on the chart.</desc>
+      <rect x="10" y="6"  width="230" height="16" rx="4" fill="var(--accent)"/><text x="248" y="19" font-size="14" font-weight="700">X</text>
+      <rect x="10" y="30" width="125" height="16" rx="4" fill="var(--lvl-none)"/>
+      <rect x="10" y="54" width="105" height="16" rx="4" fill="var(--lvl-none)"/>
+      <rect x="10" y="78" width="91"  height="16" rx="4" fill="var(--lvl-none)"/>
+    </svg>
+    <button class="opt" data-ok="1">Energy and Atmosphere</button><p class="why">Right: EA has 33 points, the most of any category.</p>
+    <button class="opt" data-ok="0">Materials and Resources</button><p class="why">Wrong: MR has 18 in New Construction (21 in Core and Shell).</p>
+    <button class="opt" data-ok="0">Location and Transportation</button><p class="why">Wrong: LT has 15.</p>
+    <button class="opt" data-ok="0">Indoor Environmental Quality</button><p class="why">Wrong: EQ has 13.</p>
+    <div class="sure"><p style="margin:0 0 8px">How sure were you?</p><div class="sure-row"><button aria-pressed="false">Guessed</button><button aria-pressed="false">Fairly</button><button aria-pressed="false">Certain</button></div></div>
+    <button class="report">Report a problem</button>
+    <p class="src">ID ga-proc-l03-q03 · Source: Reference Guide BD+C (July 2026), Rating System Scorecards · checked 16 Dec 2026</p>
+  </section>
+
+  <section class="card q" data-id="ga-proc-l03-q04">
+    <div class="q-meta"><span class="chip">Application</span><span class="chip">LEED Process</span></div>
+    <p class="q-stem">A New Construction project meets every prerequisite and earns 86 points, but its Reduce Embodied Carbon target is not met. Which statement is correct?</p>
+    <button class="opt" data-ok="0">It is Platinum, because 86 is above 80.</button><p class="why">Wrong: in v5, points alone are not enough for Platinum.</p>
+    <button class="opt" data-ok="1">It does not meet the v5 Platinum requirements.</button><p class="why">Right: Platinum also needs the required results in Electrification, Enhanced Energy Efficiency, Renewable Energy and Reduce Embodied Carbon.</p>
+    <button class="opt" data-ok="0">It must add 10 more points to make up for embodied carbon.</button><p class="why">Wrong: extra points can’t stand in for the specific Platinum requirements.</p>
+    <button class="opt" data-ok="0">Embodied carbon only matters for Core and Shell projects.</button><p class="why">Wrong: both New Construction and Core and Shell list Reduce Embodied Carbon in their Platinum requirements.</p>
+    <div class="sure"><p style="margin:0 0 8px">How sure were you?</p><div class="sure-row"><button aria-pressed="false">Guessed</button><button aria-pressed="false">Fairly</button><button aria-pressed="false">Certain</button></div></div>
+    <button class="report">Report a problem</button>
+    <p class="src">ID ga-proc-l03-q04 · Source: Reference Guide BD+C (July 2026), LEED Platinum Requirements and Appendix I · checked 16 Dec 2026</p>
+  </section>
+
+  <section class="card q" data-id="ga-proc-l03-q05">
+    <div class="q-meta"><span class="chip">Recall</span><span class="chip">LEED Process</span></div>
+    <p class="q-stem">In LEED v5, the older Innovation category has evolved into which credit category?</p>
+    <button class="opt" data-ok="0">Regional Priority</button><p class="why">Wrong: in v5, Regional Priority is one pathway <i>inside</i> Project Priorities, not a category of its own.</p>
+    <button class="opt" data-ok="1">Project Priorities</button><p class="why">Right: Project Priorities (PR) took over from Innovation and adds pathways such as regional priority, pilot credits and exemplary performance.</p>
+    <button class="opt" data-ok="0">Integrative Process, Planning and Assessments</button><p class="why">Wrong: IP is a separate category about early, whole-team planning and assessments.</p>
+    <button class="opt" data-ok="0">Quality of Life</button><p class="why">Wrong: Quality of life is one of v5’s three impact areas, not a credit category.</p>
+    <div class="sure"><p style="margin:0 0 8px">How sure were you?</p><div class="sure-row"><button aria-pressed="false">Guessed</button><button aria-pressed="false">Fairly</button><button aria-pressed="false">Certain</button></div></div>
+    <button class="report">Report a problem</button>
+    <p class="src">ID ga-proc-l03-q05 · Source: Reference Guide BD+C (July 2026), Project Priorities Overview and PRc1 · checked 16 Dec 2026</p>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (q.classList.contains('answered')) return;
+        q.classList.add('answered');
+        q.querySelectorAll('.opt').forEach(function (o) {
+          if (o.dataset.ok === '1') { o.classList.add('right'); o.setAttribute('aria-label', o.textContent + ', correct answer'); }
+        });
+        if (b.dataset.ok !== '1') { b.classList.add('wrong'); b.setAttribute('aria-label', b.textContent + ', your answer, incorrect'); }
+      });
+    });
+    q.querySelectorAll('.sure-row button').forEach(function (s) {
+      s.addEventListener('click', function () {
+        q.querySelectorAll('.sure-row button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        s.setAttribute('aria-pressed', 'true');
+      });
+    });
+    q.querySelector('.report').addEventListener('click', function (e) {
+      var text = q.dataset.id + '\n' + q.querySelector('.q-stem').textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(text);
+      e.target.textContent = 'Copied the question ID and text';
+    });
+  });
+</script>
+</body>
+</html>
