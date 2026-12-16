@@ -199,3 +199,84 @@ svg.diagram {
     animation: none !important;
   }
 }
+
+/* ---------- Look and feel ---------- */
+:root {
+  --sprout-leaf: #3f9b62;
+  --sprout-leaf-2: #2e7d4f;
+  --sprout-stem: #4a8a3a;
+  --sprout-soil: #d9c7a7;
+  --sprout-seed: #9a7a4f;
+  --sprout-sun: #f4c64e;
+  --hero-from: #e6f4ea;
+  --hero-to: #f7f3e6;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 14px rgb(0 0 0 / 0.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --sprout-leaf: #5bc27e;
+    --sprout-leaf-2: #3f9b62;
+    --sprout-stem: #7cbf5a;
+    --sprout-soil: #4a3f2e;
+    --sprout-seed: #b89664;
+    --sprout-sun: #e0b440;
+    --hero-from: #10291a;
+    --hero-to: #1f1c12;
+    --shadow: none;
+  }
+}
+:root[data-theme='dark'] {
+  --sprout-leaf: #5bc27e;
+  --sprout-leaf-2: #3f9b62;
+  --sprout-stem: #7cbf5a;
+  --sprout-soil: #4a3f2e;
+  --sprout-seed: #b89664;
+  --sprout-sun: #e0b440;
+  --hero-from: #10291a;
+  --hero-to: #1f1c12;
+  --shadow: none;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+}
+.lift {
+  box-shadow: var(--shadow);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main {
+    animation: page-in 0.22s ease-out both;
+  }
+  .sprout-grow {
+    animation: sprout-grow 0.7s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+    transform-origin: 50% 85%;
+  }
+  .pop-in {
+    animation: pop-in 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.3) both;
+  }
+  .leaf-fall {
+    animation: leaf-fall 1.6s ease-in forwards;
+  }
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes sprout-grow {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes pop-in {
+  from { transform: scale(0.85); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes leaf-fall {
+  0% { transform: translateY(-20px) rotate(0); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translateY(260px) rotate(240deg); opacity: 0; }
+}
+
+/* Enlarged diagram: about twice phone width in portrait; fills the screen sideways. */
+.diagram-zoom { width: max(100%, 580px); }
+@media (orientation: landscape) { .diagram-zoom { width: min(100%, 1000px); } }

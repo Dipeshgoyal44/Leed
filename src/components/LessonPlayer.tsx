@@ -6,12 +6,14 @@ import { useApp } from './AppState';
 import { Diagram } from './diagrams';
 import { QuestionView, SourceLine } from './QuestionView';
 import { Button, ProgressBar, Rich } from './ui';
+import { Sprout, stageFor } from './Sprout';
+import { examProgress } from '@/lib/selectors';
 
 export function LessonScreenView({ lesson, index }: { lesson: Lesson; index: number }) {
   const s = lesson.screens[index];
   return (
     <section aria-label={`Screen ${index + 1} of ${lesson.screens.length}`}>
-      <p className="t-caps mb-1">{s.kind === 'example' ? 'On a real project' : s.kind === 'traps' ? 'Exam traps' : `Idea ${index + 1}`}</p>
+      <p className="t-caps mb-1" style={{ color: s.kind === 'traps' ? 'var(--warn)' : `var(--c-${lesson.domain})` }}>{s.kind === 'example' ? 'On a real project' : s.kind === 'traps' ? 'Exam traps' : `Idea ${index + 1}`}</p>
       <h2 className="t-title mb-3">{s.title}</h2>
       {s.diagram ? <Diagram d={s.diagram} /> : null}
       {s.body.map((b, i) => (
@@ -63,8 +65,23 @@ export function LessonScreenView({ lesson, index }: { lesson: Lesson; index: num
 }
 
 /** Lesson: one idea per screen, then a 3-question check. Calls onFinish when done. */
+/** A few leaves drift down. Purely decorative; hidden from VoiceOver and skipped with Reduce Motion. */
+function Celebration() {
+  const leaves = [8, 22, 38, 55, 70, 86];
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0">
+      {leaves.map((x, i) => (
+        <svg key={x} width="18" height="18" viewBox="0 0 24 24" className="leaf-fall absolute top-0 opacity-0" style={{ left: `${x}%`, animationDelay: `${i * 0.12}s` }}>
+          <path d="M3 12 C 8 4 16 4 21 12 C 16 20 8 20 3 12 Z" fill={i % 2 ? 'var(--sprout-leaf)' : 'var(--sprout-sun)'} />
+        </svg>
+      ))}
+    </div>
+  );
+}
+
 export function LessonPlayer({ lesson, onFinish, onExit }: { lesson: Lesson; onFinish: () => void; onExit: () => void }) {
-  const { saveLessonProgress, recordAnswer, lessons } = useApp();
+  const { saveLessonProgress, recordAnswer, lessons, items } = useApp();
+  const [right, setRight] = useState(0);
   const saved = lessons.get(lesson.id);
   const total = lesson.screens.length;
   const [step, setStep] = useState(() => (saved && !saved.completedAt ? Math.min(saved.screen, total - 1) : 0));
@@ -89,7 +106,7 @@ export function LessonPlayer({ lesson, onFinish, onExit }: { lesson: Lesson; onF
           Close
         </button>
         <div className="flex-1">
-          <ProgressBar value={((step + 1) / all) * 100} label="Lesson progress" />
+          <ProgressBar value={((step + 1) / all) * 100} label="Lesson progress" color={`var(--c-${lesson.domain})`} />
         </div>
       </div>
       <p className="t-foot mt-1">{lesson.title}</p>
@@ -106,6 +123,7 @@ export function LessonPlayer({ lesson, onFinish, onExit }: { lesson: Lesson; onF
               q={checkQs[step - total]}
               onAnswered={(c, conf) => {
                 recordAnswer(checkQs[step - total].id, 'question', c, conf);
+                if (c) setRight((n) => n + 1);
                 // Save completion as soon as the last answer is in, not a screen later.
                 if (step === total + checkQs.length - 1) saveLessonProgress(lesson.id, total, true);
               }}
@@ -116,14 +134,23 @@ export function LessonPlayer({ lesson, onFinish, onExit }: { lesson: Lesson; onF
           </>
         ) : null}
         {done ? (
-          <div className="py-8 text-center">
-            <div aria-hidden className="mb-3 text-5xl">🌱</div>
-            <h2 className="t-title">Lesson done</h2>
-            <p className="mt-2 text-[var(--ink-2)]">Anything you missed will come back in your reviews.</p>
+          <div className="relative overflow-hidden py-6 text-center">
+            <Celebration />
+            <div className="pop-in mx-auto w-fit">
+              <Sprout stage={Math.max(1, stageFor(examProgress(lesson.exam, items, lessons).percent, true))} size={140} />
+            </div>
+            <h2 className="t-title mt-2">Lesson done</h2>
+            <p className="t-headline mt-1">
+              {right} of {checkQs.length} right in the quick check
+            </p>
+            <p className="mt-2 text-[var(--ink-2)]">{right === checkQs.length ? 'Lovely. These will come back in a few days to make them stick.' : 'Anything you missed comes back tomorrow, then after 3, 7 and 14 days.'}</p>
             <div className="mt-6">
               <Button onClick={onFinish}>Continue</Button>
             </div>
-            <SourceLine sources={lesson.sources} lastChecked={lesson.lastChecked} status={lesson.status} />
+            <details className="mt-4 text-left">
+              <summary className="t-foot min-h-11 cursor-pointer py-2 text-center font-semibold">Sources for this lesson</summary>
+              <SourceLine sources={lesson.sources} lastChecked={lesson.lastChecked} status={lesson.status} />
+            </details>
           </div>
         ) : null}
       </div>

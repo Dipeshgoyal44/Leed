@@ -1,6 +1,6 @@
 // Diagrams for the LEED Process domain. All 340 units wide, drawn with the shared kit.
 import React from 'react';
-import { Svg, Box, Arrow, T, Lines, Badge, Tick, Icon, C } from './kit';
+import { Svg, Box, Arrow, T, Lines, Badge, Tick, Icon, C, RADIUS } from './kit';
 
 type P = Record<string, unknown>;
 
@@ -238,22 +238,22 @@ export function ImpactVenn({ quiz }: P) {
 }
 
 export function PrereqCreditFlow() {
+  // Vertical layout for a phone held upright: bigger text, one idea per row.
   return (
-    <Svg w={340} h={170} title="Prerequisites lead to credits, which lead to a rating" desc="Three boxes left to right. Prerequisites: all required, worth 0 points. Then credits: you choose, they earn points. Then total points decide the level. Missing one prerequisite means no certification.">
-      <Box x={4} y={30} w={96} h={104} stroke={C.accent} />
-      <T x={52} y={62} size={14} weight={700} anchor="middle">Prerequisites</T>
-      <T x={52} y={86} anchor="middle">ALL required</T>
-      <T x={52} y={106} anchor="middle">0 points</T>
-      <Arrow x1={104} y1={82} x2={132} y2={82} />
-      <Box x={138} y={30} w={96} h={104} stroke={C.accent} fill={C.accentSoft} />
-      <T x={186} y={62} size={14} weight={700} anchor="middle">Credits</T>
-      <T x={186} y={86} anchor="middle">you choose</T>
-      <T x={186} y={106} anchor="middle">earn points</T>
-      <Arrow x1={238} y1={82} x2={266} y2={82} />
-      <rect x={272} y={30} width={64} height={104} rx={10} fill={C.accent} />
-      <T x={304} y={72} size={13} weight={700} anchor="middle" color={C.onAccent}>Total</T>
-      <T x={304} y={92} size={13} anchor="middle" color={C.onAccent}>→ level</T>
-      <T x={4} y={158} size={12.5} weight={700} color={C.bad}>Miss one prerequisite = not certified</T>
+    <Svg w={340} h={300} title="Prerequisites lead to credits, which lead to a rating" desc="Top to bottom. Prerequisites: all required, worth 0 points. Then credits: you choose, they earn points. Then total points decide the certification level. Missing one prerequisite means no certification.">
+      <Box x={4} y={4} w={332} h={70} stroke={C.accent} />
+      <Badge x={30} y={39} label="1" />
+      <T x={58} y={34} size={18} weight={700}>Prerequisites</T>
+      <T x={58} y={58} size={15} color={C.muted}>All required · earn 0 points</T>
+      <Arrow x1={170} y1={78} x2={170} y2={102} />
+      <Box x={4} y={106} w={332} h={70} stroke={C.accent} fill={C.accentSoft} />
+      <Badge x={30} y={141} label="2" />
+      <T x={58} y={136} size={18} weight={700}>Credits</T>
+      <T x={58} y={160} size={15} color={C.muted}>You choose · each earns points</T>
+      <Arrow x1={170} y1={180} x2={170} y2={204} />
+      <rect x={4} y={208} width={332} height={52} rx={RADIUS} fill={C.accent} />
+      <T x={170} y={240} size={17} weight={700} anchor="middle" color={C.onAccent}>Total points → certification level</T>
+      <T x={170} y={290} size={15} weight={700} anchor="middle" color={C.bad}>Miss one prerequisite = not certified</T>
     </Svg>
   );
 }

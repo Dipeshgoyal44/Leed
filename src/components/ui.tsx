@@ -39,14 +39,14 @@ export function Section({ title, children, footer }: { title?: string; children:
   return (
     <section className="mb-6">
       {title ? <h2 className="t-caps mb-2 px-4">{title}</h2> : null}
-      <div className="overflow-hidden rounded-2xl bg-[var(--surface)]">{children}</div>
+      <div className="lift overflow-hidden rounded-[20px] bg-[var(--surface)]">{children}</div>
       {footer ? <div className="t-foot mt-2 px-4">{footer}</div> : null}
     </section>
   );
 }
 
 export function Card({ children, className = '' }: { children: React.ReactNode; className?: string }) {
-  return <div className={`rounded-2xl bg-[var(--surface)] p-4 ${className}`}>{children}</div>;
+  return <div className={`lift rounded-[20px] bg-[var(--surface)] p-4 ${className}`}>{children}</div>;
 }
 
 export function Row({

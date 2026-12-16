@@ -1,4 +1,5 @@
-import React from 'react';
+'use client';
+import React, { useEffect, useState } from 'react';
 import type { DiagramRef } from '@/lib/types';
 import * as P from './process';
 
@@ -38,12 +39,53 @@ export const DIAGRAMS: Record<string, DiagramComponent> = {
   'average-peak': P.AveragePeak,
 };
 
-export function Diagram({ d }: { d: DiagramRef }) {
+/**
+ * A diagram. Tap it to open a full-screen view she can pan, pinch or turn sideways.
+ * `plain` renders it without the tap target (used for small previews).
+ */
+export function Diagram({ d, plain }: { d: DiagramRef; plain?: boolean }) {
+  const [open, setOpen] = useState(false);
   const Comp = DIAGRAMS[d.id];
+  useEffect(() => {
+    if (!open) return;
+    const k = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    document.addEventListener('keydown', k);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.removeEventListener('keydown', k);
+      document.body.style.overflow = '';
+    };
+  }, [open]);
   if (!Comp) return <p className="text-[var(--bad)]">Missing diagram: {d.id}</p>;
+  if (plain) return <Comp {...(d.props ?? {})} />;
   return (
-    <figure className="my-3">
-      <Comp {...(d.props ?? {})} />
+    <figure className="my-4">
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        className="lift relative block w-full rounded-[20px] bg-[var(--surface)] p-3 text-left active:opacity-80"
+        aria-label="Enlarge diagram"
+      >
+        <Comp {...(d.props ?? {})} />
+        <span aria-hidden className="absolute right-2 bottom-2 flex h-7 w-7 items-center justify-center rounded-full bg-[var(--surface-2)] text-[var(--ink-2)]">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></svg>
+        </span>
+      </button>
+      {open ? (
+        <div role="dialog" aria-modal="true" aria-label="Diagram, enlarged" className="fixed inset-0 z-[60] flex flex-col bg-[var(--bg)]">
+          <div className="safe-top flex items-center justify-between px-4 py-2">
+            <p className="t-foot">Scroll sideways, pinch, or turn your phone</p>
+            <button onClick={() => setOpen(false)} className="min-h-11 min-w-11 font-semibold text-[var(--accent)]">
+              Done
+            </button>
+          </div>
+          <div className="flex-1 overflow-auto overscroll-contain px-4 pb-[max(env(safe-area-inset-bottom),16px)]">
+            <div className="diagram-zoom mx-auto py-4">
+              <Comp {...(d.props ?? {})} />
+            </div>
+          </div>
+        </div>
+      ) : null}
     </figure>
   );
 }

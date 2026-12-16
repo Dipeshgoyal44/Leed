@@ -96,3 +96,22 @@ export function weakSpots(exam: ExamId, items: Map<string, ItemState>) {
     return !!s && s.attempts.some((a) => !a.correct || a.confidence === 'guess') && !isMasteredForStats(s);
   });
 }
+
+/**
+ * How far through the whole exam she is, 0–100, weighted by each domain's exam questions.
+ * A domain with no content yet counts as 0, so the sprout only becomes a tree once every domain is learned.
+ * Per domain: half for lessons finished, half for questions and cards answered solidly.
+ */
+export function examProgress(exam: ExamId, items: Map<string, ItemState>, lessons: Map<string, LessonProgress>) {
+  const doms = domainsFor(exam);
+  const totalWeight = doms.reduce((a, d) => a + d.examQuestions, 0);
+  const mastery = new Map(masteryByDomain(exam, items).map((m) => [m.domain, m.mastery]));
+  let sum = 0;
+  for (const d of doms) {
+    const ls = lessonsFor(exam).filter((l) => l.domain === d.id);
+    if (!ls.length) continue;
+    const lessonPct = (ls.filter((l) => lessons.get(l.id)?.completedAt).length / ls.length) * 100;
+    sum += ((lessonPct + (mastery.get(d.id) ?? 0)) / 2) * d.examQuestions;
+  }
+  return { percent: Math.round(sum / totalWeight), started: items.size > 0 || lessons.size > 0 };
+}
