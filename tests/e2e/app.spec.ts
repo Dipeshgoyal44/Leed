@@ -2,6 +2,8 @@ import { test, expect, type Page } from '@playwright/test';
 import { readFileSync, writeFileSync } from 'node:fs';
 import lessons from '../../content/ga/process/lessons.json';
 
+const DOMAINS = ['process', 'ea', 'mr', 'eq', 'we', 'lt', 'ss', 'ip'];
+
 /** Clicks through a lesson and its quick check, choosing the first option each time. */
 async function doLesson(page: Page, id: string) {
   await page.goto(`/lesson/?id=${id}`);
@@ -49,7 +51,7 @@ test('every screen loads without errors or sideways scrolling', async ({ page })
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
-  for (const path of ['/', '/learn/', '/practice/', '/cards/', '/progress/', '/settings/', '/mock/', '/glossary/', '/exam-info/', '/sources/', '/summary/?d=process']) {
+  for (const path of ['/', '/learn/', '/practice/', '/cards/', '/progress/', '/settings/', '/mock/', '/glossary/', '/exam-info/', '/sources/', ...DOMAINS.map((d) => `/summary/?d=${d}`)]) {
     await page.goto(path);
     await expect(page.locator('h1').first()).toBeVisible();
     await noHorizontalScroll(page);
@@ -58,7 +60,10 @@ test('every screen loads without errors or sideways scrolling', async ({ page })
 });
 
 test('every lesson screen and diagram fits the phone', async ({ page }) => {
-  for (const l of lessons) {
+  test.setTimeout(600_000);
+  const all = DOMAINS.flatMap((d) => JSON.parse(readFileSync(`content/ga/${d}/lessons.json`, 'utf8')) as { id: string; screens: unknown[] }[]);
+  expect(all.length).toBeGreaterThanOrEqual(40);
+  for (const l of all) {
     await page.goto(`/lesson/?id=${l.id}`);
     for (let s = 0; s < l.screens.length; s++) {
       await expect(page.locator('main svg').first()).toBeVisible({ timeout: 5000 }).catch(() => {});

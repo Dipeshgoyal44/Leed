@@ -112,5 +112,36 @@
     "EV-ready: 10% or 10 → 1, 40 A circuits."
    ]
   }
- ]
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Location and Transportation: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Rating System Scorecards; Impact Area View"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "LTc1 Sensitive Land Protection"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "LTc2 Equitable Development"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "LTc3 Compact and Connected Development"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "LTc4 Transportation Demand Management"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "LTc5 Electric Vehicles"
+  }
+ ],
+ "lastChecked": "2026-12-21"
 }

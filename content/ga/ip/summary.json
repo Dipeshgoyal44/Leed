@@ -1,0 +1,100 @@
+{
+ "exam": "ga",
+ "domain": "ip",
+ "title": "Integrative Process on one page",
+ "blocks": [
+  {
+   "heading": "Integrative process",
+   "points": [
+    "Start in predesign; right people; systems thinking.",
+    "IPc1: team, charrette (owner + ≥ 4 perspectives), goals for 3 impact areas in the OPR.",
+    "NC 1 point · CS 7."
+   ],
+   "diagram": {
+    "id": "steps",
+    "props": {
+     "color": "ip",
+     "items": [
+      {
+       "t": "Integrated team"
+      },
+      {
+       "t": "Charrette"
+      },
+      {
+       "t": "Goals into OPR"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Three assessments",
+   "points": [
+    "IPp1 climate hazards → ≥ 2 priorities → SSc4.",
+    "IPp2 human impact: demographics, infrastructure, health, occupant experience.",
+    "IPp3: USGBC 25-year carbon projection (EAp1, EAp5, MRp2, optional LTc4)."
+   ],
+   "diagram": {
+    "id": "tiles",
+    "props": {
+     "color": "ip",
+     "cols": 3,
+     "items": [
+      {
+       "t": "Hazards"
+      },
+      {
+       "t": "People"
+      },
+      {
+       "t": "Carbon"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Core and Shell",
+   "points": [
+    "IPp4 tenant guidelines before lease signing.",
+    "IPc2 green leases up to 6; Green Lease Leaders 3/4/6."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Integrative Process, Planning and Assessments: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "IPc1 Integrative Design Process"
+  },
+  {
+   "id": "ga-handbook",
+   "where": "Exam content outline: Integrative Process Planning and Assessments"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "IPp1 Climate Resilience Assessment"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "IPp2 Human Impact Assessment"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "IPp3 Carbon Assessment"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "IPp4 Tenant Guidelines"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "IPc2 Green Leases"
+  }
+ ],
+ "lastChecked": "2026-12-21"
+}

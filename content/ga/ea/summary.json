@@ -126,5 +126,64 @@
     "No HCFCs; evaluate GWP > 700; EAc7 benchmarks 700 HVAC, 1,400 HPWH, 300 process."
    ]
   }
- ]
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Energy and Atmosphere: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Rating System Scorecards; Impact Area View"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAp1 Operational Carbon Projection and Decarbonization Plan"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAp2 Minimum Energy Efficiency"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAp3 Fundamental Commissioning"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAp4 Energy Metering and Reporting"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc5 Enhanced Commissioning"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc1 Electrification"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc2 Reduce Peak Thermal Loads"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc3 Enhanced Energy Efficiency"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc4 Renewable Energy"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc6 Grid Interactive"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAp5 Fundamental Refrigerant Management"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EAc7 Enhanced Refrigerant Management"
+  }
+ ],
+ "lastChecked": "2026-12-21"
 }

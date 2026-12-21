@@ -1,0 +1,318 @@
+[
+ {
+  "id": "ga-ip-l01-c01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "front": "IPc1 three initiatives",
+  "back": "Integrated team · design charrette (owner + ≥ 4 perspectives) · LEED goals for all 3 impact areas in the OPR.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Integrative Process, Planning and Assessments: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   },
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Integrative Process Planning and Assessments"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-c02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "front": "IP key aspects",
+  "back": "Timing (predesign) · engagement · interdisciplinary collaboration · assessment-based understanding.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Integrative Process, Planning and Assessments: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   },
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Integrative Process Planning and Assessments"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-c03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "front": "Integrative team members (GA outline)",
+  "back": "Owner, architect, engineers, landscape architect, contractor, consultants, facility manager, technicians, community.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Integrative Process, Planning and Assessments: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   },
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Integrative Process Planning and Assessments"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-c04",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "front": "IP points",
+  "back": "New Construction 1 (IPc1) · Core and Shell 7 (IPc1 + IPc2 up to 6).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Integrative Process, Planning and Assessments: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   },
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Integrative Process Planning and Assessments"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-c01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "front": "IPp1 Climate Resilience",
+  "back": "Assess hazards (IPCC scenario, service life, risk, vulnerability) · ≥ 2 priority hazards → SSc4.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-c02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "front": "IPp2 Human Impact",
+  "back": "Demographics · infrastructure and land use · human use and health · occupant experience.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-c03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "front": "IPp3 Carbon",
+  "back": "USGBC 25-year projection from EAp1, EAp5, MRp2 (+ optional LTc4).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-c04",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "front": "IP prerequisites",
+  "back": "IPp1, IPp2, IPp3 for all; IPp4 Tenant Guidelines for Core and Shell only.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-c01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "front": "IPp4 Tenant Guidelines (CS)",
+  "back": "Before lease signing: features and goals · fit-out recommendations · point of contact.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-c02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "front": "IPc2 Option 1 best practices",
+  "back": "4–6 → 2 · 7–9 → 3 · 10–12 → 4 · 13–15 → 5 · 16+ → 6.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-c03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "front": "IPc2 Options 2 and 3",
+  "back": "Executed green lease +1 · Green Lease Leaders Silver 3 / Gold 4 / Platinum 6. Max 6.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-c04",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "front": "IP impact areas",
+  "back": "IPp1, IPp2 quality of life · IPp3 decarbonization · IPp4, IPc1, IPc2 all three.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

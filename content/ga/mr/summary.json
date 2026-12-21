@@ -125,5 +125,48 @@
     }
    }
   }
- ]
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Materials and Resources: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Rating System Scorecards; Impact Area View"
+  },
+  {
+   "id": "ga-handbook",
+   "where": "Exam content outline: Materials and Resources"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRp2 Quantify and Assess Embodied Carbon"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRc2 Reduce Embodied Carbon"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRc1 Building and Materials Reuse"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRc3 Low-Emitting Materials"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRc4 Building Product Selection and Procurement"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRp1 Planning for Zero Waste Operations"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "MRc5 Construction and Demolition Waste Diversion"
+  }
+ ],
+ "lastChecked": "2026-12-21"
 }

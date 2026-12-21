@@ -120,7 +120,11 @@ for (const g of glossary) {
   if (!DATE.test(g.lastChecked)) err(`glossary ${g.term}: bad date`);
 }
 
-for (const s of summaries) for (const b of s.blocks) checkDiagram(`summary ${s.domain}`, b.diagram);
+for (const s of summaries) {
+  if (!Array.isArray(s.sources) || s.sources.length === 0) err(`summary ${s.domain}: missing sources`);
+  if (!s.lastChecked) err(`summary ${s.domain}: missing lastChecked`);
+  for (const b of s.blocks) checkDiagram(`summary ${s.domain}`, b.diagram);
+}
 
 // ---- Coverage against targets (Green Associate) ----
 const TOTALS = { lessons: 40, questions: 300, cards: 150 };

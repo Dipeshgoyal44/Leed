@@ -88,5 +88,44 @@
     "SSc6: MLO zones LZ0 (darkest) to LZ4."
    ]
   }
- ]
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Sustainable Sites: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Rating System Scorecards; Impact Area View"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSp1 Minimize Site Disturbance"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSc1 Biodiverse Habitat"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSc2 Accessible Outdoor Space"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSc3 Rainwater Management"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSc4 Enhanced Resilient Site Design"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSc5 Heat Island Reduction"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "SSc6 Light Pollution Reduction"
+  }
+ ],
+ "lastChecked": "2026-12-21"
 }

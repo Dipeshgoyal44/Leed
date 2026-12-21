@@ -720,8 +720,8 @@
     "kind": "example",
     "title": "Hollin Yard stays cool and dark",
     "body": [
-     "Hollin Yard's low-slope roof is half green roof, half white membrane with an aged [[SRI]] of 70. Courtyard trees shade the paths and the remaining paving is light concrete with an [[SR]] of 0.35. The weighted sum beats the total paving and roof area: **SSc5 Option 1, 1 point**.",
-     "The site is in **LZ3** (urban). Full-cutoff fittings keep uplight within **U3**, wall lights near the boundary meet the backlight and glare limits, and the sign stays under 200 cd/m²: **SSc6, 1 point**."
+     "The low-slope roof is half green, half white membrane (aged [[SRI]] 70). Trees shade the paths; other paving is light concrete with an [[SR]] of 0.35. The weighted sum beats total paving and roof area: **SSc5, 1 point**.",
+     "The site is in **LZ3**. Fittings stay within **U3** uplight and the backlight and glare limits, and the sign stays under 200 cd/m²: **SSc6, 1 point**."
     ]
    },
    {

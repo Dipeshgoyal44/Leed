@@ -1,0 +1,548 @@
+[
+ {
+  "id": "ga-ip-l01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Thinking as one team",
+  "subtitle": "Integrative process and IPc1",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Whole building, not separate parts",
+    "body": [
+     "[[IP]] is about **early, interdisciplinary collaboration** and **systems thinking**: spotting how building systems affect each other before design locks them in.",
+     "The overview names four keys: **timing** (start in predesign), **engagement** (the right people), **interdisciplinary collaboration** and **assessment-based understanding**."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "IP",
+      "color": "ip",
+      "items": [
+       {
+        "t": "Timing: predesign",
+        "icon": "clock"
+       },
+       {
+        "t": "Engagement",
+        "icon": "people"
+       },
+       {
+        "t": "Teamwork",
+        "icon": "gear"
+       },
+       {
+        "t": "Assessments",
+        "icon": "magnifier"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Systems thinking in practice",
+    "body": [
+     "Change one thing and others shift. Better windows and shading cut cooling loads, so smaller HVAC is needed, which saves money that can pay for the windows.",
+     "The guide notes early collaboration resolves conflicts **on paper instead of in the field** and often means **lower life-cycle costs**, avoiding late changes and oversized systems."
+    ],
+    "diagram": {
+     "id": "cycle",
+     "props": {
+      "color": "ip",
+      "centre": "Synergy",
+      "items": [
+       "Better envelope",
+       "Lower loads",
+       "Smaller HVAC",
+       "Savings reinvested"
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "IPc1: Integrative Design Process (1 point)",
+    "body": [
+     "From **predesign through early occupancy**: assemble an **integrated, interdisciplinary team** with fair, facilitated participation.",
+     "Hold a **design charrette** in predesign or early design with the owner and at least **four key perspectives** (e.g. architect, contractor, energy modeller, community). Set **specific, measurable goals** for all three impact areas and put them in the **Owner's Project Requirements**."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ip",
+      "items": [
+       {
+        "t": "Integrated team",
+        "s": "Diverse, facilitated",
+        "icon": "people"
+       },
+       {
+        "t": "Design charrette",
+        "s": "Owner + at least 4 perspectives",
+        "icon": "calendar"
+       },
+       {
+        "t": "LEED goal setting",
+        "s": "All 3 impact areas, into the OPR",
+        "icon": "check"
+       }
+      ],
+      "end": "IPc1: 1 point"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Who's on the team?",
+    "body": [
+     "The GA exam outline lists typical integrative team members: **owner, architect, engineers, landscape architect, contractor, consultants, facility manager, technicians** and **community stakeholders**.",
+     "Bringing in the **facility manager** and **community** early is a hallmark of integrative process: they know how the building will really be used."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ip",
+      "cols": 3,
+      "items": [
+       {
+        "t": "Owner",
+        "icon": "person"
+       },
+       {
+        "t": "Architect",
+        "icon": "ruler"
+       },
+       {
+        "t": "Engineers",
+        "icon": "gear"
+       },
+       {
+        "t": "Landscape architect",
+        "icon": "tree"
+       },
+       {
+        "t": "Contractor",
+        "icon": "crane"
+       },
+       {
+        "t": "Facility manager",
+        "icon": "clipboard"
+       },
+       {
+        "t": "Consultants",
+        "icon": "magnifier"
+       },
+       {
+        "t": "Technicians",
+        "icon": "bolt"
+       },
+       {
+        "t": "Community",
+        "icon": "people"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's first workshop",
+    "body": [
+     "Before any drawings, the client hosts a one-day charrette: architect, structural and mechanical engineers, landscape architect, contractor, a future facilities manager and two neighbourhood representatives.",
+     "They agree measurable goals, such as \"no on-site combustion\", \"30% less embodied carbon than baseline\" and \"public courtyard open in daylight\", and write them into the [[OPR]]: **IPc1, 1 point**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Integrative process starts once schematic design is done.\"",
+      "fix": "It starts in predesign."
+     },
+     {
+      "trap": "\"Any meeting counts as the charrette.\"",
+      "fix": "It needs the owner (or representative) plus at least four key perspectives."
+     },
+     {
+      "trap": "\"Goals only need to cover energy.\"",
+      "fix": "Goals must address all three impact areas and go into the [[OPR]]."
+     },
+     {
+      "trap": "\"IP is worth 7 points in New Construction.\"",
+      "fix": "[[IP]] is 1 point in New Construction (IPc1); 7 in Core and Shell."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ip-l01-q01",
+   "ga-ip-l01-q02",
+   "ga-ip-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Integrative Process, Planning and Assessments: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   },
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Integrative Process Planning and Assessments"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "The three assessments",
+  "subtitle": "IPp1 Climate Resilience, IPp2 Human Impact, IPp3 Carbon",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Assess before you design",
+    "body": [
+     "All projects complete three assessments, which then feed other credits.",
+     "**IPp1** climate and natural hazards · **IPp2** people and community · **IPp3** carbon over 25 years."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ip",
+      "cols": 1,
+      "items": [
+       {
+        "t": "IPp1 Climate Resilience",
+        "s": "Hazards now and in future",
+        "icon": "cloud"
+       },
+       {
+        "t": "IPp2 Human Impact",
+        "s": "Community, workforce, supply chain",
+        "icon": "people"
+       },
+       {
+        "t": "IPp3 Carbon",
+        "s": "USGBC 25-year projection",
+        "icon": "chart"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "IPp1: climate and natural hazards",
+    "body": [
+     "Identify current and future hazards (drought, extreme heat and cold, flooding, wildfire smoke, sea level rise and more). For each, state the **IPCC emissions scenario**, the project's **service life**, hazard level and risk, and **exposure, sensitivity, adaptive capacity and vulnerability**.",
+     "Pick **at least two priority hazards** to address in design. These become the hazards for **SSc4**."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ip",
+      "items": [
+       {
+        "t": "List site hazards",
+        "s": "Current and projected"
+       },
+       {
+        "t": "Rate each",
+        "s": "Scenario, service life, risk, vulnerability"
+       },
+       {
+        "t": "Pick ≥ 2 priority hazards",
+        "s": "Address in design (and SSc4)"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "IPp2: human impact",
+    "body": [
+     "Understand the **social context** of the community, workforce and supply chain, in four categories: **demographics**, **local infrastructure and land use**, **human use and health impacts**, and **occupant experience**.",
+     "The assessment identifies local accessibility codes (used in **EQc3**) and nearby vulnerable populations."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ip",
+      "cols": 2,
+      "items": [
+       {
+        "t": "Demographics",
+        "icon": "people"
+       },
+       {
+        "t": "Infrastructure and land use",
+        "icon": "map"
+       },
+       {
+        "t": "Human use and health",
+        "icon": "heart"
+       },
+       {
+        "t": "Occupant experience",
+        "icon": "sun"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "IPp3: the carbon picture",
+    "body": [
+     "**USGBC provides** a **25-year projection** of the project's emissions from operations, refrigerants and embodied carbon.",
+     "It draws on data from **EAp1** (operational carbon), **EAp5** (refrigerants), **MRp2** (embodied carbon) and, optionally, **LTc4** (transportation)."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "IPp3",
+      "color": "ip",
+      "items": [
+       {
+        "t": "EAp1 operations",
+        "icon": "bolt",
+        "color": "ea"
+       },
+       {
+        "t": "EAp5 refrigerants",
+        "icon": "snow",
+        "color": "ea"
+       },
+       {
+        "t": "MRp2 embodied",
+        "icon": "box",
+        "color": "mr"
+       },
+       {
+        "t": "LTc4 transport (optional)",
+        "icon": "train",
+        "color": "lt"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's assessments",
+    "body": [
+     "**IPp1:** using a high-emissions scenario and a 60-year service life, the team rates extreme heat and surface flooding as the top risks, which later shape SSc4.",
+     "**IPp2:** the neighbourhood has many older residents and no public green space nearby, which is why the courtyard opens to the public. **IPp3:** [[USGBC]]'s 25-year chart shows embodied carbon as the biggest slice, because the building is all-electric."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"The team calculates the IPp3 projection.\"",
+      "fix": "[[USGBC]] provides it, using data from EAp1, EAp5, MRp2 (and optionally LTc4)."
+     },
+     {
+      "trap": "\"IPp1 needs one priority hazard.\"",
+      "fix": "At least two."
+     },
+     {
+      "trap": "\"IPp2 is an energy study.\"",
+      "fix": "It's a social assessment: demographics, infrastructure, health, occupant experience."
+     },
+     {
+      "trap": "\"Assessments are optional credits.\"",
+      "fix": "IPp1, IPp2 and IPp3 are prerequisites for every [[BD+C]] project."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ip-l02-q01",
+   "ga-ip-l02-q02",
+   "ga-ip-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Core and Shell: working with tenants",
+  "subtitle": "IPp4 Tenant Guidelines and IPc2 Green Leases",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Why tenants matter",
+    "body": [
+     "In a **Core and Shell** project the developer builds the structure, envelope and main systems; **tenants** fit out the rest. If tenants ignore the green strategy, the building's performance suffers.",
+     "[[IP]] has two Core and Shell-only items: **IPp4 Tenant Guidelines** (required) and **IPc2 Green Leases** (up to **6 points**)."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Base building (developer)",
+       "tone": "ip",
+       "icon": "building",
+       "items": [
+        "Structure, envelope",
+        "Core systems"
+       ]
+      },
+      "right": {
+       "title": "Tenant spaces",
+       "tone": "ip",
+       "icon": "people",
+       "items": [
+        "Fit-out, finishes",
+        "Lighting, equipment"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "IPp4: tenant guidelines",
+    "body": [
+     "Give all tenants guidelines **before they sign the lease**, describing the building's sustainable features and goals, recommendations for sustainable fit-out (based on the base building's LEED credits), and a **point of contact**.",
+     "Many other Core and Shell credits add content to these guidelines, from embodied carbon data to recycling options."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "ip",
+      "items": [
+       {
+        "t": "Sustainable features and goals",
+        "icon": "leaf"
+       },
+       {
+        "t": "Fit-out recommendations",
+        "icon": "clipboard"
+       },
+       {
+        "t": "Point of contact",
+        "icon": "person"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "IPc2: green leases",
+    "body": [
+     "**Option 1 Standard green lease (1–6):** a lease document that makes tenants meet key prerequisites (for example EAp2, WEp2, EQp2) and adds **best practices**: 4–6 = 2 points, 7–9 = 3, 10–12 = 4, 13–15 = 5, 16+ = 6.",
+     "**Option 2 (+1):** an executed green lease. **Option 3:** **Green Lease Leaders** recognition: Silver 3, Gold 4, Platinum 6."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Green Lease Leaders points",
+      "color": "ip",
+      "rows": [
+       {
+        "label": "Silver",
+        "value": 3
+       },
+       {
+        "label": "Gold",
+        "value": 4
+       },
+       {
+        "label": "Platinum",
+        "value": 6,
+        "highlight": true
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "If Hollin Yard were Core and Shell",
+    "body": [
+     "Suppose the developer leased Hollin Yard floor by floor. Each prospective tenant would get the tenant guidelines before signing: the all-electric strategy, the low-emitting product list, the rainwater toilets, and who to call.",
+     "A standard green lease requiring tenants to pay for their own energy and water, fit out more efficiently than EAp2 and share energy data yearly could earn points in **IPc2**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"New Construction projects need tenant guidelines.\"",
+      "fix": "IPp4 and IPc2 apply to Core and Shell only."
+     },
+     {
+      "trap": "\"Guidelines can be shared after move-in.\"",
+      "fix": "They go to tenants before they sign the lease."
+     },
+     {
+      "trap": "\"Green Lease Leaders Gold earns 6.\"",
+      "fix": "Silver 3, Gold 4, Platinum 6."
+     },
+     {
+      "trap": "\"IPc2 is worth 1 point.\"",
+      "fix": "Up to 6 points."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ip-l03-q01",
+   "ga-ip-l03-q02",
+   "ga-ip-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

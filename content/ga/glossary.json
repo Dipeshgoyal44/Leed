@@ -1131,6 +1131,133 @@
     "status": "verified"
   },
   {
+    "term": "integrative process",
+    "definition": "An early, interdisciplinary approach to design that looks for synergies between building systems.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IP Overview"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "systems thinking",
+    "definition": "Looking at how building systems and components affect each other, rather than optimising each alone.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IP Overview"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "charrette",
+    "definition": "An intensive, collaborative design workshop held early in a project.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IPc1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "life-cycle cost",
+    "definition": "The total cost of a building or system over its life (first cost plus operation, maintenance and replacement), not just the purchase price.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "ga-handbook",
+      "where": "IP exam outline; IPc1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "unverified"
+  },
+  {
+    "term": "climate resilience assessment",
+    "definition": "An evaluation of current and future natural hazards and their risks to a project (IPp1).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IPp1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "human impact assessment",
+    "definition": "A study of a project's social context: community, workforce and supply chain (IPp2).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IPp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Intergovernmental Panel on Climate Change",
+    "abbr": "IPCC",
+    "definition": "The UN body whose emissions scenarios IPp1 uses to project future hazards.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IPp1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "tenant guidelines",
+    "definition": "A Core and Shell document telling tenants about the building's green features and how to fit out sustainably.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IPp4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "green lease",
+    "definition": "A lease with clauses that align landlord and tenant on sustainability, such as efficiency standards and data sharing.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "IPc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
     "term": "previously developed",
     "definition": "Land altered by paving, infrastructure or buildings before the project's construction permit; not farmland, forestry or protected natural land.",
     "exam": [

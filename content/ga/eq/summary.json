@@ -112,5 +112,52 @@
     "EQc4: wildfire/respiratory modes (NC), 2-day outage safety, operable windows 50/75%."
    ]
   }
- ]
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Indoor Environmental Quality: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Rating System Scorecards; Impact Area View"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQp1 Construction Management"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQp2 Fundamental Air Quality"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQp3 No Smoking or Vehicle Idling"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQc1 Enhanced Air Quality"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQc5 Air Quality Testing and Monitoring"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQc2 Occupant Experience"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQc3 Accessibility and Inclusion"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "EQc4 Resilient Spaces"
+  }
+ ],
+ "lastChecked": "2026-12-21"
 }

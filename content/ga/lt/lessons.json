@@ -555,8 +555,8 @@
     "kind": "example",
     "title": "Hollin Yard's neighbourhood",
     "body": [
-     "The rail station is a 0.4 mi walk, inside the **0.5 mi** limit. Its trains plus two bus routes give **180 weekday** and **130 weekend** trips in one direction: **3 points** for transit (short of the 360/216 needed for 4).",
-     "Within half a mile there's a supermarket, a pharmacy, a hardware store, two cafés, a bank, a gym, a hair salon, a library and a clinic: **10 uses** across four categories, so **2 points**. One point for surrounding density brings LTc3 to its **6-point** cap."
+     "The rail station is 0.4 mi away, inside the **0.5 mi** limit. Trains plus two bus routes give **180 weekday** and **130 weekend** trips: **3 points** for transit.",
+     "Within half a mile are **10 countable uses** in four categories (shops, cafés, a bank, a gym, a library, a clinic): **2 points**. Surrounding density adds 1, reaching LTc3's **6-point** cap."
     ]
    },
    {

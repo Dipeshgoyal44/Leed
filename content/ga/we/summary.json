@@ -103,5 +103,32 @@
     "WEc1: submeters (80% fixtures, irrigation, makeup...) or leak detection (50% flush fixtures)."
    ]
   }
- ]
+ ],
+ "sources": [
+  {
+   "id": "rg-bdc",
+   "where": "Water Efficiency: Overview"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "Rating System Scorecards; Impact Area View"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "WEp2 Minimum Water Efficiency"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "WEc2 Enhanced Water Efficiency"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "WEp1 Water Metering and Reporting"
+  },
+  {
+   "id": "rg-bdc",
+   "where": "WEc1 Water Metering and Leak Detection"
+  }
+ ],
+ "lastChecked": "2026-12-21"
 }

@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "ga-ip-l01-q01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "recall",
+  "stem": "When should the integrative process begin, according to IPc1?",
+  "options": [
+   {
+    "text": "In predesign, continuing through early occupancy",
+    "correct": true,
+    "why": "Right: early is the point."
+   },
+   {
+    "text": "At construction documents",
+    "correct": false,
+    "why": "Wrong: far too late."
+   },
+   {
+    "text": "After occupancy",
+    "correct": false,
+    "why": "Wrong: it starts before design."
+   },
+   {
+    "text": "During commissioning",
+    "correct": false,
+    "why": "Wrong: it starts in predesign."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "recall",
+  "stem": "How many key perspectives besides the owner must take part in the IPc1 design charrette?",
+  "options": [
+   {
+    "text": "At least four",
+    "correct": true,
+    "why": "Right: e.g. architect, contractor, energy modeller and community engagement."
+   },
+   {
+    "text": "At least two",
+    "correct": false,
+    "why": "Wrong: four."
+   },
+   {
+    "text": "At least ten",
+    "correct": false,
+    "why": "Wrong: four."
+   },
+   {
+    "text": "Just the architect",
+    "correct": false,
+    "why": "Wrong: it's interdisciplinary."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "recall",
+  "stem": "Where must the IPc1 LEED goals be recorded?",
+  "options": [
+   {
+    "text": "In the Owner's Project Requirements (OPR)",
+    "correct": true,
+    "why": "Right: linking goals to commissioning."
+   },
+   {
+    "text": "In the Basis of Design only",
+    "correct": false,
+    "why": "Wrong: the OPR."
+   },
+   {
+    "text": "In the tenant lease",
+    "correct": false,
+    "why": "Wrong: that's IPc2."
+   },
+   {
+    "text": "Nowhere; they're informal",
+    "correct": false,
+    "why": "Wrong: they go in the OPR."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q04",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "analysis",
+  "stem": "In the cycle shown, what does the team gain by improving the envelope first?",
+  "diagram": {
+   "id": "cycle",
+   "props": {
+    "color": "ip",
+    "centre": "Synergy",
+    "items": [
+     "Better envelope",
+     "Lower loads",
+     "Smaller HVAC",
+     "Savings reinvested"
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Lower loads allow smaller HVAC, freeing money to reinvest",
+    "correct": true,
+    "why": "Right: that's systems thinking."
+   },
+   {
+    "text": "A bigger HVAC system",
+    "correct": false,
+    "why": "Wrong: loads fall, so systems can shrink."
+   },
+   {
+    "text": "Higher energy use",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "Nothing; systems are independent",
+    "correct": false,
+    "why": "Wrong: that's exactly what IP challenges."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Integrative Process, Planning and Assessments: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q05",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "application",
+  "stem": "A team holds a charrette with the owner, architect and mechanical engineer only. Does it meet IPc1?",
+  "options": [
+   {
+    "text": "No: it needs at least four key perspectives besides the owner",
+    "correct": true,
+    "why": "Right: add, for example, the contractor and community representatives."
+   },
+   {
+    "text": "Yes: three disciplines is enough",
+    "correct": false,
+    "why": "Wrong: four perspectives are required."
+   },
+   {
+    "text": "Yes, if it lasts two days",
+    "correct": false,
+    "why": "Wrong: length isn't the issue."
+   },
+   {
+    "text": "Only for Core and Shell",
+    "correct": false,
+    "why": "Wrong: the rule is the same."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q06",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "recall",
+  "stem": "Which impact areas must IPc1 project goals address?",
+  "options": [
+   {
+    "text": "Decarbonization, quality of life, and ecological conservation and restoration",
+    "correct": true,
+    "why": "Right: all three."
+   },
+   {
+    "text": "Decarbonization only",
+    "correct": false,
+    "why": "Wrong: all three."
+   },
+   {
+    "text": "Energy and water",
+    "correct": false,
+    "why": "Wrong: those aren't the impact areas."
+   },
+   {
+    "text": "Cost and schedule",
+    "correct": false,
+    "why": "Wrong: not impact areas."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q07",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "analysis",
+  "stem": "Which person on this team is most likely to be missed in a traditional (non-integrative) process?",
+  "diagram": {
+   "id": "tiles",
+   "props": {
+    "color": "ip",
+    "cols": 3,
+    "items": [
+     {
+      "t": "Owner"
+     },
+     {
+      "t": "Architect"
+     },
+     {
+      "t": "Engineers"
+     },
+     {
+      "t": "Contractor"
+     },
+     {
+      "t": "Facility manager"
+     },
+     {
+      "t": "Community"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "The future facility manager",
+    "correct": true,
+    "why": "Right: integrative teams bring operations knowledge in early."
+   },
+   {
+    "text": "The architect",
+    "correct": false,
+    "why": "Wrong: always involved."
+   },
+   {
+    "text": "The structural engineer",
+    "correct": false,
+    "why": "Wrong: always involved."
+   },
+   {
+    "text": "The owner",
+    "correct": false,
+    "why": "Wrong: always involved."
+   }
+  ],
+  "sources": [
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Integrative Process Planning and Assessments"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l01-q08",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "level": "recall",
+  "stem": "According to the IP overview, what's one benefit of early collaboration?",
+  "options": [
+   {
+    "text": "Conflicts are resolved on paper instead of in the field, often lowering life-cycle costs",
+    "correct": true,
+    "why": "Right: avoiding late design changes and oversized systems."
+   },
+   {
+    "text": "It removes the need for commissioning",
+    "correct": false,
+    "why": "Wrong: commissioning is still required."
+   },
+   {
+    "text": "It guarantees Platinum",
+    "correct": false,
+    "why": "Wrong: no guarantee."
+   },
+   {
+    "text": "It shortens the GBCI review",
+    "correct": false,
+    "why": "Wrong: not a stated benefit."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "recall",
+  "stem": "How many priority hazards must IPp1 identify, at minimum?",
+  "options": [
+   {
+    "text": "Two",
+    "correct": true,
+    "why": "Right: they're addressed in design and used in SSc4."
+   },
+   {
+    "text": "One",
+    "correct": false,
+    "why": "Wrong: at least two."
+   },
+   {
+    "text": "Five",
+    "correct": false,
+    "why": "Wrong: two minimum."
+   },
+   {
+    "text": "All hazards",
+    "correct": false,
+    "why": "Wrong: at least two are prioritised."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "recall",
+  "stem": "Who provides the 25-year emissions projection in IPp3?",
+  "options": [
+   {
+    "text": "USGBC",
+    "correct": true,
+    "why": "Right: based on the project's prerequisite data."
+   },
+   {
+    "text": "The energy modeller",
+    "correct": false,
+    "why": "Wrong: USGBC provides it."
+   },
+   {
+    "text": "The local utility",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "The commissioning provider",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "recall",
+  "stem": "Which is one of the IPp2 assessment categories?",
+  "options": [
+   {
+    "text": "Demographics",
+    "correct": true,
+    "why": "Right: with infrastructure and land use, human use and health, and occupant experience."
+   },
+   {
+    "text": "Refrigerant inventory",
+    "correct": false,
+    "why": "Wrong: that's EAp5."
+   },
+   {
+    "text": "Flood hazard",
+    "correct": false,
+    "why": "Wrong: that's IPp1."
+   },
+   {
+    "text": "Embodied carbon",
+    "correct": false,
+    "why": "Wrong: that's MRp2/IPp3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q04",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "analysis",
+  "stem": "Using the diagram, which prerequisite's data is optional in IPp3?",
+  "diagram": {
+   "id": "hub",
+   "props": {
+    "centre": "IPp3",
+    "color": "ip",
+    "items": [
+     {
+      "t": "EAp1 operations"
+     },
+     {
+      "t": "EAp5 refrigerants"
+     },
+     {
+      "t": "MRp2 embodied"
+     },
+     {
+      "t": "LTc4 transport (optional)"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "LTc4 Transportation Demand Management",
+    "correct": true,
+    "why": "Right: it's a credit, and its data is optional."
+   },
+   {
+    "text": "EAp1 Operational Carbon Projection",
+    "correct": false,
+    "why": "Wrong: required input."
+   },
+   {
+    "text": "EAp5 Fundamental Refrigerant Management",
+    "correct": false,
+    "why": "Wrong: required input."
+   },
+   {
+    "text": "MRp2 Quantify and Assess Embodied Carbon",
+    "correct": false,
+    "why": "Wrong: required input."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q05",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "application",
+  "stem": "Which later credit directly uses the IPp1 priority hazards?",
+  "options": [
+   {
+    "text": "SSc4 Enhanced Resilient Site Design",
+    "correct": true,
+    "why": "Right: it designs for the two highest-priority hazards."
+   },
+   {
+    "text": "WEc1 Water Metering",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "MRc3 Low-Emitting Materials",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "LTc5 Electric Vehicles",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q06",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "recall",
+  "stem": "Which does IPp1 ask the team to specify for each hazard?",
+  "options": [
+   {
+    "text": "The IPCC emissions scenario and the project's service life",
+    "correct": true,
+    "why": "Right: plus hazard level, risk and vulnerability."
+   },
+   {
+    "text": "The building's energy use intensity",
+    "correct": false,
+    "why": "Wrong: that's energy."
+   },
+   {
+    "text": "Local median income",
+    "correct": false,
+    "why": "Wrong: that's IPp2."
+   },
+   {
+    "text": "Water fixture flow rates",
+    "correct": false,
+    "why": "Wrong: that's WEp2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l02-q07",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "level": "analysis",
+  "stem": "Which order of the three assessments matches the diagram's topics: hazards, people, carbon?",
+  "diagram": {
+   "id": "tiles",
+   "props": {
+    "color": "ip",
+    "cols": 1,
+    "items": [
+     {
+      "t": "Climate and natural hazards"
+     },
+     {
+      "t": "Community and people"
+     },
+     {
+      "t": "25-year carbon"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "IPp1, IPp2, IPp3",
+    "correct": true,
+    "why": "Right: climate resilience, human impact, carbon."
+   },
+   {
+    "text": "IPp3, IPp2, IPp1",
+    "correct": false,
+    "why": "Wrong: reversed."
+   },
+   {
+    "text": "IPp2, IPp1, IPp3",
+    "correct": false,
+    "why": "Wrong: IPp1 is hazards."
+   },
+   {
+    "text": "IPp1, IPp3, IPp2",
+    "correct": false,
+    "why": "Wrong: IPp2 is people."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp2 Human Impact Assessment"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "IPp3 Carbon Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "recall",
+  "stem": "Which rating system includes IPp4 Tenant Guidelines?",
+  "options": [
+   {
+    "text": "BD+C: Core and Shell only",
+    "correct": true,
+    "why": "Right: IPc2 Green Leases is also Core and Shell only."
+   },
+   {
+    "text": "BD+C: New Construction only",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "Both",
+    "correct": false,
+    "why": "Wrong: Core and Shell only."
+   },
+   {
+    "text": "Neither",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "recall",
+  "stem": "When must tenant guidelines be shared under IPp4?",
+  "options": [
+   {
+    "text": "Before tenants sign the lease",
+    "correct": true,
+    "why": "Right: so they can plan their fit-out."
+   },
+   {
+    "text": "At final certification",
+    "correct": false,
+    "why": "Wrong: before leasing."
+   },
+   {
+    "text": "After move-in",
+    "correct": false,
+    "why": "Wrong: before leasing."
+   },
+   {
+    "text": "Only on request",
+    "correct": false,
+    "why": "Wrong: with all tenants."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "analysis",
+  "stem": "Using the chart, how many IPc2 points does Green Lease Leaders Gold earn?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "ip",
+    "rows": [
+     {
+      "label": "Silver",
+      "value": 3
+     },
+     {
+      "label": "Gold",
+      "value": 4
+     },
+     {
+      "label": "Platinum",
+      "value": 6
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "4",
+    "correct": true,
+    "why": "Right: Silver 3, Platinum 6."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: that's Silver."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: that's Platinum."
+   },
+   {
+    "text": "5",
+    "correct": false,
+    "why": "Wrong: Gold is 4."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q04",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "recall",
+  "stem": "What's the maximum number of IPc2 Green Leases points?",
+  "options": [
+   {
+    "text": "6",
+    "correct": true,
+    "why": "Right: Core and Shell only."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: up to 6."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: up to 6."
+   },
+   {
+    "text": "10",
+    "correct": false,
+    "why": "Wrong: up to 6."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q05",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "application",
+  "stem": "A standard green lease includes 8 additional best practices. How many Option 1 points?",
+  "options": [
+   {
+    "text": "3",
+    "correct": true,
+    "why": "Right: 7–9 best practices earn 3."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 is for 4–6."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 4 is for 10–12."
+   },
+   {
+    "text": "8",
+    "correct": false,
+    "why": "Wrong: points aren't one per practice."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q06",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "recall",
+  "stem": "Which is part of IPp4 tenant guidelines?",
+  "options": [
+   {
+    "text": "A point of contact for coordinating with the base building team",
+    "correct": true,
+    "why": "Right: plus the building's features and fit-out recommendations."
+   },
+   {
+    "text": "The tenant's energy bills",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "A signed green lease",
+    "correct": false,
+    "why": "Wrong: that's IPc2 Option 2."
+   },
+   {
+    "text": "A full energy model",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp4 Tenant Guidelines"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ip-l03-q07",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l03",
+  "level": "analysis",
+  "stem": "Which impact areas is IPc2 Green Leases tagged with?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "ip",
+    "items": [
+     {
+      "t": "IPp1, IPp2",
+      "s": "Quality of life",
+      "color": "qol"
+     },
+     {
+      "t": "IPp3",
+      "s": "Decarbonization",
+      "color": "decarb"
+     },
+     {
+      "t": "IPp4, IPc1, IPc2",
+      "s": "All three",
+      "color": "ip"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "All three",
+    "correct": true,
+    "why": "Right: as are IPp4 and IPc1."
+   },
+   {
+    "text": "Decarbonization only",
+    "correct": false,
+    "why": "Wrong: all three."
+   },
+   {
+    "text": "Quality of life only",
+    "correct": false,
+    "why": "Wrong: all three."
+   },
+   {
+    "text": "None",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]
