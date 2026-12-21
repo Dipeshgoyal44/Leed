@@ -156,7 +156,7 @@ test('with an exam date, Today and Progress show the countdown plan', async ({ p
   await page.goto('/settings/');
   await page.getByLabel('Exam date (optional)').fill(iso);
   // navigate inside the app so the saved setting is already in memory
-  await page.getByRole('link', { name: 'Today' }).click();
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Today' }).click();
   await expect(page.getByTestId('countdown-days')).toHaveText('40 days to your exam');
   await expect(page.getByText(/lessons? a week/)).toBeVisible();
   await page.goto('/progress/');
