@@ -1,0 +1,92 @@
+{
+ "exam": "ga",
+ "domain": "ss",
+ "title": "Sustainable Sites on one page",
+ "blocks": [
+  {
+   "heading": "The basics",
+   "points": [
+    "11 points (NC and CS) + SSp1.",
+    "Focus: biodiversity, resilience, heat islands.",
+    "SSc3 Rainwater is the big one (3)."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "color": "ss",
+     "rows": [
+      {
+       "label": "Rainwater",
+       "value": 3
+      },
+      {
+       "label": "Habitat",
+       "value": 2
+      },
+      {
+       "label": "Resilient design",
+       "value": 2
+      },
+      {
+       "label": "Heat island",
+       "value": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "SSp1",
+   "points": [
+    "Conserve 100% special-status vegetation; fence healthy habitat; remove invasives.",
+    "Erosion plan per EPA 2022 CGP, any size; inspect every 7 days."
+   ]
+  },
+  {
+   "heading": "Habitat and outdoor space",
+   "points": [
+    "Greenfield: protect 40%. Disturbed: restore 20%/40% → 1/2.",
+    "≥ 10 species, 110 sq ft pollinators, no peat. Bird glass threat factor ≤ 30 to 50 ft.",
+    "SSc2: outdoor space ≥ 30% of site + urban + community element."
+   ]
+  },
+  {
+   "heading": "Rainwater and resilience",
+   "points": [
+    "80th/85th/90th percentile → 1/2/3; reuse +1.",
+    "Natural land cover option → 3.",
+    "SSc4: top two IPp1 hazards → 2."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "th",
+     "max": 100,
+     "color": "ss",
+     "rows": [
+      {
+       "label": "1 pt",
+       "value": 80
+      },
+      {
+       "label": "2 pts",
+       "value": 85
+      },
+      {
+       "label": "3 pts",
+       "value": 90
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Heat and light",
+   "points": [
+    "Nonroof ÷ 0.5, roofs ÷ 0.75; SR 0.33; SRI 82/64 low slope.",
+    "100% parking under cover; Tree Equity.",
+    "SSc6: MLO zones LZ0 (darkest) to LZ4."
+   ]
+  }
+ ]
+}

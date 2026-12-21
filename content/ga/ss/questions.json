@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "ga-ss-l01-q01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "recall",
+  "stem": "How many points does SS offer in BD+C: New Construction?",
+  "options": [
+   {
+    "text": "11",
+    "correct": true,
+    "why": "Right: the same in Core and Shell."
+   },
+   {
+    "text": "15",
+    "correct": false,
+    "why": "Wrong: 15 is LT."
+   },
+   {
+    "text": "9",
+    "correct": false,
+    "why": "Wrong: 9 is WE."
+   },
+   {
+    "text": "13",
+    "correct": false,
+    "why": "Wrong: 13 is EQ."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "recall",
+  "stem": "Which standard does the SSp1 erosion and sedimentation control plan follow in the U.S.?",
+  "options": [
+   {
+    "text": "EPA 2022 Construction General Permit",
+    "correct": true,
+    "why": "Right: or EU Taxonomy or the local equivalent elsewhere."
+   },
+   {
+    "text": "ASHRAE 90.1",
+    "correct": false,
+    "why": "Wrong: energy."
+   },
+   {
+    "text": "ASHRAE 62.1",
+    "correct": false,
+    "why": "Wrong: ventilation."
+   },
+   {
+    "text": "The local plumbing code",
+    "correct": false,
+    "why": "Wrong: it's the CGP."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "recall",
+  "stem": "How often must erosion controls be inspected under SSp1 (the 7-day option)?",
+  "options": [
+   {
+    "text": "At least once every seven calendar days",
+    "correct": true,
+    "why": "Right: or every 14 days plus within 24 hours of a 0.25 in storm."
+   },
+   {
+    "text": "Once a month",
+    "correct": false,
+    "why": "Wrong: too infrequent."
+   },
+   {
+    "text": "Only after storms",
+    "correct": false,
+    "why": "Wrong: there's a regular schedule too."
+   },
+   {
+    "text": "Once at the start of construction",
+    "correct": false,
+    "why": "Wrong: inspections continue."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "analysis",
+  "stem": "Using the chart, which SS credit offers the most points?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "ss",
+    "rows": [
+     {
+      "label": "Rainwater Management",
+      "value": 3
+     },
+     {
+      "label": "Biodiverse Habitat",
+      "value": 2
+     },
+     {
+      "label": "Heat Island Reduction",
+      "value": 2
+     },
+     {
+      "label": "Light Pollution Reduction",
+      "value": 1
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Rainwater Management",
+    "correct": true,
+    "why": "Right: up to 3."
+   },
+   {
+    "text": "Heat Island Reduction",
+    "correct": false,
+    "why": "Wrong: up to 2."
+   },
+   {
+    "text": "Biodiverse Habitat",
+    "correct": false,
+    "why": "Wrong: up to 2."
+   },
+   {
+    "text": "Light Pollution Reduction",
+    "correct": false,
+    "why": "Wrong: 1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q05",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "recall",
+  "stem": "What share of special-status vegetation must SSp1 conserve?",
+  "options": [
+   {
+    "text": "100%",
+    "correct": true,
+    "why": "Right: as defined by local, state or federal entities."
+   },
+   {
+    "text": "40%",
+    "correct": false,
+    "why": "Wrong: 40% is the SSc1 greenfield preservation figure."
+   },
+   {
+    "text": "75%",
+    "correct": false,
+    "why": "Wrong: all of it."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: all of it."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q06",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "application",
+  "stem": "A 0.3 in (8 mm) storm hits a site that uses the 14-day inspection schedule. What does SSp1 require?",
+  "options": [
+   {
+    "text": "Inspect controls within 24 hours of the storm",
+    "correct": true,
+    "why": "Right: storms of 0.25 in or more trigger an inspection."
+   },
+   {
+    "text": "Wait for the next 14-day inspection",
+    "correct": false,
+    "why": "Wrong: the storm triggers an extra inspection."
+   },
+   {
+    "text": "Nothing; 0.3 in is too small",
+    "correct": false,
+    "why": "Wrong: the trigger is 0.25 in."
+   },
+   {
+    "text": "Stop construction for a week",
+    "correct": false,
+    "why": "Wrong: not required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q07",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "analysis",
+  "stem": "Which SS item is tagged with all three impact areas?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "ss",
+    "items": [
+     {
+      "t": "SSp1, SSc1, SSc3, SSc6",
+      "s": "Ecological",
+      "color": "eco"
+     },
+     {
+      "t": "SSc2, SSc4",
+      "s": "Quality of life · ecological",
+      "color": "qol"
+     },
+     {
+      "t": "SSc5",
+      "s": "All three",
+      "color": "decarb"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "SSc5 Heat Island Reduction",
+    "correct": true,
+    "why": "Right: decarbonization, quality of life and ecological conservation."
+   },
+   {
+    "text": "SSp1 Minimize Site Disturbance",
+    "correct": false,
+    "why": "Wrong: ecological only."
+   },
+   {
+    "text": "SSc3 Rainwater Management",
+    "correct": false,
+    "why": "Wrong: ecological only."
+   },
+   {
+    "text": "SSc6 Light Pollution Reduction",
+    "correct": false,
+    "why": "Wrong: ecological only."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-q08",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "level": "recall",
+  "stem": "What does SSp1 require for invasive plant species found on site?",
+  "options": [
+   {
+    "text": "Map them and address removal and control before and during construction",
+    "correct": true,
+    "why": "Right: and plant only non-invasive native and adapted species."
+   },
+   {
+    "text": "Leave them to protect the soil",
+    "correct": false,
+    "why": "Wrong: they must be addressed."
+   },
+   {
+    "text": "Count them as habitat",
+    "correct": false,
+    "why": "Wrong: invasive species aren't healthy habitat."
+   },
+   {
+    "text": "Nothing",
+    "correct": false,
+    "why": "Wrong: they're part of the site assessment."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "recall",
+  "stem": "What share of a greenfield site's greenfield area must be protected for SSc1 Path 1?",
+  "options": [
+   {
+    "text": "40%",
+    "correct": true,
+    "why": "Right: protected from all development and construction."
+   },
+   {
+    "text": "20%",
+    "correct": false,
+    "why": "Wrong: 20% is the restored share for 1 point on disturbed sites."
+   },
+   {
+    "text": "100%",
+    "correct": false,
+    "why": "Wrong: 40% is enough."
+   },
+   {
+    "text": "10%",
+    "correct": false,
+    "why": "Wrong: too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "analysis",
+  "stem": "A previously disturbed site restores 30% of its disturbed area. Using the chart, how many points (not zero lot line)?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "%",
+    "max": 50,
+    "color": "ss",
+    "rows": [
+     {
+      "label": "1 point",
+      "value": 20
+     },
+     {
+      "label": "2 points",
+      "value": 40
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "1",
+    "correct": true,
+    "why": "Right: 20% earns 1; 40% is needed for 2."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 needs 40%."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: 30% clears 20%."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: SSc1 Option 1 tops out at 2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "recall",
+  "stem": "What maximum bird collision threat factor does SSc1 Option 2 allow?",
+  "options": [
+   {
+    "text": "30",
+    "correct": true,
+    "why": "Right: from the American Bird Conservancy's database."
+   },
+   {
+    "text": "50",
+    "correct": false,
+    "why": "Wrong: 50 ft is the height limit, not the threat factor."
+   },
+   {
+    "text": "15",
+    "correct": false,
+    "why": "Wrong: the limit is 30."
+   },
+   {
+    "text": "75",
+    "correct": false,
+    "why": "Wrong: the limit is 30."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "recall",
+  "stem": "How many native or adapted species must SSc1 vegetation restoration include?",
+  "options": [
+   {
+    "text": "At least 10",
+    "correct": true,
+    "why": "Right: for the project's EPA Level III ecoregion (or local equivalent)."
+   },
+   {
+    "text": "At least 3",
+    "correct": false,
+    "why": "Wrong: 10."
+   },
+   {
+    "text": "At least 25",
+    "correct": false,
+    "why": "Wrong: 10."
+   },
+   {
+    "text": "Any number",
+    "correct": false,
+    "why": "Wrong: there's a minimum of 10."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q05",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "recall",
+  "stem": "How large must SSc2 accessible outdoor space be?",
+  "options": [
+   {
+    "text": "At least 30% of the total site area, including the building footprint",
+    "correct": true,
+    "why": "Right: with at least 25% of it vegetated."
+   },
+   {
+    "text": "At least 10% of the site",
+    "correct": false,
+    "why": "Wrong: 30%."
+   },
+   {
+    "text": "At least 50% of the open space",
+    "correct": false,
+    "why": "Wrong: 30% of total site area."
+   },
+   {
+    "text": "At least 1,000 sq ft",
+    "correct": false,
+    "why": "Wrong: it's a percentage."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q06",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "application",
+  "stem": "An outdoor social area has seating for 3% of occupants. Does it meet the SSc2 social area option?",
+  "options": [
+   {
+    "text": "No: seating is needed for 5% of occupants",
+    "correct": true,
+    "why": "Right: the team could add seats or choose another urban element."
+   },
+   {
+    "text": "Yes: any seating counts",
+    "correct": false,
+    "why": "Wrong: there's a 5% threshold."
+   },
+   {
+    "text": "Yes, if it's shaded",
+    "correct": false,
+    "why": "Wrong: shade doesn't replace seating."
+   },
+   {
+    "text": "Only for schools",
+    "correct": false,
+    "why": "Wrong: it applies to all projects."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-q07",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "level": "analysis",
+  "stem": "Using the diagram, which height range needs bird-friendly glass on a building with no green roof?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": " ft",
+    "min": 0,
+    "max": 70,
+    "ticks": [
+     0,
+     50,
+     70
+    ],
+    "segments": [
+     {
+      "from": 0,
+      "to": 50,
+      "label": "Required",
+      "tone": "ss"
+     },
+     {
+      "from": 50,
+      "to": 70,
+      "label": "Above",
+      "tone": "muted"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "From grade up to 50 ft",
+    "correct": true,
+    "why": "Right: plus guardrail and windshield glass at any height."
+   },
+   {
+    "text": "Above 50 ft only",
+    "correct": false,
+    "why": "Wrong: that's the zone where it isn't required (except guardrails)."
+   },
+   {
+    "text": "Up to 20 ft only",
+    "correct": false,
+    "why": "Wrong: 20 ft applies above a green roof."
+   },
+   {
+    "text": "The whole facade",
+    "correct": false,
+    "why": "Wrong: the limit is 50 ft (except guardrails and windshields)."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "analysis",
+  "stem": "A project retains the 85th percentile rainfall event on site but doesn't reuse any of it. Using the chart, how many SSc3 points?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "th",
+    "max": 100,
+    "color": "ss",
+    "rows": [
+     {
+      "label": "1 point",
+      "value": 80
+     },
+     {
+      "label": "2 points",
+      "value": 85
+     },
+     {
+      "label": "3 points",
+      "value": 90
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: reuse would add 1 more."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 needs the 90th percentile, or 85th with reuse."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 is the 80th percentile."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: 85th percentile earns points."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "recall",
+  "stem": "Where do the hazards for SSc4 come from?",
+  "options": [
+   {
+    "text": "The two highest-priority hazards in the IPp1 Climate Resilience Assessment",
+    "correct": true,
+    "why": "Right: SSc4 builds on IPp1."
+   },
+   {
+    "text": "Any two hazards the owner chooses",
+    "correct": false,
+    "why": "Wrong: they come from IPp1's ranking."
+   },
+   {
+    "text": "The local building code",
+    "correct": false,
+    "why": "Wrong: from IPp1."
+   },
+   {
+    "text": "FEMA flood maps only",
+    "correct": false,
+    "why": "Wrong: many hazard types are possible."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "recall",
+  "stem": "What do LID and GI stand for in SSc3?",
+  "options": [
+   {
+    "text": "Low-impact development and green infrastructure",
+    "correct": true,
+    "why": "Right: ways to infiltrate, evaporate or reuse rainwater."
+   },
+   {
+    "text": "Low irrigation demand and grey infrastructure",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "LEED innovation design and green investment",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "Light intensity design and glare index",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "recall",
+  "stem": "What does SSc3 Option 2 compare the proposed design's runoff with?",
+  "options": [
+   {
+    "text": "Runoff under natural land cover conditions before any disturbance",
+    "correct": true,
+    "why": "Right: retain the increase on site for 3 points."
+   },
+   {
+    "text": "Runoff from the existing paved site",
+    "correct": false,
+    "why": "Wrong: it's the natural, pre-disturbance condition."
+   },
+   {
+    "text": "The 95th percentile storm",
+    "correct": false,
+    "why": "Wrong: that's not the Option 2 method."
+   },
+   {
+    "text": "The neighbouring site",
+    "correct": false,
+    "why": "Wrong: it's the project site's natural condition."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q05",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "application",
+  "stem": "A team picks flooding for SSc4. Which pair of measures fits?",
+  "options": [
+   {
+    "text": "Critical utilities above the design flood elevation and flood-resistant materials below it",
+    "correct": true,
+    "why": "Right: two of the listed flooding strategies."
+   },
+   {
+    "text": "Cool paving and shaded seating",
+    "correct": false,
+    "why": "Wrong: those are extreme heat measures."
+   },
+   {
+    "text": "Native drought-tolerant plants",
+    "correct": false,
+    "why": "Wrong: that's drought."
+   },
+   {
+    "text": "Tsunami evacuation signs",
+    "correct": false,
+    "why": "Wrong: that's tsunamis."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q06",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "analysis",
+  "stem": "Using the diagram, in what order does SSc4 work?",
+  "diagram": {
+   "id": "steps",
+   "props": {
+    "color": "ss",
+    "items": [
+     {
+      "t": "IPp1 assessment"
+     },
+     {
+      "t": "Pick top two hazards"
+     },
+     {
+      "t": "Apply best practices"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "IPp1 assessment → pick top two hazards → apply best practices",
+    "correct": true,
+    "why": "Right: assessment first."
+   },
+   {
+    "text": "Apply best practices → pick hazards → assessment",
+    "correct": false,
+    "why": "Wrong: reversed."
+   },
+   {
+    "text": "Pick hazards → IPp1 assessment → apply",
+    "correct": false,
+    "why": "Wrong: IPp1 identifies the hazards."
+   },
+   {
+    "text": "Apply best practices only",
+    "correct": false,
+    "why": "Wrong: hazards come from IPp1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-q07",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "level": "recall",
+  "stem": "Which SSc3 Option 1 percentiles apply to zero lot line projects?",
+  "options": [
+   {
+    "text": "70th, 75th and 80th",
+    "correct": true,
+    "why": "Right: 10 points lower than other projects."
+   },
+   {
+    "text": "80th, 85th and 90th",
+    "correct": false,
+    "why": "Wrong: that's for other projects."
+   },
+   {
+    "text": "50th, 60th and 70th",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "90th, 95th and 98th",
+    "correct": false,
+    "why": "Wrong."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "recall",
+  "stem": "What minimum initial SRI does a low-sloped roof need for SSc5?",
+  "options": [
+   {
+    "text": "82 (aged 64)",
+    "correct": true,
+    "why": "Right: steep-sloped roofs need 39 initial (32 aged)."
+   },
+   {
+    "text": "39",
+    "correct": false,
+    "why": "Wrong: that's steep-sloped."
+   },
+   {
+    "text": "0.33",
+    "correct": false,
+    "why": "Wrong: 0.33 is the solar reflectance (SR) for paving."
+   },
+   {
+    "text": "29",
+    "correct": false,
+    "why": "Wrong: too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "recall",
+  "stem": "Which MLO lighting zone is the darkest and most restrictive?",
+  "options": [
+   {
+    "text": "LZ0",
+    "correct": true,
+    "why": "Right: LZ4 is the brightest."
+   },
+   {
+    "text": "LZ4",
+    "correct": false,
+    "why": "Wrong: LZ4 allows the most light."
+   },
+   {
+    "text": "LZ2",
+    "correct": false,
+    "why": "Wrong: it's in the middle."
+   },
+   {
+    "text": "LZ3",
+    "correct": false,
+    "why": "Wrong: it's urban."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "analysis",
+  "stem": "Using the chart, what's the maximum sign luminance in LZ2?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "",
+    "max": 400,
+    "color": "ss",
+    "caption": "cd/m²",
+    "rows": [
+     {
+      "label": "LZ0–LZ1",
+      "value": 50
+     },
+     {
+      "label": "LZ2",
+      "value": 100
+     },
+     {
+      "label": "LZ3",
+      "value": 200
+     },
+     {
+      "label": "LZ4",
+      "value": 350
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "100 cd/m²",
+    "correct": true,
+    "why": "Right: LZ0–1 is 50; LZ3 is 200; LZ4 is 350."
+   },
+   {
+    "text": "50 cd/m²",
+    "correct": false,
+    "why": "Wrong: that's LZ0 and LZ1."
+   },
+   {
+    "text": "200 cd/m²",
+    "correct": false,
+    "why": "Wrong: that's LZ3."
+   },
+   {
+    "text": "350 cd/m²",
+    "correct": false,
+    "why": "Wrong: that's LZ4."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "recall",
+  "stem": "What share of parking must be under cover for SSc5 Option 2?",
+  "options": [
+   {
+    "text": "100%",
+    "correct": true,
+    "why": "Right: with cool, vegetated or energy-generating roofs."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: all of it."
+   },
+   {
+    "text": "75%",
+    "correct": false,
+    "why": "Wrong: all of it."
+   },
+   {
+    "text": "25%",
+    "correct": false,
+    "why": "Wrong: all of it."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q05",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "analysis",
+  "stem": "In the SSc5 weighting shown, why is nonroof area divided by 0.5?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "ss",
+    "items": [
+     {
+      "t": "Nonroof measures",
+      "tag": "÷ 0.5"
+     },
+     {
+      "t": "High-reflectance roof",
+      "tag": "÷ 0.75"
+     },
+     {
+      "t": "Vegetated roof",
+      "tag": "÷ 0.75"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Each square foot of nonroof measure counts double, so less area is needed",
+    "correct": true,
+    "why": "Right: dividing by 0.5 doubles its weight; roof measures (÷ 0.75) count a third more."
+   },
+   {
+    "text": "Nonroof measures count half",
+    "correct": false,
+    "why": "Wrong: dividing by 0.5 doubles, not halves."
+   },
+   {
+    "text": "Only half the paving needs treating, always",
+    "correct": false,
+    "why": "Wrong: the weighted sum must cover all paving and roof."
+   },
+   {
+    "text": "It converts feet to metres",
+    "correct": false,
+    "why": "Wrong: it's a weighting factor."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q06",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "recall",
+  "stem": "What minimum solar reflectance (SR) must paving have to count as an SSc5 nonroof measure?",
+  "options": [
+   {
+    "text": "0.33 initial",
+    "correct": true,
+    "why": "Right: open-grid paving (≥ 50% unbound) also counts."
+   },
+   {
+    "text": "82",
+    "correct": false,
+    "why": "Wrong: that's a roof SRI."
+   },
+   {
+    "text": "0.10",
+    "correct": false,
+    "why": "Wrong: too low."
+   },
+   {
+    "text": "0.75",
+    "correct": false,
+    "why": "Wrong: 0.75 is a roof weighting factor."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q07",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "recall",
+  "stem": "Which three things does SSc6 limit?",
+  "options": [
+   {
+    "text": "Uplight, light trespass (backlight and glare), and internally illuminated sign brightness",
+    "correct": true,
+    "why": "Right: all set by MLO lighting zone."
+   },
+   {
+    "text": "Indoor lighting power, daylight and glare",
+    "correct": false,
+    "why": "Wrong: those are EA and EQ topics."
+   },
+   {
+    "text": "Number of fittings, colour and cost",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "Only security lighting",
+    "correct": false,
+    "why": "Wrong: it covers exterior luminaires generally."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-q08",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "level": "application",
+  "stem": "A U.S. project is in a \"highest priority\" area on the Tree Equity Score. What does SSc5 Option 3 ask for?",
+  "options": [
+   {
+    "text": "Use the evaluation to increase on-site tree canopy from the existing condition",
+    "correct": true,
+    "why": "Right: that earns 1 point."
+   },
+   {
+    "text": "Pay a fee to the city",
+    "correct": false,
+    "why": "Wrong."
+   },
+   {
+    "text": "Plant trees off site only",
+    "correct": false,
+    "why": "Wrong: on-site canopy increases."
+   },
+   {
+    "text": "Nothing; the score is information only",
+    "correct": false,
+    "why": "Wrong: it informs added canopy."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

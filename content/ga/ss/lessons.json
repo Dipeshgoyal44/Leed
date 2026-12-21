@@ -1,0 +1,769 @@
+[
+ {
+  "id": "ga-ss-l01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Protecting the site",
+  "subtitle": "Why SS matters and SSp1 Minimize Site Disturbance",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Healthy sites make resilient buildings",
+    "body": [
+     "[[SS]] focuses on **biodiversity** and **resilience**: healthy soil, working water cycles and native plants. The guide says SS holds **half** of v5's resilience-related credits.",
+     "It also tackles **heat islands**. Urban areas can have **50–90%** dark surfaces that soak up heat and push up cooling energy."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "SS",
+      "color": "ss",
+      "items": [
+       {
+        "t": "Habitat",
+        "icon": "tree"
+       },
+       {
+        "t": "Rainwater",
+        "icon": "water"
+       },
+       {
+        "t": "Heat islands",
+        "icon": "sun"
+       },
+       {
+        "t": "Night sky",
+        "icon": "moon"
+       },
+       {
+        "t": "Outdoor space",
+        "icon": "people"
+       },
+       {
+        "t": "Resilience",
+        "icon": "shield"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Where SS's 11 points sit",
+    "body": [
+     "[[SS]] has **1 prerequisite** and **11 points** in both New Construction and Core and Shell.",
+     "The biggest credit is **SSc3 Rainwater Management** with up to **3 points**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "SS credits, points",
+      "color": "ss",
+      "rows": [
+       {
+        "label": "Rainwater Management",
+        "value": 3,
+        "highlight": true
+       },
+       {
+        "label": "Biodiverse Habitat",
+        "value": 2
+       },
+       {
+        "label": "Enhanced Resilient Site Design",
+        "value": 2
+       },
+       {
+        "label": "Heat Island Reduction",
+        "value": 2
+       },
+       {
+        "label": "Accessible Outdoor Space",
+        "value": 1
+       },
+       {
+        "label": "Light Pollution Reduction",
+        "value": 1
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSp1, part 1: assess the site",
+    "body": [
+     "Before design, survey the site. **Conserve 100%** of **special-status vegetation**. Fence off **healthy plant communities** with physical barriers during construction.",
+     "Map **invasive species** and remove them; plant only **native and adapted** species that aren't invasive."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "ss",
+      "items": [
+       {
+        "t": "Special-status vegetation",
+        "s": "Conserve 100%",
+        "icon": "leaf"
+       },
+       {
+        "t": "Healthy habitat",
+        "s": "Exclusion zones with physical barriers",
+        "icon": "lock"
+       },
+       {
+        "t": "Invasive species",
+        "s": "Locate, remove, control",
+        "icon": "trash"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSp1, part 2: control erosion",
+    "body": [
+     "Every project needs an **erosion and sedimentation control plan** meeting the **U.S. EPA 2022 Construction General Permit (CGP)** (or EU Taxonomy or local equivalent), **whatever its size**.",
+     "Inspect controls at least **every 7 days**, or every 14 days plus within **24 hours** of a storm of **0.25 in (6 mm)** or more. Fix failing controls immediately."
+    ],
+    "diagram": {
+     "id": "cycle",
+     "props": {
+      "color": "ss",
+      "centre": "ESC plan",
+      "items": [
+       "Install controls",
+       "Inspect every 7 days",
+       "Inspect after big storms",
+       "Fix at once"
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard before the diggers",
+    "body": [
+     "The ecologist's survey finds an old lime tree on the boundary (protected locally) and a patch of Japanese knotweed by the back wall. The tree is fenced off with a root protection zone; the knotweed is treated and removed before work starts.",
+     "The contractor puts silt fences and inlet protection around the yard and checks them every Monday and after every heavy shower: **SSp1**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Small sites don't need an erosion plan.\"",
+      "fix": "SSp1 applies the [[CGP]] regardless of project size."
+     },
+     {
+      "trap": "\"Inspect erosion controls once a month.\"",
+      "fix": "At least every 7 days (or every 14 days plus within 24 hours of a 0.25 in storm)."
+     },
+     {
+      "trap": "\"Keep most special-status plants.\"",
+      "fix": "Conserve 100% of special-status vegetation."
+     },
+     {
+      "trap": "\"SS has no prerequisite.\"",
+      "fix": "SSp1 Minimize Site Disturbance is required."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ss-l01-q01",
+   "ga-ss-l01-q02",
+   "ga-ss-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Sustainable Sites: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "Habitat and outdoor space",
+  "subtitle": "SSc1 Biodiverse Habitat and SSc2 Accessible Outdoor Space",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "SSc1 Option 1: preserve and restore",
+    "body": [
+     "**Greenfield sites (1 point):** protect **40%** of the greenfield area from all development and construction.",
+     "**Previously disturbed sites (1–2 points):** restore **20%** of the disturbed area for 1 point, **40%** for 2 (zero lot line projects: 10% and 20%)."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Restored share of disturbed area",
+      "unit": "%",
+      "max": 50,
+      "color": "ss",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 20
+       },
+       {
+        "label": "2 points",
+        "value": 40
+       }
+      ],
+      "caption": "Zero lot line projects: 10% and 20%"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "What restoration means",
+    "body": [
+     "**Soil:** restore disturbed soils. Imported soil can't come from prime farmland or other greenfield sites, and **no sphagnum peat**.",
+     "**Plants:** at least **10 native or adapted species**, at least **two** of trees, shrubs and ground cover, and **110 sq ft (10 m²)** of native flowering plants for pollinators, with signage."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ss",
+      "cols": 2,
+      "items": [
+       {
+        "t": "10+ species",
+        "s": "Native or adapted",
+        "icon": "leaf"
+       },
+       {
+        "t": "2 of 3 layers",
+        "s": "Trees, shrubs, ground cover",
+        "icon": "tree"
+       },
+       {
+        "t": "110 sq ft pollinators",
+        "s": "Native flowering plants",
+        "icon": "sun"
+       },
+       {
+        "t": "No peat",
+        "s": "Or farmland soil",
+        "icon": "box"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc1 Option 2: bird-friendly glass",
+    "body": [
+     "Glass must have a **threat factor of 30 or less** (American Bird Conservancy database).",
+     "It applies to all glass from grade up to **50 ft (15 m)**, up to **20 ft (6 m)** above a green roof, and all glass in guardrails and windshields at any height."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "unit": " ft",
+      "min": 0,
+      "max": 70,
+      "ticks": [
+       0,
+       50,
+       70
+      ],
+      "segments": [
+       {
+        "from": 0,
+        "to": 50,
+        "label": "Bird-friendly glass required",
+        "tone": "ss"
+       },
+       {
+        "from": 50,
+        "to": 70,
+        "label": "Above",
+        "tone": "muted"
+       }
+      ],
+      "top": "Height above grade"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc2: accessible outdoor space",
+    "body": [
+     "**1 point** for all three parts: accessible outdoor space of at least **30% of the site area** (including the building footprint), with at least **25%** of it vegetated.",
+     "Plus at least one **urban** element (biophilic space, garden, recreation, or social area with seating for **5%** of occupants) and one **community** element (public access in daylight, two local art pieces, or positive soundscapes)."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ss",
+      "items": [
+       {
+        "t": "Outdoor space ≥ 30% of site",
+        "s": "Accessible; ≥ 25% vegetated"
+       },
+       {
+        "t": "Urban element",
+        "s": "Biophilic, garden, recreation or social"
+       },
+       {
+        "t": "Community element",
+        "s": "Public, cultural or acoustic"
+       }
+      ],
+      "end": "1 point"
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's courtyard",
+    "body": [
+     "The whole yard was paved, so it's **previously disturbed**. The team turns 42% of it into a planted courtyard with 14 native species, trees, shrubs and ground cover, and a signed pollinator bed: **SSc1, 2 points**.",
+     "The courtyard is step-free, covers 32% of the site, has benches for more than 5% of occupants, and opens to the public in daylight: **SSc2, 1 point**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Restoring 20% earns 2 points.\"",
+      "fix": "20% earns 1; 40% earns 2 (zero lot line: 10% and 20%)."
+     },
+     {
+      "trap": "\"Peat moss is fine for soil restoration.\"",
+      "fix": "Sphagnum peat and peat-based amendments aren't allowed."
+     },
+     {
+      "trap": "\"Bird-friendly glass is only needed on the ground floor.\"",
+      "fix": "From grade to 50 ft, 20 ft above green roofs, and all guardrail glass."
+     },
+     {
+      "trap": "\"SSc2 outdoor space is 30% of the open area.\"",
+      "fix": "30% of the total site area, including the building footprint."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ss-l02-q01",
+   "ga-ss-l02-q02",
+   "ga-ss-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Rainwater and resilience",
+  "subtitle": "SSc3 Rainwater Management and SSc4 Enhanced Resilient Site Design",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Hold the rain where it falls",
+    "body": [
+     "Hard surfaces send rain rushing into drains, causing flooding downstream and carrying pollution. SSc3 aims to copy the site's **natural hydrology**.",
+     "It uses **low-impact development (LID)** and **green infrastructure (GI)**: infiltration, evapotranspiration, and collecting rain for reuse."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ss",
+      "cols": 2,
+      "items": [
+       {
+        "t": "Rain gardens",
+        "icon": "leaf"
+       },
+       {
+        "t": "Permeable paving",
+        "icon": "map"
+       },
+       {
+        "t": "Green roofs",
+        "icon": "home"
+       },
+       {
+        "t": "Rainwater tanks",
+        "icon": "water"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc3: two options",
+    "body": [
+     "**Option 1:** retain on site the runoff from the **80th percentile** rainfall event (1 point), **85th** (2) or **90th** (3). Zero lot line: 70th, 75th, 80th. **Reusing** some of it (flushing, irrigation, makeup water) adds **1 point**.",
+     "**Option 2 (3 points):** retain the **increase** in runoff compared with the site's **natural land cover** before any disturbance."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "SSc3 Option 1 points",
+      "unit": "th",
+      "max": 100,
+      "color": "ss",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 80
+       },
+       {
+        "label": "2 points",
+        "value": 85
+       },
+       {
+        "label": "3 points",
+        "value": 90
+       }
+      ],
+      "caption": "Percentile rainfall event retained (zero lot line: 70th, 75th, 80th)"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc4: design for the likely hazards",
+    "body": [
+     "Take the **two highest-priority hazards** from the **IPp1 Climate Resilience Assessment** and build in the listed best practices for each: **2 points**.",
+     "Hazards include **drought, extreme heat, flooding, hail, hurricanes and high winds, sea level rise, tsunamis** and more."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ss",
+      "items": [
+       {
+        "t": "IPp1 Climate Resilience Assessment",
+        "s": "Identify and rank hazards"
+       },
+       {
+        "t": "Pick the top two",
+        "s": "E.g. extreme heat and flooding"
+       },
+       {
+        "t": "Apply best practices",
+        "s": "For each hazard"
+       }
+      ],
+      "end": "SSc4: 2 points"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Examples of SSc4 measures",
+    "body": [
+     "**Extreme heat:** two of shaded outdoor spaces, evaporative cooling, self-shading massing, cooling stations with backup power, cool paving ([[SR]] ≥ 0.33), open-grid paving.",
+     "**Flooding:** two of: critical utilities above the **design flood elevation**, flood-resistant materials below it, or certification to a flood-resilient standard."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Extreme heat",
+       "tone": "ss",
+       "icon": "sun",
+       "items": [
+        "Shade",
+        "Evaporative cooling",
+        "Cool paving"
+       ]
+      },
+      "right": {
+       "title": "Flooding",
+       "tone": "ss",
+       "icon": "water",
+       "items": [
+        "Utilities above DFE",
+        "Flood-resistant materials"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard in a cloudburst",
+    "body": [
+     "The courtyard's rain gardens and permeable paving, plus a green roof, hold the **85th percentile** storm on site: 2 points. Rain from the main roof fills the toilet-flushing tank, so reuse adds **1 more: 3 points** (the SSc3 maximum).",
+     "IPp1 ranked **extreme heat** and **flooding** highest. The team adds shaded seating, a water feature and cool paving, and puts the electrical room above the design flood elevation with flood-resistant materials below it: **SSc4, 2 points**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"SSc3 is about the 95th percentile storm.\"",
+      "fix": "80th, 85th and 90th percentile (zero lot line 70th, 75th, 80th)."
+     },
+     {
+      "trap": "\"Choose any two hazards for SSc4.\"",
+      "fix": "Use the two highest-priority hazards from IPp1."
+     },
+     {
+      "trap": "\"Option 2 compares with the current site.\"",
+      "fix": "It compares with natural land cover before any disturbance."
+     },
+     {
+      "trap": "\"Reuse of rainwater can't count in SS.\"",
+      "fix": "Reuse adds a point in SSc3 Option 1 and can also help [[WE]]."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ss-l03-q01",
+   "ga-ss-l03-q02",
+   "ga-ss-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "order": 4,
+  "title": "Heat islands and night skies",
+  "subtitle": "SSc5 Heat Island Reduction and SSc6 Light Pollution Reduction",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Why sites get hot",
+    "body": [
+     "Dark roofs and paving absorb sunlight and release heat, making built-up areas hotter than their surroundings: the **heat island effect**. That raises cooling energy and harms health.",
+     "The [[SS]] overview notes that planting street trees could give **77 million people** a **1 °C** cooler hot day."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Dark surfaces",
+       "tone": "bad",
+       "icon": "sun",
+       "items": [
+        "Absorb and store heat",
+        "More cooling energy"
+       ]
+      },
+      "right": {
+       "title": "Cool surfaces",
+       "tone": "ok",
+       "icon": "tree",
+       "items": [
+        "Shade, reflect or plant",
+        "Cooler site and streets"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc5 Option 1: nonroof and roof",
+    "body": [
+     "Mix strategies so the weighted sum covers all paving and roof area: **nonroof area ÷ 0.5 + high-reflectance roof ÷ 0.75 + vegetated roof ÷ 0.75 ≥ total paving + roof area**.",
+     "Nonroof: tree shade (10-year canopy), solar canopies, paving with **SR ≥ 0.33**, open-grid paving (≥ 50% unbound). Roofs: **SRI** low-slope **82 initial / 64 aged**, steep-slope **39 / 32**, or a vegetated roof."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "ss",
+      "items": [
+       {
+        "t": "Nonroof measures",
+        "s": "Shade, SR ≥ 0.33, open grid",
+        "tag": "÷ 0.5",
+        "icon": "tree"
+       },
+       {
+        "t": "High-reflectance roof",
+        "s": "Low slope SRI 82 / aged 64",
+        "tag": "÷ 0.75",
+        "icon": "sun"
+       },
+       {
+        "t": "Vegetated roof",
+        "s": "Native or adapted plants",
+        "tag": "÷ 0.75",
+        "icon": "leaf"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc5 Options 2 and 3",
+    "body": [
+     "**Parking under cover (1):** put **100%** of parking under cover; covering roofs need aged [[SRI]] ≥ 32 (initial 39), vegetation, or solar or wind generation.",
+     "**Tree equity (1):** for U.S. projects, check the **American Forests Tree Equity Score** and, in high-priority areas, increase on-site tree canopy. SSc5 caps at **2 points**."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Parking under cover",
+       "tone": "ss",
+       "icon": "car",
+       "items": [
+        "100% of spaces",
+        "Cool, green or solar roof"
+       ]
+      },
+      "right": {
+       "title": "Tree equity",
+       "tone": "ss",
+       "icon": "tree",
+       "items": [
+        "Tree Equity Score",
+        "Add canopy where needed"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "SSc6: light pollution",
+    "body": [
+     "Exterior lighting must meet limits for **uplight**, **light trespass** (backlight and glare) and **internally illuminated signs**, based on the **Model Lighting Ordinance (MLO) lighting zone**: **LZ0** (darkest) to **LZ4** (brightest).",
+     "Stricter zones allow less: e.g. **U0** uplight in LZ0–LZ1, and signs at **50 cd/m²** in LZ0–1 up to **350 cd/m²** in LZ4. **1 point**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Max sign luminance by lighting zone",
+      "unit": "",
+      "max": 400,
+      "color": "ss",
+      "caption": "Candela per square metre (cd/m²)",
+      "rows": [
+       {
+        "label": "LZ0–LZ1",
+        "value": 50
+       },
+       {
+        "label": "LZ2",
+        "value": 100
+       },
+       {
+        "label": "LZ3",
+        "value": 200
+       },
+       {
+        "label": "LZ4",
+        "value": 350
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard stays cool and dark",
+    "body": [
+     "Hollin Yard's low-slope roof is half green roof, half white membrane with an aged [[SRI]] of 70. Courtyard trees shade the paths and the remaining paving is light concrete with an [[SR]] of 0.35. The weighted sum beats the total paving and roof area: **SSc5 Option 1, 1 point**.",
+     "The site is in **LZ3** (urban). Full-cutoff fittings keep uplight within **U3**, wall lights near the boundary meet the backlight and glare limits, and the sign stays under 200 cd/m²: **SSc6, 1 point**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Any white roof meets SSc5.\"",
+      "fix": "Low-slope roofs need [[SRI]] 82 initial (64 aged); steep slopes 39 (32 aged)."
+     },
+     {
+      "trap": "\"LZ4 is the strictest zone.\"",
+      "fix": "LZ0 is the darkest and strictest; LZ4 allows the most light."
+     },
+     {
+      "trap": "\"SR and SRI are the same.\"",
+      "fix": "Paving uses solar reflectance ([[SR]] ≥ 0.33); roofs use solar reflectance index (SRI)."
+     },
+     {
+      "trap": "\"Covering 80% of parking earns Option 2.\"",
+      "fix": "100% of parking spaces must be under cover."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ss-l04-q01",
+   "ga-ss-l04-q02",
+   "ga-ss-l04-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

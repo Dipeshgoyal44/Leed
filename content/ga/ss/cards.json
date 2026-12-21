@@ -1,0 +1,354 @@
+[
+ {
+  "id": "ga-ss-l01-c01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "front": "SS points",
+  "back": "11 in New Construction and Core and Shell · 1 prerequisite (SSp1).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Sustainable Sites: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-c02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "front": "SSp1 site assessment",
+  "back": "Conserve 100% special-status vegetation · fence healthy habitat · remove invasives.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Sustainable Sites: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-c03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "front": "SSp1 erosion control",
+  "back": "EPA 2022 CGP for every project; inspect every 7 days (or 14 + within 24 h of a 0.25 in storm).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Sustainable Sites: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l01-c04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "front": "SS impact areas",
+  "back": "Every SS item is ecological; SSc2 and SSc4 add quality of life; SSc5 has all three.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Sustainable Sites: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimize Site Disturbance"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-c01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "front": "SSc1 Option 1",
+  "back": "Greenfield: protect 40% (1). Disturbed: restore 20% (1) or 40% (2); zero lot line 10%/20%.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-c02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "front": "SSc1 restoration rules",
+  "back": "No farmland/greenfield soil or sphagnum peat · ≥ 10 species · 2 of trees/shrubs/ground cover · 110 sq ft pollinators.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-c03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "front": "SSc1 Option 2 bird-friendly glass",
+  "back": "Threat factor ≤ 30 · grade to 50 ft · 20 ft above green roofs · all guardrail glass.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l02-c04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "front": "SSc2",
+  "back": "Accessible outdoor space ≥ 30% of site (≥ 25% vegetated) + urban element + community element → 1.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-c01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "front": "SSc3 Option 1",
+  "back": "Retain 80th/85th/90th percentile event → 1/2/3 (zero lot line 70/75/80). Reuse +1. Max 3.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-c02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "front": "SSc3 Option 2",
+  "back": "Retain the increase in runoff vs natural land cover → 3.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-c03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "front": "SSc4",
+  "back": "Best practices for the two highest-priority hazards from IPp1 → 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l03-c04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "front": "LID and GI",
+  "back": "Low-impact development and green infrastructure: infiltrate, evapotranspire, reuse.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc4 Enhanced Resilient Site Design"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-c01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "front": "SSc5 weighting",
+  "back": "Nonroof ÷ 0.5 + reflective roof ÷ 0.75 + vegetated roof ÷ 0.75 ≥ total paving + roof.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-c02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "front": "SSc5 thresholds",
+  "back": "Paving SR ≥ 0.33 · open grid ≥ 50% unbound · roof SRI low slope 82/64, steep 39/32.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-c03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "front": "SSc5 other options",
+  "back": "100% parking under cover (1) · Tree Equity canopy increase (1). Max 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ss-l04-c04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "front": "SSc6",
+  "back": "Uplight, light trespass, sign luminance by MLO zone LZ0 (darkest) to LZ4. Signs 50/100/200/350 cd/m².",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "SSc6 Light Pollution Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

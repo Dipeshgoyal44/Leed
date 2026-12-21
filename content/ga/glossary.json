@@ -1595,6 +1595,237 @@
     "status": "verified"
   },
   {
+    "term": "Construction General Permit",
+    "abbr": "CGP",
+    "definition": "The U.S. EPA permit whose erosion and sedimentation requirements SSp1 uses (2022 version).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSp1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "invasive species",
+    "definition": "Non-native plants that spread aggressively and harm local ecosystems.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSp1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "native vegetation",
+    "definition": "Plants that occur naturally in the project's region.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSp1; SSc1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "adapted vegetation",
+    "definition": "Non-invasive, non-native plants that have acclimated to the site's conditions and can coexist with native plant communities.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "adapted vegetation"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "previously disturbed",
+    "definition": "Land altered by past development or construction that no longer supports natural habitat.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc1 Option 1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "zero lot line project",
+    "definition": "A site whose building footprint aligns or nearly aligns with the site limits.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "zero lot line"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "threat factor",
+    "definition": "A rating of how likely glass is to cause bird collisions; SSc1 requires 30 or less.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc1 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "low-impact development",
+    "abbr": "LID",
+    "definition": "Managing stormwater close to where it falls with nature-based methods that mimic the site's pre-development hydrology.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "low-impact development (LID) and green infrastructure (GI) practices"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "green infrastructure",
+    "abbr": "GI",
+    "definition": "Vegetated or soil-based systems, such as rain gardens and green roofs, that manage rainwater.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "percentile rainfall event",
+    "definition": "The 24-hour rainfall depth that a given percentage of all local rainfall events don't exceed, e.g. the 85th percentile event.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "percentile of rainfall events"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "design flood elevation",
+    "abbr": "DFE",
+    "definition": "The flood level a building's design must protect against, used for placing critical utilities.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "heat island effect",
+    "definition": "Higher temperatures in built-up areas because dark surfaces absorb and release heat.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "solar reflectance",
+    "abbr": "SR",
+    "definition": "A 0-to-1 measure (ANSI/CRRC S100) of how much solar energy a paving material reflects; SSc5 needs 0.33 or more.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "solar reflectance (SR)"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "solar reflectance index",
+    "abbr": "SRI",
+    "definition": "A measure combining reflectance and emittance that shows how cool a surface stays in sun.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Model Lighting Ordinance lighting zone",
+    "abbr": "MLO",
+    "definition": "A zone from LZ0 (darkest) to LZ4 (brightest) that sets SSc6's exterior lighting limits.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc6"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "light trespass",
+    "definition": "Unwanted light that spills beyond the site boundary.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "SSc6"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
     "term": "potable water",
     "definition": "Water that meets drinking-water quality standards.",
     "exam": [
