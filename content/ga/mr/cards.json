@@ -1,0 +1,406 @@
+[
+ {
+  "id": "ga-mr-l01-c01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "front": "Embodied carbon",
+  "back": "Emissions from extraction, manufacturing, transport, installation and disposal of products.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-c02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "front": "MR points",
+  "back": "New Construction 18 · Core and Shell 21 · 2 prerequisites.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-c03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "front": "MR's three focus areas",
+  "back": "Embodied carbon · human and environmental health · circular economy.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-c04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "front": "Materials' share of global emissions",
+  "back": "At least 11% each year (MR overview).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-c01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "front": "MRp2 scope",
+  "back": "Structure, enclosure, hardscape · A1–A3 cradle to gate · name the top 3 hot spots.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-c02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "front": "MRc2 options",
+  "back": "1 WBLCA (up to 6) · 2 EPD analysis (up to 3) · 3 jobsite A5 tracking (1–2).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-c03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "front": "WBLCA points (NC)",
+  "back": "Baseline 2 · 10% 3 · 20% 4 · 30% 5 · 40%+ 6.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-c04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "front": "WBLCA impact categories",
+  "back": "GWP · ozone depletion · acidification · eutrophication · smog · non-renewable energy.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-c01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "front": "MRc1 Option 1 (NC)",
+  "back": "Reuse structure and enclosure: 20% = 1 · 35% = 2 · 50% = 3.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-c02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "front": "Targeted reuse materials",
+  "back": "Carpet · ceilings · furniture · interior walls.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-c03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "front": "MRc1 Option 2 thresholds",
+  "back": "30% of 1 targeted · 15% of 2 targeted · 15% of 4 other types.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-c04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "front": "On-site vs off-site reuse",
+  "back": "Kept on site → MRc1. Sent off site for reuse → MRc5.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-c01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "front": "MRc3 Path 1 (NC)",
+  "back": "Paints and coatings · flooring · ceilings, each > 90% → 1 point.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-c02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "front": "MRc3 Paths 2 and 3",
+  "back": "Path 1 + any 2 of adhesives, walls, insulation, composite wood (> 80%), or + furniture (> 80%) → 2 points.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-c03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "front": "Composite wood criterion",
+  "back": "Formaldehyde: ULEF or NAF certified (or salvaged/reused).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-c04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "front": "MRc4 criteria areas",
+  "back": "Climate · human health · ecosystem · social health and equity · circular economy. Levels ×1/×2/×3, MAS ≤ 5.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-c01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "front": "MRp1 recycling streams",
+  "back": "Organics · mixed paper · cardboard · glass · plastics · metals; plus safe handling of batteries, mercury lamps, e-waste.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-c02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "front": "MRc5 thresholds",
+  "back": "50% (10% salvaged/source-separated) = 1 · 75% (25%) = 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-c03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "front": "MRc5 counting rules",
+  "back": "Salvage 200% · source-separated 100% · unverified mixed ≤ 35% · incineration/ADC 0%.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-c04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "front": "MRc5 exclusions",
+  "back": "Hazardous waste · soil · land-clearing debris · on-site reuse (MRc1).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

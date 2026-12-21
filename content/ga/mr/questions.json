@@ -1,0 +1,1854 @@
+[
+ {
+  "id": "ga-mr-l01-q01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "recall",
+  "stem": "What is embodied carbon?",
+  "options": [
+   {
+    "text": "Emissions from extracting, manufacturing, transporting, installing and disposing of building products",
+    "correct": true,
+    "why": "Right: that's how the MR overview defines it."
+   },
+   {
+    "text": "Emissions from heating and cooling the building each year",
+    "correct": false,
+    "why": "Wrong: that's operational carbon, covered in EA."
+   },
+   {
+    "text": "Carbon stored in trees on the site",
+    "correct": false,
+    "why": "Wrong: that's carbon sequestration, not embodied carbon."
+   },
+   {
+    "text": "Emissions from occupants' commutes",
+    "correct": false,
+    "why": "Wrong: that's transportation, covered in LT."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "recall",
+  "stem": "According to the Reference Guide, building materials account for at least what share of annual global emissions?",
+  "options": [
+   {
+    "text": "11%",
+    "correct": true,
+    "why": "Right: the MR overview cites at least 11%."
+   },
+   {
+    "text": "37%",
+    "correct": false,
+    "why": "Wrong: 37% is the share of energy and process carbon from buildings cited in EA."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: half is the possible share of new construction's footprint by 2050."
+   },
+   {
+    "text": "2%",
+    "correct": false,
+    "why": "Wrong: the guide says at least 11%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "analysis",
+  "stem": "Look at the chart. Which MR credit offers the most points in New Construction?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "title": "MR credits, New Construction",
+    "color": "mr",
+    "rows": [
+     {
+      "label": "Reduce Embodied Carbon",
+      "value": 6
+     },
+     {
+      "label": "Product Selection and Procurement",
+      "value": 5
+     },
+     {
+      "label": "Building and Materials Reuse",
+      "value": 3
+     },
+     {
+      "label": "Low-Emitting Materials",
+      "value": 2
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Reduce Embodied Carbon",
+    "correct": true,
+    "why": "Right: up to 6 points."
+   },
+   {
+    "text": "Building Product Selection and Procurement",
+    "correct": false,
+    "why": "Wrong: up to 5 points, one fewer."
+   },
+   {
+    "text": "Building and Materials Reuse",
+    "correct": false,
+    "why": "Wrong: up to 3 points in New Construction."
+   },
+   {
+    "text": "Low-Emitting Materials",
+    "correct": false,
+    "why": "Wrong: up to 2 points."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "recall",
+  "stem": "Which impact area is MRc3 Low-Emitting Materials aligned with?",
+  "options": [
+   {
+    "text": "Quality of life",
+    "correct": true,
+    "why": "Right: it protects people from harmful chemical emissions."
+   },
+   {
+    "text": "Decarbonization",
+    "correct": false,
+    "why": "Wrong: MRc3 isn't listed under decarbonization."
+   },
+   {
+    "text": "Ecological conservation and restoration",
+    "correct": false,
+    "why": "Wrong: MRc3 isn't listed there."
+   },
+   {
+    "text": "All three",
+    "correct": false,
+    "why": "Wrong: only quality of life."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "recall",
+  "stem": "What does \"multi-attribute\" product selection mean in LEED v5 MR?",
+  "options": [
+   {
+    "text": "Judging products on several sustainability issues at once",
+    "correct": true,
+    "why": "Right: v5 shifts from single-issue to multi-attribute choices."
+   },
+   {
+    "text": "Buying from several manufacturers",
+    "correct": false,
+    "why": "Wrong: it's about product attributes, not supplier count."
+   },
+   {
+    "text": "Using the cheapest product in each category",
+    "correct": false,
+    "why": "Wrong: cost isn't an attribute here."
+   },
+   {
+    "text": "Specifying products by colour and texture",
+    "correct": false,
+    "why": "Wrong: those aren't sustainability attributes."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q06",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "application",
+  "stem": "A team asks why embodied carbon deserves attention now rather than later. Which answer fits the Reference Guide?",
+  "options": [
+   {
+    "text": "It's emitted before the building opens, so reductions must happen in design and procurement",
+    "correct": true,
+    "why": "Right: once materials are made and installed, the emissions have happened."
+   },
+   {
+    "text": "It can be offset by turning off lights",
+    "correct": false,
+    "why": "Wrong: operational savings don't undo embodied emissions."
+   },
+   {
+    "text": "It only matters for buildings over 50 years old",
+    "correct": false,
+    "why": "Wrong: it matters for every new project."
+   },
+   {
+    "text": "It's covered by ASHRAE 90.1",
+    "correct": false,
+    "why": "Wrong: 90.1 is an energy standard."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q07",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "recall",
+  "stem": "How many MR points are available in BD+C: Core and Shell?",
+  "options": [
+   {
+    "text": "21",
+    "correct": true,
+    "why": "Right: Core and Shell offers more MR points than New Construction (18)."
+   },
+   {
+    "text": "18",
+    "correct": false,
+    "why": "Wrong: that's New Construction."
+   },
+   {
+    "text": "33",
+    "correct": false,
+    "why": "Wrong: 33 is EA in New Construction."
+   },
+   {
+    "text": "13",
+    "correct": false,
+    "why": "Wrong: 13 is EQ in New Construction."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l01-q08",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "level": "analysis",
+  "stem": "Which MR item is tagged with all three impact areas?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "mr",
+    "items": [
+     {
+      "t": "Decarbonization",
+      "s": "MRp1, MRp2, MRc1, MRc2, MRc4, MRc5",
+      "color": "decarb"
+     },
+     {
+      "t": "Quality of life",
+      "s": "MRc3, MRc4",
+      "color": "qol"
+     },
+     {
+      "t": "Ecological conservation",
+      "s": "MRp1, MRc1, MRc4, MRc5",
+      "color": "eco"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "MRc4 Building Product Selection and Procurement",
+    "correct": true,
+    "why": "Right: it appears under decarbonization, quality of life and ecological conservation."
+   },
+   {
+    "text": "MRc3 Low-Emitting Materials",
+    "correct": false,
+    "why": "Wrong: only quality of life."
+   },
+   {
+    "text": "MRp2 Quantify and Assess Embodied Carbon",
+    "correct": false,
+    "why": "Wrong: only decarbonization."
+   },
+   {
+    "text": "MRc2 Reduce Embodied Carbon",
+    "correct": false,
+    "why": "Wrong: only decarbonization."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "recall",
+  "stem": "Which life-cycle modules does MRp2 require the team to quantify?",
+  "options": [
+   {
+    "text": "A1–A3, cradle to gate",
+    "correct": true,
+    "why": "Right: raw materials, transport to the factory and manufacturing."
+   },
+   {
+    "text": "A–C, cradle to grave",
+    "correct": false,
+    "why": "Wrong: that's the WBLCA in MRc2 Option 1."
+   },
+   {
+    "text": "A5 only",
+    "correct": false,
+    "why": "Wrong: A5 jobsite emissions are MRc2 Option 3."
+   },
+   {
+    "text": "B6, operating energy",
+    "correct": false,
+    "why": "Wrong: operating energy is excluded and belongs to EA."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "recall",
+  "stem": "Which building parts does MRp2 cover?",
+  "options": [
+   {
+    "text": "Structure, enclosure and hardscape",
+    "correct": true,
+    "why": "Right: including ancillary structures like parking."
+   },
+   {
+    "text": "Interior finishes and furniture",
+    "correct": false,
+    "why": "Wrong: those aren't in MRp2's scope."
+   },
+   {
+    "text": "Mechanical, electrical and plumbing systems",
+    "correct": false,
+    "why": "Wrong: MEP isn't in the MRp2 scope."
+   },
+   {
+    "text": "Only the foundation",
+    "correct": false,
+    "why": "Wrong: the scope is much wider."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "analysis",
+  "stem": "A WBLCA for New Construction shows 33% less GWP than the baseline. Using the chart, how many Option 1 points does it earn?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "title": "MRc2 Option 1, New Construction",
+    "color": "mr",
+    "rows": [
+     {
+      "label": "Meet baseline",
+      "value": 2
+     },
+     {
+      "label": "10% less GWP",
+      "value": 3
+     },
+     {
+      "label": "20% less",
+      "value": 4
+     },
+     {
+      "label": "30% less",
+      "value": 5
+     },
+     {
+      "label": "40%+ less",
+      "value": 6
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "5",
+    "correct": true,
+    "why": "Right: 30% earns 5; 40% would be needed for 6."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: 6 needs a 40% or greater reduction."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 is for 10%."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 is for meeting the baseline."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "recall",
+  "stem": "Besides calculating embodied carbon, what else does MRp2 require?",
+  "options": [
+   {
+    "text": "Identify the top three sources of embodied carbon and describe strategies considered to reduce them",
+    "correct": true,
+    "why": "Right: the high-priority sources, or hot spots."
+   },
+   {
+    "text": "Achieve a 10% reduction",
+    "correct": false,
+    "why": "Wrong: MRp2 has no reduction target; reductions earn points in MRc2."
+   },
+   {
+    "text": "Buy carbon offsets for the total",
+    "correct": false,
+    "why": "Wrong: offsets aren't part of MRp2."
+   },
+   {
+    "text": "Publish an EPD for the building",
+    "correct": false,
+    "why": "Wrong: EPDs are for products."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "recall",
+  "stem": "What does MRc2 Option 3 reward?",
+  "options": [
+   {
+    "text": "Tracking fuel and utility use on the construction jobsite (module A5)",
+    "correct": true,
+    "why": "Right: 1 point for the contractor, 2 with subcontractors."
+   },
+   {
+    "text": "Tracking occupant energy use for five years",
+    "correct": false,
+    "why": "Wrong: that's EA metering and reporting."
+   },
+   {
+    "text": "Reducing truck trips to the site",
+    "correct": false,
+    "why": "Wrong: it's about tracking, not a trip target."
+   },
+   {
+    "text": "Recycling construction waste",
+    "correct": false,
+    "why": "Wrong: that's MRc5."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q06",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "analysis",
+  "stem": "Which item belongs in the cradle-to-gate (A1–A3) stage?",
+  "diagram": {
+   "id": "steps",
+   "props": {
+    "color": "mr",
+    "items": [
+     {
+      "t": "A1–A3 Product",
+      "s": "Raw materials, transport to factory, manufacturing"
+     },
+     {
+      "t": "A4–A5 Construction",
+      "s": "Transport to site, installation"
+     },
+     {
+      "t": "B Use",
+      "s": "Maintenance, replacement"
+     },
+     {
+      "t": "C End of life",
+      "s": "Demolition, disposal"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Manufacturing the steel beams",
+    "correct": true,
+    "why": "Right: product manufacturing is A3."
+   },
+   {
+    "text": "Craning the beams into place",
+    "correct": false,
+    "why": "Wrong: installation is construction stage (A5)."
+   },
+   {
+    "text": "Repainting the steel in year 20",
+    "correct": false,
+    "why": "Wrong: that's the use stage (B)."
+   },
+   {
+    "text": "Demolishing the building",
+    "correct": false,
+    "why": "Wrong: that's end of life (C)."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q07",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "recall",
+  "stem": "Which kind of EPD must a project use to show product-level reductions in MRc2 Option 2?",
+  "options": [
+   {
+    "text": "Product-specific or facility-specific Type III EPDs",
+    "correct": true,
+    "why": "Right: they show the actual procured product's impacts."
+   },
+   {
+    "text": "Any marketing brochure with carbon claims",
+    "correct": false,
+    "why": "Wrong: claims need third-party verified EPDs."
+   },
+   {
+    "text": "Only industry-wide EPDs",
+    "correct": false,
+    "why": "Wrong: industry-wide EPDs help set averages but don't show a specific product's reduction."
+   },
+   {
+    "text": "An EPD for the whole building",
+    "correct": false,
+    "why": "Wrong: EPDs cover products."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02-q08",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "level": "recall",
+  "stem": "Which is NOT one of the impact categories a WBLCA must report in MRc2?",
+  "options": [
+   {
+    "text": "Water use",
+    "correct": true,
+    "why": "Right: the six are GWP, ozone depletion, acidification, eutrophication, smog formation and non-renewable energy depletion."
+   },
+   {
+    "text": "Acidification",
+    "correct": false,
+    "why": "Wrong: acidification is required."
+   },
+   {
+    "text": "Eutrophication",
+    "correct": false,
+    "why": "Wrong: eutrophication is required."
+   },
+   {
+    "text": "Depletion of the stratospheric ozone layer",
+    "correct": false,
+    "why": "Wrong: ozone depletion is required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "analysis",
+  "stem": "A New Construction project keeps 40% of the existing structure and enclosure by project area. Using the chart, how many Option 1 points does it earn?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "%",
+    "max": 60,
+    "color": "mr",
+    "rows": [
+     {
+      "label": "1 point",
+      "value": 20
+     },
+     {
+      "label": "2 points",
+      "value": 35
+     },
+     {
+      "label": "3 points",
+      "value": 50
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: 35% earns 2; 50% is needed for 3."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 points needs 50%."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 40% is above the 35% threshold."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: New Construction Option 1 tops out at 3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "recall",
+  "stem": "Which four material types are \"targeted\" in MRc1 Option 2?",
+  "options": [
+   {
+    "text": "Carpet, ceilings, furniture and interior walls",
+    "correct": true,
+    "why": "Right: high-impact materials that often end up in landfill."
+   },
+   {
+    "text": "Doors, lighting, plumbing fixtures and lumber",
+    "correct": false,
+    "why": "Wrong: these are \"other\" material types."
+   },
+   {
+    "text": "Concrete, steel, glass and aluminium",
+    "correct": false,
+    "why": "Wrong: those are structure and enclosure materials, mostly in MRp2/MRc2."
+   },
+   {
+    "text": "Paint, adhesives, sealants and coatings",
+    "correct": false,
+    "why": "Wrong: those are low-emitting categories in MRc3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "application",
+  "stem": "Before demolishing an old building, a contractor sends doors to a reuse store and keeps the timber beams for a new pavilion on site. Where do these count?",
+  "options": [
+   {
+    "text": "Beams in MRc1; doors in MRc5",
+    "correct": true,
+    "why": "Right: on-site reuse is MRc1; off-site salvage is MRc5."
+   },
+   {
+    "text": "Both in MRc1",
+    "correct": false,
+    "why": "Wrong: off-site salvage counts in MRc5."
+   },
+   {
+    "text": "Both in MRc5",
+    "correct": false,
+    "why": "Wrong: on-site reuse counts in MRc1."
+   },
+   {
+    "text": "Neither; salvaged items don't count",
+    "correct": false,
+    "why": "Wrong: both are rewarded, in different credits."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "recall",
+  "stem": "What must a project with demolition in scope do before demolition for MRc1 Option 2?",
+  "options": [
+   {
+    "text": "A salvage assessment identifying materials to keep on site or divert to reuse markets",
+    "correct": true,
+    "why": "Right: it's done before deconstruction or demolition."
+   },
+   {
+    "text": "A whole-building LCA",
+    "correct": false,
+    "why": "Wrong: that's MRc2."
+   },
+   {
+    "text": "A hazardous materials abatement plan only",
+    "correct": false,
+    "why": "Wrong: the requirement is a salvage assessment."
+   },
+   {
+    "text": "Nothing; demolition isn't part of MR",
+    "correct": false,
+    "why": "Wrong: salvage assessment is required for this option."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "analysis",
+  "stem": "Which reuse plan meets the 2-point threshold in MRc1 Option 2?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "mr",
+    "items": [
+     {
+      "t": "30% of 1 targeted type",
+      "tag": "2 pts"
+     },
+     {
+      "t": "15% of 2 targeted types",
+      "tag": "2 pts"
+     },
+     {
+      "t": "15% of 4 other types",
+      "tag": "2 pts"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "15% of the ceilings and 15% of the interior walls",
+    "correct": true,
+    "why": "Right: 15% of two targeted types."
+   },
+   {
+    "text": "15% of the carpet only",
+    "correct": false,
+    "why": "Wrong: one targeted type needs 30%."
+   },
+   {
+    "text": "15% of the doors and 15% of the lighting fixtures",
+    "correct": false,
+    "why": "Wrong: \"other\" types need 15% across four."
+   },
+   {
+    "text": "10% of every targeted type",
+    "correct": false,
+    "why": "Wrong: 10% is below the thresholds."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q06",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "recall",
+  "stem": "Which parts of an existing building count toward MRc1 Option 1 Building Reuse?",
+  "options": [
+   {
+    "text": "Structure, including floor and roof decking, and the enclosure",
+    "correct": true,
+    "why": "Right: those are what Option 1 measures."
+   },
+   {
+    "text": "Interior finishes and furniture",
+    "correct": false,
+    "why": "Wrong: those belong to Option 2."
+   },
+   {
+    "text": "Mechanical equipment",
+    "correct": false,
+    "why": "Wrong: that's an \"other\" material type in Option 2."
+   },
+   {
+    "text": "Landscaping",
+    "correct": false,
+    "why": "Wrong: not part of building reuse."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q07",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "recall",
+  "stem": "How many points can Building Reuse earn in BD+C: Core and Shell?",
+  "options": [
+   {
+    "text": "Up to 5",
+    "correct": true,
+    "why": "Right: from 10% reuse (1 point) to 50% (5 points)."
+   },
+   {
+    "text": "Up to 3",
+    "correct": false,
+    "why": "Wrong: 3 is the New Construction maximum."
+   },
+   {
+    "text": "Up to 6",
+    "correct": false,
+    "why": "Wrong: Core and Shell tops out at 5 here."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: points scale with reuse."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03-q08",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "level": "application",
+  "stem": "Part of an existing building is structurally unsound. How is it treated in the MRc1 Option 1 calculation?",
+  "options": [
+   {
+    "text": "Excluded from the calculation",
+    "correct": true,
+    "why": "Right: unsound or hazardous portions are left out."
+   },
+   {
+    "text": "Counted as reused",
+    "correct": false,
+    "why": "Wrong: it can't be counted as reused."
+   },
+   {
+    "text": "Counted as demolished, lowering the percentage",
+    "correct": false,
+    "why": "Wrong: it's excluded, not counted against the project."
+   },
+   {
+    "text": "It disqualifies the whole option",
+    "correct": false,
+    "why": "Wrong: only that portion is excluded."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "Which three product categories make up MRc3 Path 1 in New Construction?",
+  "options": [
+   {
+    "text": "Paints and coatings, flooring, ceilings",
+    "correct": true,
+    "why": "Right: each must exceed 90% compliance."
+   },
+   {
+    "text": "Adhesives, walls, insulation",
+    "correct": false,
+    "why": "Wrong: these are among the Path 2 add-on categories."
+   },
+   {
+    "text": "Furniture, composite wood, walls",
+    "correct": false,
+    "why": "Wrong: furniture is Path 3; the others are Path 2 options."
+   },
+   {
+    "text": "Concrete, steel, glass",
+    "correct": false,
+    "why": "Wrong: structural materials aren't low-emitting categories."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "Composite wood in MRc3 is assessed for emissions of what?",
+  "options": [
+   {
+    "text": "Formaldehyde",
+    "correct": true,
+    "why": "Right: it must be ULEF or NAF certified, salvaged or reused."
+   },
+   {
+    "text": "Lead",
+    "correct": false,
+    "why": "Wrong: the criterion is formaldehyde."
+   },
+   {
+    "text": "Carbon dioxide",
+    "correct": false,
+    "why": "Wrong: CO₂ isn't the low-emitting criterion."
+   },
+   {
+    "text": "Radon",
+    "correct": false,
+    "why": "Wrong: radon isn't a product emission criterion in MRc3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "analysis",
+  "stem": "A New Construction project meets Path 1 and has 85% compliant adhesives and 70% compliant insulation. Using the diagram, what does it earn?",
+  "diagram": {
+   "id": "steps",
+   "props": {
+    "color": "mr",
+    "items": [
+     {
+      "t": "Path 1 · 1 point",
+      "s": "Paints, flooring, ceilings > 90%"
+     },
+     {
+      "t": "Path 2 · 2 points",
+      "s": "Path 1 + any 2 more categories > 80%"
+     },
+     {
+      "t": "Path 3 · 2 points",
+      "s": "Path 1 + furniture > 80%"
+     }
+    ],
+    "numbered": false
+   }
+  },
+  "options": [
+   {
+    "text": "1 point: Path 2 needs two added categories over 80%",
+    "correct": true,
+    "why": "Right: only one added category clears 80%."
+   },
+   {
+    "text": "2 points under Path 2",
+    "correct": false,
+    "why": "Wrong: insulation at 70% doesn't count, so only one added category qualifies."
+   },
+   {
+    "text": "0 points",
+    "correct": false,
+    "why": "Wrong: Path 1 alone earns 1 point."
+   },
+   {
+    "text": "2 points under Path 3",
+    "correct": false,
+    "why": "Wrong: Path 3 is furniture."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "Which test method is used for VOC emissions in MRc3?",
+  "options": [
+   {
+    "text": "CDPH Standard Method v1.2-2017",
+    "correct": true,
+    "why": "Right: via third-party certification or a qualifying lab report."
+   },
+   {
+    "text": "ASHRAE 62.1",
+    "correct": false,
+    "why": "Wrong: that's a ventilation standard."
+   },
+   {
+    "text": "ASHRAE 90.1",
+    "correct": false,
+    "why": "Wrong: that's an energy standard."
+   },
+   {
+    "text": "ANSI/BIFMA M7.1 for every product",
+    "correct": false,
+    "why": "Wrong: BIFMA is for furniture."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "Which products automatically meet the MRc3 VOC criteria without testing?",
+  "options": [
+   {
+    "text": "Inherently non-emitting, salvaged or reused products",
+    "correct": true,
+    "why": "Right: e.g. untreated stone or metal, or reclaimed items."
+   },
+   {
+    "text": "Any product made in the U.S.",
+    "correct": false,
+    "why": "Wrong: origin doesn't matter."
+   },
+   {
+    "text": "Any product with recycled content",
+    "correct": false,
+    "why": "Wrong: recycled content isn't an emissions test."
+   },
+   {
+    "text": "Water-based products",
+    "correct": false,
+    "why": "Wrong: they still need testing or certification."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q06",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "analysis",
+  "stem": "A product earns Level 2 for climate health and Level 2 for human health. What's its multi-attribute score in MRc4?",
+  "diagram": {
+   "id": "hub",
+   "props": {
+    "centre": "MAS ≤ 5",
+    "color": "mr",
+    "items": [
+     {
+      "t": "Climate health"
+     },
+     {
+      "t": "Human health"
+     },
+     {
+      "t": "Ecosystem health"
+     },
+     {
+      "t": "Social health and equity"
+     },
+     {
+      "t": "Circular economy"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "4",
+    "correct": true,
+    "why": "Right: 2 + 2. Scores add across criteria areas, capped at 5."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: scores from different criteria areas add together."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: 2 + 2 is 4, and the cap is 5 anyway."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: Level 2 is a 2× multiplier."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q07",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "How does a product category earn a point in MRc4?",
+  "options": [
+   {
+    "text": "Its multi-attribute adjusted value exceeds 100% of the category's total value",
+    "correct": true,
+    "why": "Right: each qualifying category earns 1 point, up to 5."
+   },
+   {
+    "text": "It contains at least one certified product",
+    "correct": false,
+    "why": "Wrong: the adjusted value must exceed 100%."
+   },
+   {
+    "text": "Half the products have EPDs",
+    "correct": false,
+    "why": "Wrong: it's based on the MAS-weighted value."
+   },
+   {
+    "text": "The category is under budget",
+    "correct": false,
+    "why": "Wrong: cost savings aren't the measure."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q08",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "Which of these is excluded from the MRc3 product categories?",
+  "options": [
+   {
+    "text": "HVAC ductwork",
+    "correct": true,
+    "why": "Right: HVAC, plumbing, electrical, poured concrete and structural framing are excluded."
+   },
+   {
+    "text": "Ceiling tiles",
+    "correct": false,
+    "why": "Wrong: ceilings are a Path 1 category."
+   },
+   {
+    "text": "Carpet",
+    "correct": false,
+    "why": "Wrong: carpet is in the flooring category."
+   },
+   {
+    "text": "Gypsum wallboard",
+    "correct": false,
+    "why": "Wrong: it's in the walls category."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04-q09",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "level": "recall",
+  "stem": "What multiplier does a Level 3 achievement earn in MRc4?",
+  "options": [
+   {
+    "text": "3×",
+    "correct": true,
+    "why": "Right: Level 1 is 1×, Level 2 is 2×, Level 3 is 3×."
+   },
+   {
+    "text": "1.5×",
+    "correct": false,
+    "why": "Wrong: levels are whole-number multipliers."
+   },
+   {
+    "text": "5×",
+    "correct": false,
+    "why": "Wrong: 5 is the maximum MAS, not a level multiplier."
+   },
+   {
+    "text": "10×",
+    "correct": false,
+    "why": "Wrong: the top multiplier is 3×."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "recall",
+  "stem": "Which recycling streams must MRp1 storage areas include?",
+  "options": [
+   {
+    "text": "Organics/food waste, mixed paper, cardboard, glass, plastics and metals",
+    "correct": true,
+    "why": "Right: mixed recyclables are allowed for all but organics if local conditions require."
+   },
+   {
+    "text": "Paper and cardboard only",
+    "correct": false,
+    "why": "Wrong: the list is much longer."
+   },
+   {
+    "text": "Only what the local hauler collects today",
+    "correct": false,
+    "why": "Wrong: organics space is required even without current service."
+   },
+   {
+    "text": "Construction waste",
+    "correct": false,
+    "why": "Wrong: MRp1 is about the building in operation."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "analysis",
+  "stem": "A project diverts 60% of its C&D waste. Using the scale, how many MRc5 points does it earn (assuming the source-separation share is met)?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "ticks": [
+     0,
+     50,
+     75,
+     100
+    ],
+    "marker": 60,
+    "segments": [
+     {
+      "from": 0,
+      "to": 50,
+      "label": "0",
+      "tone": "muted"
+     },
+     {
+      "from": 50,
+      "to": 75,
+      "label": "1 point",
+      "tone": "mr"
+     },
+     {
+      "from": 75,
+      "to": 100,
+      "label": "2 points",
+      "tone": "mr"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "1",
+    "correct": true,
+    "why": "Right: 50% earns 1; 75% is needed for 2."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 points needs 75%."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: 60% clears the 50% threshold."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: MRc5 tops out at 2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "recall",
+  "stem": "How is waste sent to incineration with energy recovery treated in MRc5?",
+  "options": [
+   {
+    "text": "As waste: 0% diverted",
+    "correct": true,
+    "why": "Right: incineration and alternative daily cover don't count as diversion."
+   },
+   {
+    "text": "As 100% diverted",
+    "correct": false,
+    "why": "Wrong: it's treated as waste."
+   },
+   {
+    "text": "As 50% diverted",
+    "correct": false,
+    "why": "Wrong: it gets no diversion credit."
+   },
+   {
+    "text": "As salvage",
+    "correct": false,
+    "why": "Wrong: salvage means reuse."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "analysis",
+  "stem": "Which waste stream gets the most diversion credit per tonne in MRc5?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "%",
+    "max": 200,
+    "color": "mr",
+    "rows": [
+     {
+      "label": "Salvaged for reuse",
+      "value": 200
+     },
+     {
+      "label": "Source-separated",
+      "value": 100
+     },
+     {
+      "label": "Mixed, unverified (max)",
+      "value": 35
+     },
+     {
+      "label": "Incineration or ADC",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Salvaged materials sent off site for reuse",
+    "correct": true,
+    "why": "Right: valued at 200%, double other diverted materials."
+   },
+   {
+    "text": "Source-separated metal sent to a single-material recycler",
+    "correct": false,
+    "why": "Wrong: 100%, half the value of salvage."
+   },
+   {
+    "text": "Mixed waste to an unverified facility",
+    "correct": false,
+    "why": "Wrong: at most 35%."
+   },
+   {
+    "text": "Alternative daily cover",
+    "correct": false,
+    "why": "Wrong: 0%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "recall",
+  "stem": "A mixed C&D recycling facility's rate hasn't been verified by a third party. What rate must the project assume?",
+  "options": [
+   {
+    "text": "No more than 35%",
+    "correct": true,
+    "why": "Right: unverified rates are capped at 35%."
+   },
+   {
+    "text": "The facility's claimed rate",
+    "correct": false,
+    "why": "Wrong: unverified claims are capped."
+   },
+   {
+    "text": "0%",
+    "correct": false,
+    "why": "Wrong: it can count, but only up to 35%."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: the cap is 35%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q06",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "recall",
+  "stem": "Which materials are excluded from MRc5 calculations?",
+  "options": [
+   {
+    "text": "Hazardous waste, excavated soil and land-clearing debris",
+    "correct": true,
+    "why": "Right: on-site reuse is also excluded (it counts in MRc1)."
+   },
+   {
+    "text": "Concrete and masonry",
+    "correct": false,
+    "why": "Wrong: these are included and often easy to divert."
+   },
+   {
+    "text": "Cardboard packaging",
+    "correct": false,
+    "why": "Wrong: it's included."
+   },
+   {
+    "text": "Metal",
+    "correct": false,
+    "why": "Wrong: it's included."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q07",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "application",
+  "stem": "A Core and Shell project meets MRp1. What extra step applies to it?",
+  "options": [
+   {
+    "text": "Communicate the waste infrastructure and service options in the tenant guidelines",
+    "correct": true,
+    "why": "Right: Core and Shell passes this information to tenants."
+   },
+   {
+    "text": "Build tenant fit-outs with recycling bins",
+    "correct": false,
+    "why": "Wrong: tenant spaces are outside the scope."
+   },
+   {
+    "text": "Achieve 75% C&D diversion",
+    "correct": false,
+    "why": "Wrong: that's MRc5, an optional credit."
+   },
+   {
+    "text": "Nothing extra",
+    "correct": false,
+    "why": "Wrong: there's a tenant guidelines requirement."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05-q08",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "level": "recall",
+  "stem": "What must MRc5's final waste management report include?",
+  "options": [
+   {
+    "text": "All waste generated, with disposal and diversion rates",
+    "correct": true,
+    "why": "Right: by weight or volume, used consistently."
+   },
+   {
+    "text": "Only the recycled tonnage",
+    "correct": false,
+    "why": "Wrong: all waste, including disposal, is reported."
+   },
+   {
+    "text": "Receipts for new materials bought",
+    "correct": false,
+    "why": "Wrong: that's procurement, not waste."
+   },
+   {
+    "text": "The building's operational waste for one year",
+    "correct": false,
+    "why": "Wrong: MRc5 is about construction and demolition."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

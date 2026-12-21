@@ -55,7 +55,9 @@ export function LessonScreenView({ lesson, index }: { lesson: Lesson; index: num
                 <span aria-hidden>⚠ </span>
                 {t.trap}
               </p>
-              <p className="mt-1">{t.fix}</p>
+              <p className="mt-1">
+                <Rich text={t.fix} />
+              </p>
             </li>
           ))}
         </ul>

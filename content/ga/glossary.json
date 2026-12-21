@@ -898,5 +898,281 @@
     },
     "lastChecked": "2026-12-21",
     "status": "verified"
+  },
+  {
+    "term": "embodied carbon",
+    "definition": "Greenhouse gas emissions from extracting, manufacturing, transporting, installing and disposing of building products.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MR Overview"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "circular economy",
+    "definition": "An approach that keeps materials in use through reuse, take-back and recycling instead of disposal.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MR Overview"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "multi-attribute",
+    "definition": "Describes a product assessed on, and achieving, two or more sustainability criteria areas.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "life-cycle assessment",
+    "abbr": "LCA",
+    "definition": "A method for measuring a product's or building's environmental impacts across its life stages.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "whole-building life-cycle assessment",
+    "abbr": "WBLCA",
+    "definition": "A cradle-to-grave LCA of a building's structure, enclosure and hardscape, compared with a baseline.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc2 Option 1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "environmental product declaration",
+    "abbr": "EPD",
+    "definition": "A standardised, third-party verified report of a product's life-cycle environmental impacts.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc2 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "cradle to gate",
+    "definition": "Life-cycle stages from raw material extraction to the factory gate (modules A1–A3).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "cradle to grave",
+    "definition": "Life-cycle stages from raw material extraction through end of life (modules A–C).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc2 Option 1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "salvage assessment",
+    "definition": "A survey before demolition that identifies materials that can be kept on site or sent to reuse markets.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc1 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "salvaged material",
+    "definition": "A material recovered from an existing building for reuse rather than recycling or disposal.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc1; MRc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "volatile organic compound",
+    "abbr": "VOC",
+    "definition": "A carbon-based chemical that evaporates at room temperature and can harm indoor air quality.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "California Department of Public Health Standard Method",
+    "abbr": "CDPH",
+    "definition": "The emissions test method (v1.2-2017) used to show products meet MRc3's VOC criteria.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "ultra-low-emitting formaldehyde",
+    "abbr": "ULEF",
+    "definition": "A certification for composite wood with very low formaldehyde emissions.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "no added formaldehyde",
+    "abbr": "NAF",
+    "definition": "A certification for composite wood made with resins that contain no added formaldehyde.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "multi-attribute score",
+    "abbr": "MAS",
+    "definition": "In MRc4, a product's combined score across criteria areas (Level 1 = 1, 2 = 2, 3 = 3), up to 5.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "construction and demolition waste",
+    "abbr": "C&D",
+    "definition": "Waste from building, renovating or demolishing structures, such as wood, metal, drywall and concrete.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "source-separated",
+    "definition": "Waste sorted by material at the source so it can go to a single-material recycler or reuse.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "alternative daily cover",
+    "abbr": "ADC",
+    "definition": "Material used to cover landfill waste each day; counted as 0% diverted in MRc5.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "diversion",
+    "definition": "Keeping materials out of landfill and incineration through reuse, salvage or recycling.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "MRc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
   }
 ]

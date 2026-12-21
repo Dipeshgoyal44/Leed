@@ -1,0 +1,129 @@
+{
+ "exam": "ga",
+ "domain": "mr",
+ "title": "Materials and Resources on one page",
+ "blocks": [
+  {
+   "heading": "Why it matters",
+   "points": [
+    "Materials: at least 11% of global emissions each year.",
+    "Focus: embodied carbon · health · circular economy.",
+    "18 points NC (21 CS) + 2 prerequisites."
+   ],
+   "diagram": {
+    "id": "hub",
+    "props": {
+     "centre": "MR",
+     "color": "mr",
+     "items": [
+      {
+       "t": "Embodied carbon"
+      },
+      {
+       "t": "Health"
+      },
+      {
+       "t": "Circular economy"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Embodied carbon",
+   "points": [
+    "MRp2: structure, enclosure, hardscape · A1–A3 · top 3 hot spots.",
+    "MRc2: WBLCA (A–C) up to 6 · EPD analysis up to 3 · jobsite A5 1–2.",
+    "WBLCA: baseline 2 · 10% 3 · 20% 4 · 30% 5 · 40% 6."
+   ],
+   "diagram": {
+    "id": "steps",
+    "props": {
+     "color": "mr",
+     "items": [
+      {
+       "t": "A1–A3 Product"
+      },
+      {
+       "t": "A4–A5 Construction"
+      },
+      {
+       "t": "B Use"
+      },
+      {
+       "t": "C End of life"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Reuse",
+   "points": [
+    "Building reuse (NC): 20/35/50% → 1/2/3.",
+    "Targeted: carpet, ceilings, furniture, interior walls.",
+    "On site → MRc1; off site → MRc5."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "%",
+     "max": 60,
+     "color": "mr",
+     "rows": [
+      {
+       "label": "1 point",
+       "value": 20
+      },
+      {
+       "label": "2 points",
+       "value": 35
+      },
+      {
+       "label": "3 points",
+       "value": 50
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Healthy products",
+   "points": [
+    "MRc3 Path 1: paints, flooring, ceilings > 90%.",
+    "CDPH v1.2-2017 for VOCs; composite wood ULEF/NAF.",
+    "MRc4: 5 criteria areas, levels ×1/×2/×3, MAS ≤ 5."
+   ]
+  },
+  {
+   "heading": "Waste",
+   "points": [
+    "MRp1: six recycling streams + hazardous items.",
+    "MRc5: 50% = 1, 75% = 2.",
+    "Salvage 200% · unverified mixed ≤ 35% · incineration 0%."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "%",
+     "max": 200,
+     "color": "mr",
+     "rows": [
+      {
+       "label": "Salvage",
+       "value": 200
+      },
+      {
+       "label": "Source-separated",
+       "value": 100
+      },
+      {
+       "label": "Mixed (max)",
+       "value": 35
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

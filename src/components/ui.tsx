@@ -149,18 +149,23 @@ export function Sheet({ open, onClose, title, children }: { open: boolean; onClo
 /** Renders **bold**, *italic* and [[TERM]] glossary taps. */
 export function Rich({ text }: { text: string }) {
   const [open, setOpen] = useState<string | null>(null);
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[\[[^\]]+\]\])/g).filter(Boolean);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[\[[^\]]+\]\][^\s[*]*)/g).filter(Boolean);
   const entry = open ? lookupGlossary(open) : undefined;
   return (
     <>
       {parts.map((p, i) => {
         if (p.startsWith('**')) return <strong key={i}>{p.slice(2, -2)}</strong>;
         if (p.startsWith('[[')) {
-          const key = p.slice(2, -2);
+          // Keep trailing letters/punctuation ("EPDs", "MAS;") on the same line as the term.
+          const end = p.indexOf(']]');
+          const key = p.slice(2, end);
           return (
-            <button key={i} onClick={() => setOpen(key)} className="inline font-semibold text-[var(--accent)] underline decoration-dotted underline-offset-4" aria-label={`${key}, show definition`}>
-              {key}
-            </button>
+            <span key={i} className="whitespace-nowrap">
+              <button onClick={() => setOpen(key)} className="inline font-semibold text-[var(--accent)] underline decoration-dotted underline-offset-4" aria-label={`${key}, show definition`}>
+                {key}
+              </button>
+              {p.slice(end + 2)}
+            </span>
           );
         }
         if (p.startsWith('*') && p.length > 2) return <em key={i}>{p.slice(1, -1)}</em>;

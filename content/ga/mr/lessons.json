@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "ga-mr-l01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Why materials matter",
+  "subtitle": "Embodied carbon, health and the circular economy",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Carbon you can't take back",
+    "body": [
+     "**Embodied carbon** is the emissions from extracting, making, transporting, installing and disposing of products. It's released before the building opens, so it can't be fixed later.",
+     "The Reference Guide says building materials account for **at least 11%** of annual global emissions, and embodied carbon could be **half** of new construction's carbon footprint by 2050."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "mr",
+      "title": "Where embodied carbon comes from",
+      "items": [
+       {
+        "t": "Extraction",
+        "icon": "crane"
+       },
+       {
+        "t": "Manufacturing",
+        "icon": "gear"
+       },
+       {
+        "t": "Transport",
+        "icon": "car"
+       },
+       {
+        "t": "Installation",
+        "icon": "building"
+       },
+       {
+        "t": "Disposal",
+        "icon": "trash"
+       }
+      ],
+      "numbered": false
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Three goals, one category",
+    "body": [
+     "[[MR]] in v5 focuses on three areas: **reducing embodied carbon**, **protecting human and environmental health**, and building a **circular economy** (keeping materials in use).",
+     "It also pushes **multi-attribute** product selection: judging a product on several issues at once instead of a single feature."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "MR",
+      "color": "mr",
+      "items": [
+       {
+        "t": "Embodied carbon",
+        "icon": "cloud",
+        "color": "decarb"
+       },
+       {
+        "t": "Health",
+        "icon": "heart",
+        "color": "qol"
+       },
+       {
+        "t": "Circular economy",
+        "icon": "recycle",
+        "color": "eco"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Where MR's 18 points sit",
+    "body": [
+     "In [[BD+C]]: New Construction, [[MR]] has **2 prerequisites** and **18 points** (Core and Shell: 21).",
+     "The biggest single credit is **MRc2 Reduce Embodied Carbon** with up to **6 points** in New Construction."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "MR credits, New Construction points",
+      "color": "mr",
+      "rows": [
+       {
+        "label": "Reduce Embodied Carbon",
+        "value": 6,
+        "highlight": true
+       },
+       {
+        "label": "Product Selection and Procurement",
+        "value": 5
+       },
+       {
+        "label": "Building and Materials Reuse",
+        "value": 3
+       },
+       {
+        "label": "Low-Emitting Materials",
+        "value": 2
+       },
+       {
+        "label": "C&D Waste Diversion",
+        "value": 2
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Impact areas in MR",
+    "body": [
+     "**Decarbonization:** both prerequisites plus reuse, embodied carbon, product selection and waste diversion.",
+     "**Quality of life:** low-emitting materials and product selection. **Ecological conservation:** zero waste planning, reuse, product selection and waste diversion."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "mr",
+      "items": [
+       {
+        "t": "Decarbonization",
+        "s": "MRp1, MRp2, MRc1, MRc2, MRc4, MRc5",
+        "color": "decarb",
+        "icon": "cloud"
+       },
+       {
+        "t": "Quality of life",
+        "s": "MRc3, MRc4",
+        "color": "qol",
+        "icon": "heart"
+       },
+       {
+        "t": "Ecological conservation",
+        "s": "MRp1, MRc1, MRc4, MRc5",
+        "color": "eco",
+        "icon": "leaf"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's materials brief",
+    "body": [
+     "Hollin Yard's site still has the old car-repair workshop on it. Before anyone talks demolition, the client sets three materials goals: cut embodied carbon in the structure, choose healthy interior products, and keep as much of the old workshop out of landfill as possible.",
+     "Each goal maps to [[MR]] credits you'll meet in the next lessons."
+    ],
+    "table": {
+     "caption": "Goals to credits",
+     "head": [
+      "Goal",
+      "Where it lands"
+     ],
+     "rows": [
+      [
+       "Lower-carbon structure",
+       "MRp2, MRc2"
+      ],
+      [
+       "Healthy interiors",
+       "MRc3, MRc4"
+      ],
+      [
+       "Keep the workshop out of landfill",
+       "MRc1, MRc5"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Embodied carbon is the energy a building uses each year.\"",
+      "fix": "That's operational carbon. Embodied carbon comes from making, moving, installing and disposing of materials."
+     },
+     {
+      "trap": "\"MR is only about recycling.\"",
+      "fix": "v5 [[MR]] centres on embodied carbon, health and circularity; recycling is one part."
+     },
+     {
+      "trap": "\"Low-emitting materials are a decarbonization credit.\"",
+      "fix": "MRc3 is tagged quality of life, not decarbonization."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-mr-l01-q01",
+   "ga-mr-l01-q02",
+   "ga-mr-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   },
+   {
+    "id": "ga-handbook",
+    "where": "Exam content outline: Materials and Resources"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "Measuring and cutting embodied carbon",
+  "subtitle": "MRp2 and MRc2: LCA, EPDs and the jobsite",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "MRp2: count it first",
+    "body": [
+     "Every project must quantify the embodied carbon (**GWP**) of its **structure, enclosure and hardscape**, including parking structures and outbuildings in the project boundary.",
+     "The minimum material list: asphalt, concrete, masonry, structural steel, insulation, aluminium extrusions, structural wood and composites, cladding and glass."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "mr",
+      "cols": 3,
+      "items": [
+       {
+        "t": "Concrete",
+        "icon": "building"
+       },
+       {
+        "t": "Steel",
+        "icon": "ruler"
+       },
+       {
+        "t": "Masonry",
+        "icon": "box"
+       },
+       {
+        "t": "Glass",
+        "icon": "window"
+       },
+       {
+        "t": "Insulation",
+        "icon": "thermo"
+       },
+       {
+        "t": "Cladding",
+        "icon": "home"
+       },
+       {
+        "t": "Asphalt",
+        "icon": "map"
+       },
+       {
+        "t": "Aluminium",
+        "icon": "gear"
+       },
+       {
+        "t": "Structural wood",
+        "icon": "tree"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Cradle to gate, then hot spots",
+    "body": [
+     "MRp2 counts **cradle-to-gate** emissions, life-cycle modules **A1–A3**: raw materials, transport to the factory, and manufacturing. For each material: [[GWP]] per unit × amount used.",
+     "Then the team names the project's **top three sources** of embodied carbon and explains how they considered reducing them."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "mr",
+      "title": "Life-cycle modules",
+      "items": [
+       {
+        "t": "A1–A3 Product stage",
+        "s": "Cradle to gate · MRp2"
+       },
+       {
+        "t": "A4–A5 Construction",
+        "s": "Transport to site, jobsite work (A5 in MRc2 Option 3)"
+       },
+       {
+        "t": "B Use stage",
+        "s": "Maintenance, replacement"
+       },
+       {
+        "t": "C End of life",
+        "s": "Demolition, disposal"
+       }
+      ],
+      "note": "Cradle to grave = A to C"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "MRc2: three ways to earn points",
+    "body": [
+     "**Option 1 Whole-building LCA (WBLCA):** cradle-to-grave (A–C, excluding operating energy and water) compared with a baseline building. Up to **6 points**.",
+     "**Option 2 EPD analysis:** compare product-specific **Type III EPDs** with industry averages. Up to 3 points.",
+     "**Option 3 Track construction emissions (A5):** fuel and utilities on the jobsite. 1 point for the contractor, 2 with subcontractors too."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "mr",
+      "cols": 1,
+      "items": [
+       {
+        "t": "Option 1: WBLCA",
+        "s": "Cradle to grave vs baseline",
+        "badge": "1–6",
+        "icon": "chart"
+       },
+       {
+        "t": "Option 2: EPD analysis",
+        "s": "Products vs industry average",
+        "badge": "1–3",
+        "icon": "doc"
+       },
+       {
+        "t": "Option 3: Jobsite tracking",
+        "s": "Fuel and utilities, module A5",
+        "badge": "1–2",
+        "icon": "crane"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "How the WBLCA points scale",
+    "body": [
+     "Meeting the baseline earns 2 points; then **10% less GWP = 3, 20% = 4, 30% = 5, 40% or more = 6** (New Construction).",
+     "A [[WBLCA]] reports six impact categories: [[GWP]], **ozone depletion**, **acidification**, **eutrophication**, **smog** (tropospheric ozone) and **non-renewable energy** depletion."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "MRc2 Option 1 points, New Construction",
+      "color": "mr",
+      "rows": [
+       {
+        "label": "Meet baseline",
+        "value": 2
+       },
+       {
+        "label": "10% less GWP",
+        "value": 3
+       },
+       {
+        "label": "20% less",
+        "value": 4
+       },
+       {
+        "label": "30% less",
+        "value": 5
+       },
+       {
+        "label": "40%+ less",
+        "value": 6,
+        "highlight": true
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's hot spots",
+    "body": [
+     "The structural engineer runs an A1–A3 estimate. Top three sources: the **concrete** frame, the **steel** at ground floor, and the **aluminium** curtain wall framing.",
+     "To reduce them the team specifies a lower-cement concrete mix, asks suppliers for product-specific [[EPD]]s, and commissions a [[WBLCA]]. The final model shows **22%** less [[GWP]] than the baseline, earning **4 points** in Option 1. The contractor also logs jobsite fuel and electricity (Option 3)."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"MRp2 needs a full cradle-to-grave LCA.\"",
+      "fix": "MRp2 is cradle-to-gate (A1–A3). Cradle-to-grave [[WBLCA]] is MRc2 Option 1."
+     },
+     {
+      "trap": "\"MRp2 covers interiors and furniture.\"",
+      "fix": "It covers structure, enclosure and hardscape."
+     },
+     {
+      "trap": "\"Meeting the baseline earns most of the points.\"",
+      "fix": "Meeting the baseline or industry average earns no more than 2 points."
+     },
+     {
+      "trap": "\"An industry-wide EPD shows a product beats the average.\"",
+      "fix": "Reductions need product-specific or facility-specific Type III [[EPD]]s."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-mr-l02-q01",
+   "ga-mr-l02-q02",
+   "ga-mr-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Reuse: the lowest-carbon material",
+  "subtitle": "MRc1 Building and Materials Reuse",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Keep what's there",
+    "body": [
+     "MRc1 rewards using materials that already exist. Reuse cuts embodied carbon, keeps materials in circulation, reduces demand for virgin materials, and preserves history.",
+     "Two options, which can be combined: **Option 1 Building Reuse** and **Option 2 Materials Reuse**."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Option 1: Building reuse",
+       "tone": "mr",
+       "icon": "building",
+       "items": [
+        "Keep structure and enclosure",
+        "Floor and roof decking count"
+       ]
+      },
+      "right": {
+       "title": "Option 2: Materials reuse",
+       "tone": "mr",
+       "icon": "recycle",
+       "items": [
+        "Keep in place or buy salvaged",
+        "Targeted materials valued higher"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 1: building reuse",
+    "body": [
+     "Keep the existing **structure** (including floor and roof decking) and **enclosure**. Points depend on the share of project area reused.",
+     "New Construction: **20% = 1 point, 35% = 2, 50% = 3**. Core and Shell runs from 10% (1 point) to 50% (5 points). Unsound or hazardous parts are excluded."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Option 1, New Construction",
+      "unit": "%",
+      "max": 60,
+      "color": "mr",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 20
+       },
+       {
+        "label": "2 points",
+        "value": 35
+       },
+       {
+        "label": "3 points",
+        "value": 50
+       }
+      ],
+      "caption": "Share of project area with reused structure and enclosure"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 2: materials reuse",
+    "body": [
+     "Survey what can be reused, then keep materials in place or bring them in from salvage and reuse markets.",
+     "**Targeted** materials count for more because they're high-impact and often landfilled: **carpet, ceilings, furniture and interior walls**. For 2 points: reuse **30% of one** targeted type, **15% of two** targeted types, or **15% of four** other types (doors, lighting fixtures, lumber and so on)."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "mr",
+      "cols": 2,
+      "items": [
+       {
+        "t": "Carpet",
+        "s": "Targeted",
+        "icon": "home"
+       },
+       {
+        "t": "Ceilings",
+        "s": "Targeted",
+        "icon": "building"
+       },
+       {
+        "t": "Furniture",
+        "s": "Targeted",
+        "icon": "box"
+       },
+       {
+        "t": "Interior walls",
+        "s": "Targeted",
+        "icon": "ruler"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "On site or off site?",
+    "body": [
+     "With demolition in scope, do a **salvage assessment** before demolition starts.",
+     "Materials **kept on site** count toward **MRc1**. Salvaged materials **sent off site** for reuse count toward **MRc5** waste diversion. The same item can't count in both."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Reused on site",
+       "tone": "mr",
+       "items": [
+        "Counts in MRc1"
+       ]
+      },
+      "right": {
+       "title": "Sent off site for reuse",
+       "tone": "mr",
+       "items": [
+        "Counts in MRc5"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's old workshop",
+    "body": [
+     "The workshop is too small and low to keep as a building, so Option 1 isn't possible. Before demolition the team does a salvage assessment.",
+     "The steel roof trusses become the canopy over Hollin Yard's entrance (on-site reuse: **MRc1**). The old bricks go to a local reclamation yard (off-site reuse: **MRc5**). Inside, the client buys reclaimed **carpet tiles** for 30% of the office carpet: one targeted type at 30%, enough for **2 points**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Salvaged bricks sent to a reclamation yard count in MRc1.\"",
+      "fix": "Off-site salvage counts in MRc5. Only materials kept on site count in MRc1."
+     },
+     {
+      "trap": "\"Building reuse counts interior finishes.\"",
+      "fix": "Option 1 is the structure (with decking) and enclosure."
+     },
+     {
+      "trap": "\"All reused materials are valued the same.\"",
+      "fix": "Targeted types (carpet, ceilings, furniture, interior walls) have lower thresholds."
+     },
+     {
+      "trap": "\"Hazardous portions still count toward the reuse percentage.\"",
+      "fix": "Structurally unsound or hazardous portions are excluded."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-mr-l03-q01",
+   "ga-mr-l03-q02",
+   "ga-mr-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "order": 4,
+  "title": "Healthy products",
+  "subtitle": "MRc3 Low-Emitting Materials and MRc4 Product Selection",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Why emissions matter",
+    "body": [
+     "Paints, glues, flooring and other products can release **volatile organic compounds (VOCs)** and formaldehyde into indoor air.",
+     "**MRc3** rewards products that meet tested low-emitting criteria. It protects installers during construction and occupants afterwards."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Conventional",
+       "tone": "bad",
+       "icon": "cloud",
+       "items": [
+        "VOCs released indoors",
+        "Poorer indoor air"
+       ]
+      },
+      "right": {
+       "title": "Low-emitting",
+       "tone": "ok",
+       "icon": "leaf",
+       "items": [
+        "Tested emissions",
+        "Healthier installers and occupants"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "MRc3 paths (New Construction)",
+    "body": [
+     "**Path 1 (1 point):** more than **90%** of products in **paints and coatings, flooring and ceilings**.",
+     "**Path 2 (2 points):** Path 1 plus any **two** of adhesives and sealants, walls, insulation, composite wood, each over **80%**.",
+     "**Path 3 (2 points):** Path 1 plus **furniture** over 80%."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "mr",
+      "items": [
+       {
+        "t": "Path 1 · 1 point",
+        "s": "Paints, flooring, ceilings > 90%"
+       },
+       {
+        "t": "Path 2 · 2 points",
+        "s": "Path 1 + any 2 more categories > 80%"
+       },
+       {
+        "t": "Path 3 · 2 points",
+        "s": "Path 1 + furniture > 80%"
+       }
+      ],
+      "numbered": false
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "How products prove it",
+    "body": [
+     "Most categories use **VOC emissions** testing to **CDPH Standard Method v1.2-2017**, by third-party certification or a lab report no more than **3 years** old. Inherently non-emitting, salvaged or reused products comply automatically.",
+     "**Composite wood** is judged on **formaldehyde**: ultra-low-emitting (**ULEF**) or no added formaldehyde (**NAF**). **Furniture** uses ANSI/BIFMA testing."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "mr",
+      "items": [
+       {
+        "t": "Most categories",
+        "s": "VOC emissions · CDPH v1.2-2017",
+        "icon": "check"
+       },
+       {
+        "t": "Composite wood",
+        "s": "Formaldehyde · ULEF or NAF",
+        "icon": "tree"
+       },
+       {
+        "t": "Furniture",
+        "s": "ANSI/BIFMA M7.1 and e3",
+        "icon": "box"
+       },
+       {
+        "t": "Non-emitting, salvaged, reused",
+        "s": "Comply automatically",
+        "icon": "recycle"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "MRc4: score the product",
+    "body": [
+     "MRc4 rewards products with documented achievement in five **criteria areas**: climate health, human health, ecosystem health, social health and equity, and circular economy.",
+     "Each achievement is **Level 1 (×1), Level 2 (×2) or Level 3 (×3)**. Scores add across areas up to **5** per product, the **multi-attribute score (MAS)**. Product value × [[MAS]]; a category over 100% earns 1 point, up to **5 points**."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "MAS ≤ 5",
+      "color": "mr",
+      "items": [
+       {
+        "t": "Climate health",
+        "icon": "cloud"
+       },
+       {
+        "t": "Human health",
+        "icon": "heart"
+       },
+       {
+        "t": "Ecosystem health",
+        "icon": "leaf"
+       },
+       {
+        "t": "Social health and equity",
+        "icon": "people"
+       },
+       {
+        "t": "Circular economy",
+        "icon": "recycle"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's interiors",
+    "body": [
+     "The interior designer checks every paint, floor finish and ceiling tile: all have [[CDPH]] v1.2-2017 certifications, so Path 1 is met. The adhesives and insulation also clear 80%, so the project reaches **Path 2: 2 points**.",
+     "For MRc4 the team picks carpet tiles whose manufacturer documents achievements in several criteria areas. Their high multi-attribute scores push the flooring category over 100%, earning a point."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Low-emitting composite wood is about VOCs.\"",
+      "fix": "Composite wood is judged on formaldehyde: [[ULEF]] or [[NAF]]."
+     },
+     {
+      "trap": "\"HVAC ductwork and poured concrete count in MRc3.\"",
+      "fix": "They're excluded, along with structural framing and plumbing."
+     },
+     {
+      "trap": "\"Path 1 needs 80% of products.\"",
+      "fix": "Path 1 needs more than 90%; added categories in Paths 2 and 3 need more than 80%."
+     },
+     {
+      "trap": "\"A product's MAS can be 9.\"",
+      "fix": "Scores add across criteria areas to a maximum of 5."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-mr-l04-q01",
+   "ga-mr-l04-q02",
+   "ga-mr-l04-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-mr-l05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "order": 5,
+  "title": "Waste: during and after construction",
+  "subtitle": "MRp1 Zero Waste Operations and MRc5 C&D Diversion",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "MRp1: room for recycling",
+    "body": [
+     "Every project must provide dedicated areas, accessible to haulers, janitorial staff and occupants, to collect and store recyclables for the whole building.",
+     "Streams must include **organics/food waste, mixed paper, cardboard, glass, plastics and metals**. Space for organics is required even if no service exists yet. Batteries, mercury lamps and e-waste need safe handling."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "mr",
+      "cols": 3,
+      "items": [
+       {
+        "t": "Organics",
+        "icon": "leaf"
+       },
+       {
+        "t": "Mixed paper",
+        "icon": "doc"
+       },
+       {
+        "t": "Cardboard",
+        "icon": "box"
+       },
+       {
+        "t": "Glass",
+        "icon": "window"
+       },
+       {
+        "t": "Plastics",
+        "icon": "recycle"
+       },
+       {
+        "t": "Metals",
+        "icon": "gear"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Planning for zero waste",
+    "body": [
+     "MRp1 also asks the design team to hand over design details, manuals or other resources that help future operators hit **high-performance waste prevention and recycling** goals.",
+     "Core and Shell projects put the infrastructure and service options in the **tenant guidelines**."
+    ],
+    "diagram": {
+     "id": "cycle",
+     "props": {
+      "color": "mr",
+      "centre": "Zero waste",
+      "items": [
+       "Reduce",
+       "Reuse",
+       "Recycle",
+       "Educate"
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "MRc5: divert construction waste",
+    "body": [
+     "Write and follow a **C&D materials management plan**, then report all waste with disposal and diversion rates (by weight or volume, consistently).",
+     "**50%** diverted = 1 point (with at least 10% of diverted materials salvaged or source-separated). **75%** = 2 points (at least 25% salvaged or source-separated)."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "ticks": [
+       0,
+       50,
+       75,
+       100
+      ],
+      "segments": [
+       {
+        "from": 0,
+        "to": 50,
+        "label": "No points",
+        "tone": "muted"
+       },
+       {
+        "from": 50,
+        "to": 75,
+        "label": "1 point",
+        "tone": "mr"
+       },
+       {
+        "from": 75,
+        "to": 100,
+        "label": "2 points",
+        "tone": "mr"
+       }
+      ],
+      "top": "Share of C&D material diverted"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "What counts, and how much",
+    "body": [
+     "**Source-separated** materials (single-material recycler, off-site reuse, take-back programmes) count as **100%** diverted. **Salvaged** materials sent for reuse count **double (200%)**.",
+     "**Mixed** [[C&D]] recycling takes the facility's average rate; if not third-party verified, assume **35% at most**. **Alternative daily cover** and **incineration** count as **0%**. Hazardous waste, soil and land-clearing debris are left out."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Diversion credit per tonne",
+      "unit": "%",
+      "max": 200,
+      "color": "mr",
+      "rows": [
+       {
+        "label": "Salvaged for reuse",
+        "value": 200,
+        "highlight": true
+       },
+       {
+        "label": "Source-separated",
+        "value": 100
+       },
+       {
+        "label": "Mixed, unverified (max)",
+        "value": 35
+       },
+       {
+        "label": "Incineration or ADC",
+        "value": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's skips",
+    "body": [
+     "The contractor's plan puts separate skips on site for metal, timber, plasterboard and cardboard. Everything else goes to a mixed facility with a third-party verified recycling rate.",
+     "The workshop bricks sent to the reclamation yard count at 200%. The final report shows **78%** diverted, with well over a quarter of that source-separated or salvaged: **2 points**. In the finished building, a ground-floor room holds bins for all six recycling streams."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Waste sent to an energy-from-waste incinerator counts as diverted.\"",
+      "fix": "Incineration and alternative daily cover count as 0% diverted."
+     },
+     {
+      "trap": "\"Excavated soil helps you reach 75%.\"",
+      "fix": "Soil and land-clearing debris are excluded from the calculation."
+     },
+     {
+      "trap": "\"No organics service, so no organics space.\"",
+      "fix": "Space for organics is required even if service isn't available yet."
+     },
+     {
+      "trap": "\"Unverified mixed recycling counts at the hauler's claimed 90%.\"",
+      "fix": "Without third-party verification, assume no more than 35%."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-mr-l05-q01",
+   "ga-mr-l05-q02",
+   "ga-mr-l05-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp1 Planning for Zero Waste Operations"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]
