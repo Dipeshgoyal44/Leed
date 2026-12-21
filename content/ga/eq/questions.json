@@ -1,0 +1,1848 @@
+[
+ {
+  "id": "ga-eq-l01-q01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "recall",
+  "stem": "What makes an occupied space \"regularly occupied\" in LEED v5?",
+  "options": [
+   {
+    "text": "A person typically spends more than one hour of continuous time there per day",
+    "correct": true,
+    "why": "Right: on average, per person per day."
+   },
+   {
+    "text": "It's open more than 8 hours a day",
+    "correct": false,
+    "why": "Wrong: it's about time a person spends there, not opening hours."
+   },
+   {
+    "text": "More than 10 people use it",
+    "correct": false,
+    "why": "Wrong: headcount doesn't define it."
+   },
+   {
+    "text": "It has a window",
+    "correct": false,
+    "why": "Wrong: windows don't define occupancy."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "recall",
+  "stem": "Which space is typically unoccupied?",
+  "options": [
+   {
+    "text": "Mechanical and electrical room",
+    "correct": true,
+    "why": "Right: used only occasionally and briefly."
+   },
+   {
+    "text": "Private office",
+    "correct": false,
+    "why": "Wrong: it's regularly occupied."
+   },
+   {
+    "text": "Hotel lobby",
+    "correct": false,
+    "why": "Wrong: the guide lists hotel lobbies as regularly occupied."
+   },
+   {
+    "text": "Conference room",
+    "correct": false,
+    "why": "Wrong: it's regularly occupied."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "analysis",
+  "stem": "Look at the chart. Which EQ credit offers the most points in New Construction?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "eq",
+    "rows": [
+     {
+      "label": "Occupant Experience",
+      "value": 7
+     },
+     {
+      "label": "Resilient Spaces",
+      "value": 2
+     },
+     {
+      "label": "Enhanced Air Quality",
+      "value": 1
+     },
+     {
+      "label": "Accessibility and Inclusion",
+      "value": 1
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Occupant Experience",
+    "correct": true,
+    "why": "Right: up to 7 of EQ's 13 points."
+   },
+   {
+    "text": "Resilient Spaces",
+    "correct": false,
+    "why": "Wrong: up to 2 points."
+   },
+   {
+    "text": "Enhanced Air Quality",
+    "correct": false,
+    "why": "Wrong: 1 point."
+   },
+   {
+    "text": "Accessibility and Inclusion",
+    "correct": false,
+    "why": "Wrong: 1 point."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "recall",
+  "stem": "Which impact area is every EQ prerequisite and credit aligned with?",
+  "options": [
+   {
+    "text": "Quality of life",
+    "correct": true,
+    "why": "Right: EQp3 is also tagged ecological conservation."
+   },
+   {
+    "text": "Decarbonization",
+    "correct": false,
+    "why": "Wrong: EQ items aren't in the decarbonization list."
+   },
+   {
+    "text": "Ecological conservation and restoration",
+    "correct": false,
+    "why": "Wrong: only EQp3 is also tagged there."
+   },
+   {
+    "text": "None",
+    "correct": false,
+    "why": "Wrong: every v5 item has at least one impact area."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "application",
+  "stem": "A workstation is used only two days a week, but each time someone sits there for about four hours. How is it classified?",
+  "options": [
+   {
+    "text": "Regularly occupied",
+    "correct": true,
+    "why": "Right: classify by the time a typical occupant spends when the space is in use."
+   },
+   {
+    "text": "Irregularly occupied",
+    "correct": false,
+    "why": "Wrong: four hours of continuous use is well over one hour."
+   },
+   {
+    "text": "Unoccupied",
+    "correct": false,
+    "why": "Wrong: it's intended for human activities."
+   },
+   {
+    "text": "It's excluded from EQ",
+    "correct": false,
+    "why": "Wrong: it counts as regularly occupied floor area."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q06",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "recall",
+  "stem": "How many points does EQ offer in BD+C: New Construction?",
+  "options": [
+   {
+    "text": "13",
+    "correct": true,
+    "why": "Right: 11 in Core and Shell."
+   },
+   {
+    "text": "18",
+    "correct": false,
+    "why": "Wrong: 18 is MR."
+   },
+   {
+    "text": "11",
+    "correct": false,
+    "why": "Wrong: 11 is Core and Shell (and SS)."
+   },
+   {
+    "text": "9",
+    "correct": false,
+    "why": "Wrong: 9 is WE in New Construction."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q07",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "analysis",
+  "stem": "Using the diagram, which order runs from broadest to narrowest space category?",
+  "diagram": {
+   "id": "steps",
+   "props": {
+    "color": "eq",
+    "items": [
+     {
+      "t": "All spaces"
+     },
+     {
+      "t": "Occupied"
+     },
+     {
+      "t": "Regularly occupied"
+     }
+    ],
+    "numbered": false
+   }
+  },
+  "options": [
+   {
+    "text": "All spaces → occupied → regularly occupied",
+    "correct": true,
+    "why": "Right: regularly occupied is a subset of occupied."
+   },
+   {
+    "text": "Regularly occupied → occupied → all spaces",
+    "correct": false,
+    "why": "Wrong: that's narrowest to broadest."
+   },
+   {
+    "text": "Occupied → unoccupied → regularly occupied",
+    "correct": false,
+    "why": "Wrong: unoccupied isn't between them."
+   },
+   {
+    "text": "Unoccupied → regularly occupied → occupied",
+    "correct": false,
+    "why": "Wrong: unoccupied spaces aren't occupied at all."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-q08",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "level": "recall",
+  "stem": "Which EQ item is also tagged with ecological conservation and restoration?",
+  "options": [
+   {
+    "text": "EQp3 No Smoking or Vehicle Idling",
+    "correct": true,
+    "why": "Right: it's tagged quality of life and ecological conservation."
+   },
+   {
+    "text": "EQc2 Occupant Experience",
+    "correct": false,
+    "why": "Wrong: quality of life only."
+   },
+   {
+    "text": "EQp2 Fundamental Air Quality",
+    "correct": false,
+    "why": "Wrong: quality of life only."
+   },
+   {
+    "text": "EQc3 Accessibility and Inclusion",
+    "correct": false,
+    "why": "Wrong: quality of life only."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "recall",
+  "stem": "What filtration does EQp2 require for central HVAC systems serving regularly occupied spaces?",
+  "options": [
+   {
+    "text": "MERV 13 (or ISO ePM1 50%, or tested in-room air cleaning)",
+    "correct": true,
+    "why": "Right: those are the three compliance routes."
+   },
+   {
+    "text": "MERV 8",
+    "correct": false,
+    "why": "Wrong: too low for EQp2."
+   },
+   {
+    "text": "HEPA filters everywhere",
+    "correct": false,
+    "why": "Wrong: HEPA isn't required."
+   },
+   {
+    "text": "No filtration requirement",
+    "correct": false,
+    "why": "Wrong: filtration is part of EQp2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "recall",
+  "stem": "Under EQp3, where may people smoke outside a non-school building?",
+  "options": [
+   {
+    "text": "Only in designated areas at least 25 ft (7.5 m) from entries, outdoor air intakes and operable windows",
+    "correct": true,
+    "why": "Right: or the maximum allowed by local code."
+   },
+   {
+    "text": "Anywhere outside",
+    "correct": false,
+    "why": "Wrong: smoking is limited to designated areas."
+   },
+   {
+    "text": "Within 10 ft of the entrance",
+    "correct": false,
+    "why": "Wrong: the distance is 25 ft."
+   },
+   {
+    "text": "Nowhere on site",
+    "correct": false,
+    "why": "Wrong: that's the rule for schools only."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "recall",
+  "stem": "When must construction-phase HVAC filters be replaced under EQp1?",
+  "options": [
+   {
+    "text": "After construction and before occupancy",
+    "correct": true,
+    "why": "Right: testing and balancing is then done with the new filters."
+   },
+   {
+    "text": "Every month during construction",
+    "correct": false,
+    "why": "Wrong: the requirement is a full replacement before occupancy."
+   },
+   {
+    "text": "One year after occupancy",
+    "correct": false,
+    "why": "Wrong: it's before occupancy."
+   },
+   {
+    "text": "Never, if MERV 13 was used",
+    "correct": false,
+    "why": "Wrong: all media must be replaced."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "analysis",
+  "stem": "A designated outdoor smoking shelter at an office is 18 ft from an operable window. Using the scale, does it meet EQp3?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": " ft",
+    "min": 0,
+    "max": 40,
+    "ticks": [
+     0,
+     25,
+     40
+    ],
+    "marker": 18,
+    "segments": [
+     {
+      "from": 0,
+      "to": 25,
+      "label": "No smoking",
+      "tone": "bad"
+     },
+     {
+      "from": 25,
+      "to": 40,
+      "label": "Allowed",
+      "tone": "ok"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "No: it must be at least 25 ft away",
+    "correct": true,
+    "why": "Right: 18 ft falls in the no-smoking zone."
+   },
+   {
+    "text": "Yes: it's more than 15 ft away",
+    "correct": false,
+    "why": "Wrong: the threshold is 25 ft."
+   },
+   {
+    "text": "Yes: operable windows don't count",
+    "correct": false,
+    "why": "Wrong: operable windows are listed."
+   },
+   {
+    "text": "Only if the window is kept shut",
+    "correct": false,
+    "why": "Wrong: the distance rule still applies."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "recall",
+  "stem": "Which standard does EQp2 use for ventilation design in non-residential spaces?",
+  "options": [
+   {
+    "text": "ASHRAE 62.1-2022",
+    "correct": true,
+    "why": "Right: Sections 5 and 6 for ventilation and filtration design."
+   },
+   {
+    "text": "ASHRAE 90.1-2022",
+    "correct": false,
+    "why": "Wrong: that's energy."
+   },
+   {
+    "text": "ASHRAE 55-2023",
+    "correct": false,
+    "why": "Wrong: that's thermal comfort."
+   },
+   {
+    "text": "ASHRAE 62.2-2022 only",
+    "correct": false,
+    "why": "Wrong: 62.2 is for dwelling units."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q06",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "application",
+  "stem": "During construction, ceiling tiles are delivered early. What does EQp1 source control expect?",
+  "options": [
+   {
+    "text": "Store them in a designated area protected from moisture",
+    "correct": true,
+    "why": "Right: absorptive materials must be kept dry."
+   },
+   {
+    "text": "Install them straight away to save space",
+    "correct": false,
+    "why": "Wrong: source control is about protecting materials."
+   },
+   {
+    "text": "Leave them outside under a tarp",
+    "correct": false,
+    "why": "Wrong: they need a protected area."
+   },
+   {
+    "text": "Nothing; EQp1 is only about smoking",
+    "correct": false,
+    "why": "Wrong: it covers seven practice areas."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q07",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "analysis",
+  "stem": "Which item belongs to EQp1 rather than EQp3?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "EQp1 Construction",
+     "tone": "eq",
+     "items": [
+      "No smoking near building",
+      "Heat protection",
+      "HVAC protection"
+     ]
+    },
+    "right": {
+     "title": "EQp3 Operation",
+     "tone": "eq",
+     "items": [
+      "No smoking near openings",
+      "No vehicle idling"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "Protecting workers from extreme heat",
+    "correct": true,
+    "why": "Right: EQp1 covers construction practices."
+   },
+   {
+    "text": "Prohibiting vehicle idling on site",
+    "correct": false,
+    "why": "Wrong: that's EQp3."
+   },
+   {
+    "text": "No smoking within 25 ft of operable windows",
+    "correct": false,
+    "why": "Wrong: that's EQp3."
+   },
+   {
+    "text": "No smoking anywhere at a school",
+    "correct": false,
+    "why": "Wrong: that's EQp3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-q08",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "level": "recall",
+  "stem": "When does EQp2 require outdoor airflow measurement devices?",
+  "options": [
+   {
+    "text": "On mechanical ventilation systems with outdoor air intake over 1,000 cfm (472 L/s)",
+    "correct": true,
+    "why": "Right: that's the EQp2 threshold."
+   },
+   {
+    "text": "On every window",
+    "correct": false,
+    "why": "Wrong: it's about mechanical systems."
+   },
+   {
+    "text": "Only in healthcare buildings",
+    "correct": false,
+    "why": "Wrong: it applies to qualifying systems in any project."
+   },
+   {
+    "text": "Never",
+    "correct": false,
+    "why": "Wrong: it's required above 1,000 cfm."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "recall",
+  "stem": "How much must outdoor air ventilation increase for EQc1 Option 1?",
+  "options": [
+   {
+    "text": "At least 15% above the EQp2 minimum",
+    "correct": true,
+    "why": "Right: in 95% of regularly occupied spaces."
+   },
+   {
+    "text": "30%",
+    "correct": false,
+    "why": "Wrong: 30% is exemplary performance."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "5%",
+    "correct": false,
+    "why": "Wrong: too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "recall",
+  "stem": "Which five parameters must EQc5 continuous monitors measure?",
+  "options": [
+   {
+    "text": "CO₂, PM2.5, TVOC, temperature and relative humidity",
+    "correct": true,
+    "why": "Right: building-grade monitors, 3–6 ft above the floor."
+   },
+   {
+    "text": "CO₂, radon, lead, ozone and noise",
+    "correct": false,
+    "why": "Wrong: those aren't the five listed."
+   },
+   {
+    "text": "Energy, water, gas, steam and waste",
+    "correct": false,
+    "why": "Wrong: those are utility meters."
+   },
+   {
+    "text": "Light, sound, temperature, humidity and occupancy",
+    "correct": false,
+    "why": "Wrong: light, sound and occupancy aren't listed."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "recall",
+  "stem": "When is preoccupancy air testing done in EQc5 Option 1?",
+  "options": [
+   {
+    "text": "After construction ends and before occupancy, with ventilation running as in normal use",
+    "correct": true,
+    "why": "Right: retail may test within 14 days of occupancy."
+   },
+   {
+    "text": "During construction",
+    "correct": false,
+    "why": "Wrong: construction must be finished."
+   },
+   {
+    "text": "Six months after occupancy",
+    "correct": false,
+    "why": "Wrong: it's preoccupancy."
+   },
+   {
+    "text": "With the ventilation turned off",
+    "correct": false,
+    "why": "Wrong: conditions must be typical for occupancy."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "analysis",
+  "stem": "A project has 14,000 sq ft of occupied floor area. Using the chart, how many preoccupancy air measurements does it need?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "eq",
+    "rows": [
+     {
+      "label": "≤ 5,000 sq ft",
+      "value": 1
+     },
+     {
+      "label": "≤ 15,000 sq ft",
+      "value": 2
+     },
+     {
+      "label": "≤ 25,000 sq ft",
+      "value": 3
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: over 5,000 and up to 15,000 sq ft needs 2."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 is for up to 5,000 sq ft."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 is for over 15,000 up to 25,000 sq ft."
+   },
+   {
+    "text": "14",
+    "correct": false,
+    "why": "Wrong: it isn't one per 1,000 sq ft."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "recall",
+  "stem": "Which pollutants does EQc1 Option 2 set stricter design limits for?",
+  "options": [
+   {
+    "text": "PM2.5, formaldehyde and ozone",
+    "correct": true,
+    "why": "Right: 10 µg/m³, 20 µg/m³ and 10 ppb."
+   },
+   {
+    "text": "CO₂, radon and lead",
+    "correct": false,
+    "why": "Wrong: those aren't the listed compounds."
+   },
+   {
+    "text": "Mould, pollen and dust mites",
+    "correct": false,
+    "why": "Wrong: not listed."
+   },
+   {
+    "text": "Carbon monoxide only",
+    "correct": false,
+    "why": "Wrong: CO is tested in EQc5."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q06",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "application",
+  "stem": "A team tests TVOC and finds 650 µg/m³. What does EQc5 Path 2 require next?",
+  "options": [
+   {
+    "text": "Investigate by comparing individual VOC results to health-based limits, correct issues and retest if needed",
+    "correct": true,
+    "why": "Right: TVOC over 500 µg/m³ triggers an investigation."
+   },
+   {
+    "text": "Nothing; TVOC is just for information",
+    "correct": false,
+    "why": "Wrong: over 500 µg/m³ needs investigation."
+   },
+   {
+    "text": "Fail the credit permanently",
+    "correct": false,
+    "why": "Wrong: issues can be corrected and retested."
+   },
+   {
+    "text": "Increase the filter to MERV 16",
+    "correct": false,
+    "why": "Wrong: the response is investigation, not a set filter."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q07",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "analysis",
+  "stem": "Where should an EQc5 continuous monitor be installed?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": " ft",
+    "min": 0,
+    "max": 10,
+    "ticks": [
+     0,
+     3,
+     6,
+     10
+    ],
+    "segments": [
+     {
+      "from": 0,
+      "to": 3,
+      "label": "Too low",
+      "tone": "muted"
+     },
+     {
+      "from": 3,
+      "to": 6,
+      "label": "Monitor zone",
+      "tone": "eq"
+     },
+     {
+      "from": 6,
+      "to": 10,
+      "label": "Too high",
+      "tone": "muted"
+     }
+    ],
+    "top": "Height above floor"
+   }
+  },
+  "options": [
+   {
+    "text": "3–6 ft (1–2 m) above the floor",
+    "correct": true,
+    "why": "Right: the breathing zone."
+   },
+   {
+    "text": "At ceiling height",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "Inside the air handler",
+    "correct": false,
+    "why": "Wrong: it monitors the occupied space."
+   },
+   {
+    "text": "At floor level",
+    "correct": false,
+    "why": "Wrong: too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-q08",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "level": "recall",
+  "stem": "Which rating system can earn EQc5 Air Quality Testing and Monitoring?",
+  "options": [
+   {
+    "text": "BD+C: New Construction only",
+    "correct": true,
+    "why": "Right: Core and Shell doesn't offer it."
+   },
+   {
+    "text": "Core and Shell only",
+    "correct": false,
+    "why": "Wrong: it's New Construction."
+   },
+   {
+    "text": "Both equally",
+    "correct": false,
+    "why": "Wrong: Core and Shell has no EQc5."
+   },
+   {
+    "text": "Neither; it's an O+M credit",
+    "correct": false,
+    "why": "Wrong: it's in BD+C: New Construction."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "analysis",
+  "stem": "A daylight simulation shows an average sDA300/50% of 68%. Using the chart, how many points does it earn?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "%",
+    "max": 100,
+    "color": "eq",
+    "rows": [
+     {
+      "label": "1 point",
+      "value": 40
+     },
+     {
+      "label": "2 points",
+      "value": 55
+     },
+     {
+      "label": "3 points",
+      "value": 65
+     },
+     {
+      "label": "4 points",
+      "value": 75
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "3",
+    "correct": true,
+    "why": "Right: 65% earns 3; 75% is needed for 4."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 4 points needs 75%."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 68% is above the 65% threshold."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 point is for 40%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "recall",
+  "stem": "What share of regularly occupied floor area needs quality views for 2 points in EQc2?",
+  "options": [
+   {
+    "text": "75%",
+    "correct": true,
+    "why": "Right: 90% earns 3 points."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: too low."
+   },
+   {
+    "text": "90%",
+    "correct": false,
+    "why": "Wrong: 90% earns 3 points."
+   },
+   {
+    "text": "30%",
+    "correct": false,
+    "why": "Wrong: 30% is the daylight proximity threshold."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "recall",
+  "stem": "Which standard does the EQc2 thermal environment option use?",
+  "options": [
+   {
+    "text": "ASHRAE 55-2023",
+    "correct": true,
+    "why": "Right: Thermal Environmental Conditions for Human Occupancy."
+   },
+   {
+    "text": "ASHRAE 62.1-2022",
+    "correct": false,
+    "why": "Wrong: that's ventilation."
+   },
+   {
+    "text": "ASHRAE 90.1-2022",
+    "correct": false,
+    "why": "Wrong: that's energy."
+   },
+   {
+    "text": "ASHRAE 241-2023",
+    "correct": false,
+    "why": "Wrong: that's infectious aerosol control."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "application",
+  "stem": "A view from a desk looks onto a blank wall of the building next door, 15 ft away. Does it count as a quality view?",
+  "options": [
+   {
+    "text": "No: it needs nature, landmarks or art, or objects at least 25 ft away",
+    "correct": true,
+    "why": "Right: a blank wall 15 ft away meets neither condition."
+   },
+   {
+    "text": "Yes: any view outside counts",
+    "correct": false,
+    "why": "Wrong: the view has content requirements."
+   },
+   {
+    "text": "Yes, if the glass is clear",
+    "correct": false,
+    "why": "Wrong: clear glass isn't enough on its own."
+   },
+   {
+    "text": "Only if the wall is painted",
+    "correct": false,
+    "why": "Wrong: paint alone isn't the test; art could count, but the wall as described doesn't."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "recall",
+  "stem": "What visible light transmittance must glazing exceed for EQc2 quality views and daylight proximity?",
+  "options": [
+   {
+    "text": "40%",
+    "correct": true,
+    "why": "Right: VLT above 40%."
+   },
+   {
+    "text": "10%",
+    "correct": false,
+    "why": "Wrong: too low."
+   },
+   {
+    "text": "70%",
+    "correct": false,
+    "why": "Wrong: higher than required."
+   },
+   {
+    "text": "90%",
+    "correct": false,
+    "why": "Wrong: far higher than required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q06",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "analysis",
+  "stem": "Which EQc2 sound path earns 2 points?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "Path 1",
+     "tone": "eq",
+     "items": [
+      "Map acoustic expectations",
+      "1 point"
+     ]
+    },
+    "right": {
+     "title": "Path 2",
+     "tone": "eq",
+     "items": [
+      "Meet criteria in 75% + classrooms",
+      "2 points"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "Path 2: show the design meets acoustic criteria in at least 75% of occupied spaces and all classrooms",
+    "correct": true,
+    "why": "Right: Path 1 mapping earns 1."
+   },
+   {
+    "text": "Path 1: map acoustic expectations",
+    "correct": false,
+    "why": "Wrong: that earns 1 point."
+   },
+   {
+    "text": "Installing white-noise speakers",
+    "correct": false,
+    "why": "Wrong: masking sound is a strategy, not a path."
+   },
+   {
+    "text": "Meeting ASHRAE 55",
+    "correct": false,
+    "why": "Wrong: that's thermal comfort."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q07",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "recall",
+  "stem": "Which lighting measure meets the EQc2 quality electric lighting path?",
+  "options": [
+   {
+    "text": "Unified glare rating of 19 or lower and a colour rendering index of at least 90",
+    "correct": true,
+    "why": "Right: glare control and colour rendering are both required."
+   },
+   {
+    "text": "Any LED fittings",
+    "correct": false,
+    "why": "Wrong: LEDs alone don't meet the glare and colour criteria."
+   },
+   {
+    "text": "Occupancy sensors",
+    "correct": false,
+    "why": "Wrong: those save energy but aren't this path."
+   },
+   {
+    "text": "Lights on 24 hours",
+    "correct": false,
+    "why": "Wrong: not a quality criterion."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-q08",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "level": "analysis",
+  "stem": "Which single EQc2 option can earn the most points?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "eq",
+    "rows": [
+     {
+      "label": "Biophilic",
+      "value": 4
+     },
+     {
+      "label": "Adaptable",
+      "value": 1
+     },
+     {
+      "label": "Thermal",
+      "value": 1
+     },
+     {
+      "label": "Sound",
+      "value": 2
+     },
+     {
+      "label": "Lighting",
+      "value": 6
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Lighting environment, up to 6",
+    "correct": true,
+    "why": "Right: solar glare, quality lighting, window proximity and up to 4 for daylight simulation."
+   },
+   {
+    "text": "Biophilic environment, up to 4",
+    "correct": false,
+    "why": "Wrong: lighting can earn more."
+   },
+   {
+    "text": "Sound environment, up to 2",
+    "correct": false,
+    "why": "Wrong: lighting can earn more."
+   },
+   {
+    "text": "Thermal environment, 1",
+    "correct": false,
+    "why": "Wrong: thermal earns 1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "recall",
+  "stem": "How many accessibility and inclusion strategies beyond local code does EQc3 require?",
+  "options": [
+   {
+    "text": "At least 10",
+    "correct": true,
+    "why": "Right: from four groups: physical diversity, safety and ageing, social health, navigation."
+   },
+   {
+    "text": "At least 3",
+    "correct": false,
+    "why": "Wrong: three are the baseline where no code exists."
+   },
+   {
+    "text": "At least 5",
+    "correct": false,
+    "why": "Wrong: too few."
+   },
+   {
+    "text": "All of them",
+    "correct": false,
+    "why": "Wrong: at least 10, chosen for relevance."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "recall",
+  "stem": "Where no accessibility code exists, what minimum clear width must doors have under EQc3?",
+  "options": [
+   {
+    "text": "32 inches (0.86 m)",
+    "correct": true,
+    "why": "Right: for all doors meant for human passage."
+   },
+   {
+    "text": "24 inches",
+    "correct": false,
+    "why": "Wrong: too narrow."
+   },
+   {
+    "text": "48 inches",
+    "correct": false,
+    "why": "Wrong: wider than required."
+   },
+   {
+    "text": "No requirement",
+    "correct": false,
+    "why": "Wrong: it's one of the three baseline strategies."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "recall",
+  "stem": "In EQc4, how long must a building stay thermally habitable without power to earn a thermal safety path?",
+  "options": [
+   {
+    "text": "Two days at peak summer (or winter) conditions",
+    "correct": true,
+    "why": "Right: shown by thermal modelling (or Passive House for cold)."
+   },
+   {
+    "text": "Two hours",
+    "correct": false,
+    "why": "Wrong: far too short."
+   },
+   {
+    "text": "Two weeks",
+    "correct": false,
+    "why": "Wrong: the requirement is two days."
+   },
+   {
+    "text": "Until the generator starts",
+    "correct": false,
+    "why": "Wrong: it's about passive habitability."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "analysis",
+  "stem": "A New Construction project designs 60% of regularly occupied spaces with operable windows. Using the diagram, how many EQc4 points does this option earn?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "ticks": [
+     0,
+     50,
+     75,
+     100
+    ],
+    "marker": 60,
+    "segments": [
+     {
+      "from": 0,
+      "to": 50,
+      "label": "0",
+      "tone": "muted"
+     },
+     {
+      "from": 50,
+      "to": 75,
+      "label": "1 point",
+      "tone": "eq"
+     },
+     {
+      "from": 75,
+      "to": 100,
+      "label": "2 points",
+      "tone": "eq"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "1",
+    "correct": true,
+    "why": "Right: 50% earns 1; 75% is needed for 2."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 needs 75%."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: 60% clears 50%."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: EQc4 tops out at 2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "recall",
+  "stem": "Which guideline supports the EQc4 management mode for wildfire smoke and other episodic outdoor events?",
+  "options": [
+   {
+    "text": "ASHRAE Guideline 44",
+    "correct": true,
+    "why": "Right: the mode must be in design and commissioning documents."
+   },
+   {
+    "text": "ASHRAE 90.1",
+    "correct": false,
+    "why": "Wrong: energy."
+   },
+   {
+    "text": "ASHRAE 55",
+    "correct": false,
+    "why": "Wrong: thermal comfort."
+   },
+   {
+    "text": "ASHRAE 62.2",
+    "correct": false,
+    "why": "Wrong: residential ventilation."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q06",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "analysis",
+  "stem": "Which item is a \"navigation\" strategy in EQc3?",
+  "diagram": {
+   "id": "tiles",
+   "props": {
+    "color": "eq",
+    "cols": 2,
+    "items": [
+     {
+      "t": "Physical diversity"
+     },
+     {
+      "t": "Safety and ageing"
+     },
+     {
+      "t": "Social health"
+     },
+     {
+      "t": "Navigation"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Haptic/tactile maps for wayfinding",
+    "correct": true,
+    "why": "Right: along with symbols, braille and colour blocking."
+   },
+   {
+    "text": "Non-slip flooring",
+    "correct": false,
+    "why": "Wrong: that's safety and ageing."
+   },
+   {
+    "text": "Lactation room pods",
+    "correct": false,
+    "why": "Wrong: that's social health."
+   },
+   {
+    "text": "Wave-to-open door operators",
+    "correct": false,
+    "why": "Wrong: that's physical diversity."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q07",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "application",
+  "stem": "A Core and Shell team wants EQc4 points. Which options can it use?",
+  "options": [
+   {
+    "text": "Thermal safety during outages and operable windows",
+    "correct": true,
+    "why": "Right: the two management-mode options are New Construction only."
+   },
+   {
+    "text": "Wildfire smoke and respiratory disease modes only",
+    "correct": false,
+    "why": "Wrong: those are New Construction only."
+   },
+   {
+    "text": "Any option",
+    "correct": false,
+    "why": "Wrong: Options 1 and 2 exclude Core and Shell."
+   },
+   {
+    "text": "None",
+    "correct": false,
+    "why": "Wrong: Options 3 and 4 are available."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-q08",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "level": "recall",
+  "stem": "EQc3 suggests signage in all languages spoken by more than what share of the local population?",
+  "options": [
+   {
+    "text": "5%",
+    "correct": true,
+    "why": "Right: a social health strategy."
+   },
+   {
+    "text": "25%",
+    "correct": false,
+    "why": "Wrong: the threshold is 5%."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: the threshold is 5%."
+   },
+   {
+    "text": "1%",
+    "correct": false,
+    "why": "Wrong: the threshold is 5%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

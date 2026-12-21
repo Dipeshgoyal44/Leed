@@ -1,0 +1,116 @@
+{
+ "exam": "ga",
+ "domain": "eq",
+ "title": "Indoor Environmental Quality on one page",
+ "blocks": [
+  {
+   "heading": "The basics",
+   "points": [
+    "13 points NC (11 CS) + 3 prerequisites; all quality of life.",
+    "Regularly occupied: > 1 hour continuous per person per day.",
+    "EQc2 Occupant Experience is the big one: up to 7."
+   ],
+   "diagram": {
+    "id": "steps",
+    "props": {
+     "color": "eq",
+     "items": [
+      {
+       "t": "All spaces"
+      },
+      {
+       "t": "Occupied"
+      },
+      {
+       "t": "Regularly occupied"
+      }
+     ],
+     "numbered": false
+    }
+   }
+  },
+  {
+   "heading": "Prerequisites",
+   "points": [
+    "EQp1 construction: no smoking ≥ 25 ft, heat protection, new filters before occupancy.",
+    "EQp2: ASHRAE 62.1-2022, MERV 13, entryway systems.",
+    "EQp3: no smoking ≥ 25 ft from entries, intakes, windows; no idling."
+   ],
+   "diagram": {
+    "id": "scale",
+    "props": {
+     "unit": " ft",
+     "min": 0,
+     "max": 40,
+     "ticks": [
+      0,
+      25,
+      40
+     ],
+     "segments": [
+      {
+       "from": 0,
+       "to": 25,
+       "label": "No smoking",
+       "tone": "bad"
+      },
+      {
+       "from": 25,
+       "to": 40,
+       "label": "Allowed",
+       "tone": "ok"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Better air",
+   "points": [
+    "EQc1: +15% outdoor air, or lower PM2.5, formaldehyde, ozone limits.",
+    "EQc5 (NC only): preoccupancy testing (PM/gases, VOCs) or monitoring CO₂, PM2.5, TVOC, temp, RH."
+   ]
+  },
+  {
+   "heading": "Occupant experience",
+   "points": [
+    "Views 75% → 2, 90% → 3 (VLT > 40%).",
+    "sDA 40/55/65/75% → 1–4.",
+    "Thermal ASHRAE 55-2023; sound map (1) or meet 75% (2)."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "%",
+     "max": 100,
+     "color": "eq",
+     "rows": [
+      {
+       "label": "sDA 1 pt",
+       "value": 40
+      },
+      {
+       "label": "2 pts",
+       "value": 55
+      },
+      {
+       "label": "3 pts",
+       "value": 65
+      },
+      {
+       "label": "4 pts",
+       "value": 75
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Inclusive and resilient",
+   "points": [
+    "EQc3: local code + ≥ 10 strategies.",
+    "EQc4: wildfire/respiratory modes (NC), 2-day outage safety, operable windows 50/75%."
+   ]
+  }
+ ]
+}

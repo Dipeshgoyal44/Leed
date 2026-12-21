@@ -1,0 +1,422 @@
+[
+ {
+  "id": "ga-eq-l01-c01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "front": "EQ points",
+  "back": "New Construction 13 · Core and Shell 11 · 3 prerequisites.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-c02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "front": "Regularly occupied",
+  "back": "> 1 hour continuous occupancy per person per day (on average).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-c03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "front": "Unoccupied space examples",
+  "back": "Mechanical/electrical rooms · egress stairs · data centre floor · inactive storage.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l01-c04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "front": "EQ impact areas",
+  "back": "All quality of life; EQp3 also ecological conservation.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-c01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "front": "EQp1 practice areas",
+  "back": "No smoking · heat protection · HVAC protection · source control · pathway interruption · housekeeping · scheduling.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-c02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "front": "EQp2 filtration",
+  "back": "MERV 13 · or ISO ePM1 50% · or tested in-room air cleaners.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-c03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "front": "EQp3 smoking distance",
+  "back": "≥ 25 ft (7.5 m) from entries, outdoor air intakes, operable windows. Schools: none on site.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02-c04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "front": "EQp2 standards",
+  "back": "ASHRAE 62.1-2022 (ventilation); 62.2-2022 for dwelling units; 170 for healthcare.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-c01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "front": "EQc1 Option 1",
+  "back": "+15% outdoor air (30% exemplary) in 95% of regularly occupied spaces.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-c02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "front": "EQc1 Option 2 limits",
+  "back": "PM2.5 10 µg/m³ · formaldehyde 20 µg/m³ · ozone 10 ppb.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-c03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "front": "EQc5 Option 1",
+  "back": "Preoccupancy testing: Path 1 PM and inorganic gases (1) · Path 2 VOCs (1).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03-c04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "front": "EQc5 Option 2",
+  "back": "Monitor CO₂, PM2.5, TVOC, temperature, RH · 3–6 ft above floor.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-c01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "front": "EQc2 quality views",
+  "back": "75% → 2 · 90% → 3. VLT > 40%; nature, landmarks, art or objects ≥ 25 ft; within 3× head height.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-c02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "front": "EQc2 daylight simulation (sDA300/50%)",
+  "back": "40% → 1 · 55% → 2 · 65% → 3 · 75% → 4. ASE > 20% needs a glare plan.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-c03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "front": "EQc2 lighting paths",
+  "back": "Solar glare (1) · quality electric light: UGR ≤ 19, CRI ≥ 90 (1) · 30% within 20 ft of windows (1) · daylight simulation (1–4).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04-c04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "front": "EQc2 thermal and sound",
+  "back": "Thermal: ASHRAE 55-2023 (1). Sound: map (1) or meet criteria in 75% (2).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-c01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "front": "EQc3 Accessibility and Inclusion",
+  "back": "Meet local code (or ramps, 32 in doors, accessible counters) + ≥ 10 strategies → 1 point.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-c02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "front": "EQc3 strategy groups",
+  "back": "Physical diversity · safety and ageing · social health · navigation.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-c03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "front": "EQc4 options",
+  "back": "Wildfire mode (NC) · respiratory disease mode (NC) · 2-day outage thermal safety · operable windows. Max 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05-c04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "front": "EQc4 operable windows",
+  "back": "50% of regularly occupied spaces → 1 · 75% → 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

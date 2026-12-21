@@ -1,0 +1,1015 @@
+[
+ {
+  "id": "ga-eq-l01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Designing for the people inside",
+  "subtitle": "What EQ covers and which spaces count",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "More than a shelter",
+    "body": [
+     "[[EQ]] covers the classic topics, **air quality, thermal comfort, daylight and views, and acoustics**, plus newer ones: **biophilia, accessibility, adaptability** and resilience.",
+     "The aim: places where more people can thrive, including older adults, children, caregivers and people with disabilities."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "EQ",
+      "color": "eq",
+      "items": [
+       {
+        "t": "Air",
+        "icon": "wind"
+       },
+       {
+        "t": "Thermal comfort",
+        "icon": "thermo"
+       },
+       {
+        "t": "Light and views",
+        "icon": "sun"
+       },
+       {
+        "t": "Sound",
+        "icon": "sound"
+       },
+       {
+        "t": "Biophilia",
+        "icon": "leaf"
+       },
+       {
+        "t": "Accessibility",
+        "icon": "wheelchair"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Where EQ's 13 points sit",
+    "body": [
+     "In [[BD+C]]: New Construction, [[EQ]] has **3 prerequisites** and **13 points** (Core and Shell: 11).",
+     "The big one is **EQc2 Occupant Experience**, up to **7 points**, for views, daylight, lighting, sound, thermal comfort and biophilic design."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "EQ credits, New Construction points",
+      "color": "eq",
+      "rows": [
+       {
+        "label": "Occupant Experience",
+        "value": 7,
+        "highlight": true
+       },
+       {
+        "label": "Resilient Spaces",
+        "value": 2
+       },
+       {
+        "label": "Air Quality Testing and Monitoring",
+        "value": 2
+       },
+       {
+        "label": "Enhanced Air Quality",
+        "value": 1
+       },
+       {
+        "label": "Accessibility and Inclusion",
+        "value": 1
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Which spaces count?",
+    "body": [
+     "Every space is **occupied** or **unoccupied**. Unoccupied spaces are used only occasionally: mechanical rooms, egress stairs, data centre floors, inactive storage.",
+     "Occupied spaces are **regularly occupied** if a person typically spends **more than one hour** of continuous time there per day (offices, classrooms, conference rooms). Otherwise they're **irregularly occupied** (corridors, restrooms, break rooms, most lobbies)."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "eq",
+      "title": "Space categories",
+      "items": [
+       {
+        "t": "All spaces"
+       },
+       {
+        "t": "Occupied",
+        "s": "Intended for human activities"
+       },
+       {
+        "t": "Regularly occupied",
+        "s": "> 1 hour continuous per person per day"
+       }
+      ],
+      "note": "Many EQ credits apply to regularly occupied floor area"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Impact areas in EQ",
+    "body": [
+     "Every [[EQ]] prerequisite and credit is tagged **quality of life**.",
+     "**EQp3 No Smoking or Vehicle Idling** is also tagged **ecological conservation and restoration**."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Quality of life",
+       "tone": "qol",
+       "icon": "heart",
+       "items": [
+        "All EQ prerequisites",
+        "All EQ credits"
+       ]
+      },
+      "right": {
+       "title": "Ecological conservation",
+       "tone": "eco",
+       "icon": "leaf",
+       "items": [
+        "EQp3 No Smoking or Vehicle Idling"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Sorting Hollin Yard's rooms",
+    "body": [
+     "The [[EQ]] consultant colours every room on the floor plans. Open-plan desks, meeting rooms and the ground-floor café are **regularly occupied**. Corridors and toilets are **irregularly occupied**. The plant room and the fire stairs are **unoccupied**.",
+     "The same categories and floor areas are used in every EQ credit so the numbers stay consistent."
+    ],
+    "table": {
+     "caption": "Hollin Yard spaces",
+     "head": [
+      "Space",
+      "Category"
+     ],
+     "rows": [
+      [
+       "Open-plan office",
+       "Regularly occupied"
+      ],
+      [
+       "Meeting room",
+       "Regularly occupied"
+      ],
+      [
+       "Corridor",
+       "Irregularly occupied"
+      ],
+      [
+       "Plant room",
+       "Unoccupied"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"A corridor is regularly occupied because it's used all day.\"",
+      "fix": "People pass through it; regular occupancy means more than an hour of continuous time per person."
+     },
+     {
+      "trap": "\"Every lobby is irregularly occupied.\"",
+      "fix": "Most are, but the guide lists a hotel lobby as regularly occupied."
+     },
+     {
+      "trap": "\"A desk used once a week isn't regularly occupied.\"",
+      "fix": "Classify by time spent when in use: a workstation used for 1–5 hours is regularly occupied."
+     },
+     {
+      "trap": "\"EQ has 2 prerequisites.\"",
+      "fix": "It has three: Construction Management, Fundamental Air Quality, and No Smoking or Vehicle Idling."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-eq-l01-q01",
+   "ga-eq-l01-q02",
+   "ga-eq-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Indoor Environmental Quality: Cross-cutting issues, space categorization"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "The air basics: three prerequisites",
+  "subtitle": "EQp1, EQp2 and EQp3",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "EQp1: a clean construction site",
+    "body": [
+     "A construction management plan must cover: **no smoking** (except at least **25 ft / 7.5 m** from the building), **extreme heat protection** for workers, **HVAC protection**, **source control**, **pathway interruption**, **housekeeping** and **scheduling**.",
+     "HVAC filters must be **replaced after construction, before occupancy**, and absorptive materials (carpet, ceiling tiles, insulation) stored away from moisture."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "eq",
+      "cols": 2,
+      "items": [
+       {
+        "t": "No smoking",
+        "s": "≥ 25 ft from building",
+        "icon": "flame"
+       },
+       {
+        "t": "Heat protection",
+        "s": "For workers",
+        "icon": "thermo"
+       },
+       {
+        "t": "HVAC protection",
+        "s": "New filters before occupancy",
+        "icon": "wind"
+       },
+       {
+        "t": "Source control",
+        "s": "Protect absorptive materials",
+        "icon": "box"
+       },
+       {
+        "t": "Pathway interruption",
+        "s": "Seal off dusty work",
+        "icon": "lock"
+       },
+       {
+        "t": "Housekeeping",
+        "s": "HEPA vacuums",
+        "icon": "check"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EQp2: ventilation and filtration",
+    "body": [
+     "Investigate local **outdoor air quality**, then design ventilation to **ASHRAE 62.1-2022**.",
+     "Central systems serving regularly occupied spaces need **MERV 13** filters (or ISO **ePM1 50%**, or tested in-room air cleaners). Systems drawing over **1,000 cfm** of outdoor air need **outdoor airflow measurement**. Permanent **entryway systems** catch dirt at main entrances."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "eq",
+      "items": [
+       {
+        "t": "Investigate outdoor air",
+        "s": "ASHRAE 62.1-2022, Sections 4.1–4.3"
+       },
+       {
+        "t": "Ventilation design",
+        "s": "ASHRAE 62.1-2022, Sections 5 and 6"
+       },
+       {
+        "t": "Filtration",
+        "s": "MERV 13 or ePM1 50%"
+       },
+       {
+        "t": "Entryway systems",
+        "s": "At primary exterior entrances"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EQp3: no smoking, no idling",
+    "body": [
+     "**No smoking inside**. Outside, only in designated areas at least **25 ft (7.5 m)** from **entries, outdoor air intakes and operable windows**. Schools: **no smoking anywhere on site**.",
+     "**No vehicle idling** on site. Tell occupants the policy and provide signage or enforcement. The rule covers tobacco substitutes and cannabis too."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "unit": " ft",
+      "min": 0,
+      "max": 40,
+      "ticks": [
+       0,
+       25,
+       40
+      ],
+      "segments": [
+       {
+        "from": 0,
+        "to": 25,
+        "label": "No smoking",
+        "tone": "bad"
+       },
+       {
+        "from": 25,
+        "to": 40,
+        "label": "Designated area allowed",
+        "tone": "ok"
+       }
+      ],
+      "top": "Distance from entries, air intakes and operable windows"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Don't mix these up",
+    "body": [
+     "**25 ft** appears twice: EQp1 (smoking area from the **building** during construction) and EQp3 (from **entries, intakes and operable windows** in operation).",
+     "**MERV 13** is the EQp2 filtration minimum. Construction filters are a separate EQp1 issue: replace them all before occupancy."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "EQp1 Construction",
+       "tone": "eq",
+       "items": [
+        "Smoking ≥ 25 ft from building",
+        "Replace filters before occupancy"
+       ]
+      },
+      "right": {
+       "title": "EQp3 Operation",
+       "tone": "eq",
+       "items": [
+        "Smoking ≥ 25 ft from entries, intakes, windows",
+        "No vehicle idling"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard on site and at handover",
+    "body": [
+     "During construction the contractor seals off the floors being sanded, keeps ceiling tiles in a dry container and bans smoking except at a shelter 30 ft from the building. Before handover every air handler gets new filters, and testing and balancing is done with them in place.",
+     "In operation the air handlers use **MERV 13** filters, the main entrance has a recessed grille mat, and signs at the loading bay say \"No idling\"."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"MERV 8 filters meet EQp2.\"",
+      "fix": "The minimum is [[MERV]] 13 (or ISO ePM1 50%)."
+     },
+     {
+      "trap": "\"Smoking is fine 25 ft from the building's corner.\"",
+      "fix": "Measure from entries, outdoor air intakes and operable windows."
+     },
+     {
+      "trap": "\"Schools follow the 25 ft rule.\"",
+      "fix": "School projects prohibit smoking anywhere on site."
+     },
+     {
+      "trap": "\"Entryway systems must be 10 ft long.\"",
+      "fix": "v5 EQp2 sets no length requirement."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-eq-l02-q01",
+   "ga-eq-l02-q02",
+   "ga-eq-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp1 Construction Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Better air: more, cleaner, tested",
+  "subtitle": "EQc1 Enhanced Air Quality and EQc5 Air Quality Testing and Monitoring",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "EQc1: two ways to 1 point",
+    "body": [
+     "**Option 1 Increased Ventilation:** breathing-zone outdoor air at least **15%** above the EQp2 minimum (30% for exemplary performance), in **95%** of regularly occupied spaces.",
+     "**Option 2 Enhanced IAQ Design:** design to stricter limits for **PM2.5 (10 µg/m³)**, **formaldehyde (20 µg/m³)** and **ozone (10 ppb)**."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Option 1",
+       "tone": "eq",
+       "icon": "wind",
+       "items": [
+        "+15% outdoor air",
+        "95% of regularly occupied spaces"
+       ]
+      },
+      "right": {
+       "title": "Option 2",
+       "tone": "eq",
+       "icon": "shield",
+       "items": [
+        "Lower design limits",
+        "PM2.5, formaldehyde, ozone"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EQc5 Option 1: test before people move in",
+    "body": [
+     "After construction ends and **before occupancy**, with ventilation running as it will in use, test the air at representative spots.",
+     "**Path 1 (1 point):** particulates and inorganic gases (carbon monoxide, PM2.5, PM10, ozone). **Path 2 (1 point):** [[VOC]]s: a total VOC (**TVOC**) screen plus limits for individual compounds such as formaldehyde."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "eq",
+      "items": [
+       {
+        "t": "Construction ends"
+       },
+       {
+        "t": "Ventilation runs as in occupancy"
+       },
+       {
+        "t": "Test air",
+        "s": "Path 1: PM and gases · Path 2: VOCs"
+       },
+       {
+        "t": "Occupancy"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EQc5 Option 2: monitor all the time",
+    "body": [
+     "Install building-grade indoor air monitors for five parameters: **CO₂, PM2.5, TVOC, temperature and relative humidity**.",
+     "Mount them **3–6 ft (1–2 m)** above the floor, in the breathing zone. EQc5 is a **New Construction** credit; Core and Shell doesn't offer it."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "eq",
+      "cols": 3,
+      "items": [
+       {
+        "t": "CO₂",
+        "icon": "cloud"
+       },
+       {
+        "t": "PM2.5",
+        "icon": "wind"
+       },
+       {
+        "t": "TVOC",
+        "icon": "magnifier"
+       },
+       {
+        "t": "Temperature",
+        "icon": "thermo"
+       },
+       {
+        "t": "Humidity",
+        "icon": "drop"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "How many test points?",
+    "body": [
+     "The number of measurements grows with occupied floor area: **1** up to 5,000 sq ft, **2** up to 15,000, **3** up to 25,000, then one more per extra 25,000 sq ft.",
+     "Retail projects may test within **14 days of occupancy**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Measurements by occupied floor area",
+      "color": "eq",
+      "rows": [
+       {
+        "label": "≤ 5,000 sq ft",
+        "value": 1
+       },
+       {
+        "label": "≤ 15,000 sq ft",
+        "value": 2
+       },
+       {
+        "label": "≤ 25,000 sq ft",
+        "value": 3
+       },
+       {
+        "label": "50,000 sq ft",
+        "value": 5
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard breathes easier",
+    "body": [
+     "The mechanical engineer sizes the air handlers for **20%** more outdoor air than the EQp2 minimum in all the office floors: **EQc1 Option 1**.",
+     "Two weeks before move-in, with the system running normally, a lab tests particulates, gases and [[VOC]]s at the required number of spots: **2 points** in EQc5 Option 1. The owner also plans CO₂ and PM2.5 monitors, but they haven't been specified yet."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"EQc1 Option 1 needs 30% more outdoor air.\"",
+      "fix": "15% earns the point; 30% is exemplary performance."
+     },
+     {
+      "trap": "\"Air testing happens a year after occupancy.\"",
+      "fix": "Testing is after construction and before occupancy (retail: within 14 days of occupancy)."
+     },
+     {
+      "trap": "\"Monitors can go at ceiling height.\"",
+      "fix": "Monitors go 3–6 ft (1–2 m) above the floor."
+     },
+     {
+      "trap": "\"Core and Shell can earn EQc5.\"",
+      "fix": "EQc5 is New Construction only."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-eq-l03-q01",
+   "ga-eq-l03-q02",
+   "ga-eq-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "order": 4,
+  "title": "Occupant experience: light, views, sound, comfort",
+  "subtitle": "EQc2, up to 7 points",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Five options, pick and mix",
+    "body": [
+     "EQc2 goes beyond \"good enough\" to spaces people enjoy and can adjust. Options can be combined up to **7 points** (New Construction).",
+     "**Biophilic environment**, **adaptable environment**, **thermal environment**, **sound environment** and **lighting environment**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "eq",
+      "cols": 1,
+      "items": [
+       {
+        "t": "Biophilic environment",
+        "s": "Biophilic design, quality views",
+        "badge": "1–4",
+        "icon": "leaf"
+       },
+       {
+        "t": "Adaptable environment",
+        "s": "Choice, quiet space",
+        "badge": "1",
+        "icon": "people"
+       },
+       {
+        "t": "Thermal environment",
+        "s": "ASHRAE 55-2023",
+        "badge": "1",
+        "icon": "thermo"
+       },
+       {
+        "t": "Sound environment",
+        "s": "Map, then meet criteria",
+        "badge": "1–2",
+        "icon": "sound"
+       },
+       {
+        "t": "Lighting environment",
+        "s": "Glare, quality light, daylight",
+        "badge": "1–6",
+        "icon": "sun"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Quality views",
+    "body": [
+     "Give **75%** of regularly occupied floor area a view outside for **2 points**, **90%** for **3**.",
+     "The glass must have **visible light transmittance above 40%**. The view must include nature, urban landmarks or art, or objects at least **25 ft (7.5 m)** away. Occupants must be within **3 × the head height** of the glazing."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Quality views points",
+      "unit": "%",
+      "max": 100,
+      "color": "eq",
+      "rows": [
+       {
+        "label": "2 points",
+        "value": 75
+       },
+       {
+        "label": "3 points",
+        "value": 90
+       }
+      ],
+      "caption": "Share of regularly occupied floor area with a quality view"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Daylight and electric light",
+    "body": [
+     "**Daylight simulation** (IES LM-83-23): average **sDA300/50%** of **40% = 1 point, 55% = 2, 65% = 3, 75% = 4**. Spaces with **ASE** over 20% need a glare plan.",
+     "Simpler routes: **solar glare** control devices (1), **quality electric lighting** ([[UGR]] 19 or lower, [[CRI]] at least 90) (1), or **30%** of regularly occupied area within **20 ft** of windows (1)."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Daylight simulation points",
+      "unit": "%",
+      "max": 100,
+      "color": "eq",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 40
+       },
+       {
+        "label": "2 points",
+        "value": 55
+       },
+       {
+        "label": "3 points",
+        "value": 65
+       },
+       {
+        "label": "4 points",
+        "value": 75
+       }
+      ],
+      "caption": "Average spatial daylight autonomy (sDA300/50%)"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Sound and thermal comfort",
+    "body": [
+     "**Sound, Path 1 (1 point):** early on, **map acoustic expectations** for each space (noise exposure, comfort, privacy, communication, soundscape). **Path 2 (2 points):** show by calculation, modelling or measurement that the design meets the criteria in **75%** of occupied spaces and all classrooms.",
+     "**Thermal (1 point):** meet **ASHRAE 55-2023** and explain how the design handles seasons, overcooling and different activity levels."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Sound",
+       "tone": "eq",
+       "icon": "sound",
+       "items": [
+        "Path 1: map expectations (1)",
+        "Path 2: meet criteria in 75% (2)"
+       ]
+      },
+      "right": {
+       "title": "Thermal",
+       "tone": "eq",
+       "icon": "thermo",
+       "items": [
+        "ASHRAE 55-2023 (1)",
+        "Seasons, overcooling, activity"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's office floors",
+    "body": [
+     "The floor plate is narrow, so most desks sit near the windows. A daylight model shows an average **sDA300/50% of 58%**: **2 points**. The glazing has visible light transmittance of 55%, and **80%** of regularly occupied area looks out at trees and the old rail viaduct: **2 points** for quality views.",
+     "Every south and west window gets blinds occupants can lower: **1 point** for solar glare. Together that's **5 points** in EQc2."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Quality views need 50% of the floor area.\"",
+      "fix": "75% for 2 points, 90% for 3."
+     },
+     {
+      "trap": "\"Any tinted glass works for views.\"",
+      "fix": "Visible light transmittance must be above 40% and the view preserved; neutral grey, bronze and blue-green tints are fine."
+     },
+     {
+      "trap": "\"Daylight points are based on ASE.\"",
+      "fix": "Points come from average [[sDA]]; [[ASE]] over 20% just needs a glare plan."
+     },
+     {
+      "trap": "\"ASHRAE 62.1 is the thermal comfort standard.\"",
+      "fix": "Thermal comfort is ASHRAE 55; 62.1 is ventilation."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-eq-l04-q01",
+   "ga-eq-l04-q02",
+   "ga-eq-l04-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-eq-l05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "order": 5,
+  "title": "Spaces for everyone, in any weather",
+  "subtitle": "EQc3 Accessibility and Inclusion and EQc4 Resilient Spaces",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "EQc3: start with the code",
+    "body": [
+     "First meet all local accessibility codes (identified in IPp2). Where no code exists, provide at least: **ramps** at accessible routes and regularly used entrances, doors with **32 in (0.86 m)** clear width, and wheelchair-accessible sections at **reception and service counters**.",
+     "Then add **at least 10 strategies** beyond the code, for **1 point**."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "eq",
+      "items": [
+       {
+        "t": "Meet local accessibility code",
+        "s": "Or the three baseline strategies"
+       },
+       {
+        "t": "Add at least 10 strategies",
+        "s": "Beyond the code"
+       }
+      ],
+      "end": "1 point"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Four groups of strategies",
+    "body": [
+     "**Physical diversity:** wave-to-open doors, meeting space for mobility devices. **Safety and ageing:** non-slip floors, visual contrast, closed stair risers.",
+     "**Social health:** lactation pods, all-gender restrooms, adult changing stations, signage in languages spoken by over 5% locally. **Navigation:** wayfinding, symbols, braille, tactile maps."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "eq",
+      "cols": 2,
+      "items": [
+       {
+        "t": "Physical diversity",
+        "icon": "wheelchair"
+       },
+       {
+        "t": "Safety and ageing",
+        "icon": "shield"
+       },
+       {
+        "t": "Social health",
+        "icon": "people"
+       },
+       {
+        "t": "Navigation",
+        "icon": "map"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EQc4: ready for bad days",
+    "body": [
+     "Up to **2 points** from four options:",
+     "**Wildfire smoke** management mode (ASHRAE Guideline 44) and **respiratory disease** mode (ASHRAE 241) are New Construction only. **Thermal safety:** model that the building stays habitable for **two days** without power in peak summer (1) or winter (1). **Operable windows** in **50%** (1) or **75%** (2) of regularly occupied spaces."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "eq",
+      "cols": 2,
+      "items": [
+       {
+        "t": "Wildfire smoke mode",
+        "s": "NC only",
+        "badge": "1",
+        "icon": "flame"
+       },
+       {
+        "t": "Respiratory disease mode",
+        "s": "NC only",
+        "badge": "1",
+        "icon": "shield"
+       },
+       {
+        "t": "Thermal safety in outage",
+        "s": "2 days, heat or cold",
+        "badge": "1–2",
+        "icon": "thermo"
+       },
+       {
+        "t": "Operable windows",
+        "s": "50% or 75%",
+        "badge": "1–2",
+        "icon": "window"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Don't mix these up",
+    "body": [
+     "**EQc4 operable windows** are about air during heat waves or power cuts: 50% or 75% of regularly occupied spaces.",
+     "**EQc2 daylight proximity** is about light: 30% of regularly occupied area within 20 ft of windows."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "EQc4 Operable windows",
+       "tone": "eq",
+       "icon": "window",
+       "items": [
+        "Outdoor air in emergencies",
+        "50% → 1 · 75% → 2"
+       ]
+      },
+      "right": {
+       "title": "EQc2 Daylight proximity",
+       "tone": "eq",
+       "icon": "sun",
+       "items": [
+        "Daylight access",
+        "30% within 20 ft → 1"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard for all",
+    "body": [
+     "The design already meets local accessibility code. The team adds 11 more strategies, including wave-to-open entrance doors, an all-gender accessible restroom on each floor, a lactation pod, tactile warnings at level changes and wayfinding symbols: **EQc3, 1 point**.",
+     "Thermal modelling shows the top floor overheats in a two-day summer outage, so the team adds external shading and designates the shaded ground floor as the thermal safety zone: **1 point** in EQc4."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"EQc3 needs 5 strategies.\"",
+      "fix": "At least 10, beyond the local code."
+     },
+     {
+      "trap": "\"Core and Shell can earn the wildfire smoke option.\"",
+      "fix": "Options 1 and 2 are New Construction only."
+     },
+     {
+      "trap": "\"Thermal safety needs a week-long outage model.\"",
+      "fix": "Two days at peak summer or winter conditions."
+     },
+     {
+      "trap": "\"Operable windows in EQc4 need 30%.\"",
+      "fix": "50% for 1 point, 75% for 2."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-eq-l05-q01",
+   "ga-eq-l05-q02",
+   "ga-eq-l05-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc3 Accessibility and Inclusion"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

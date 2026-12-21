@@ -900,6 +900,237 @@
     "status": "verified"
   },
   {
+    "term": "regularly occupied space",
+    "definition": "An enclosed space where a person typically spends more than one hour of continuous time per day.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQ Overview: Space categorization"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "unoccupied space",
+    "definition": "A space used only occasionally and briefly, such as a mechanical room or egress stairway.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQ Overview: Space categorization"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "minimum efficiency reporting value",
+    "abbr": "MERV",
+    "definition": "A rating of an air filter's ability to capture particles; EQp2 requires MERV 13.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "ASHRAE 62.1",
+    "definition": "The ventilation standard for acceptable indoor air quality in non-residential buildings.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "entryway system",
+    "definition": "A permanent grille, grate or mat at an entrance that captures dirt and particles.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "total volatile organic compounds",
+    "abbr": "TVOC",
+    "definition": "A combined measure of all VOCs in an air sample, used as a screening test.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "PM2.5",
+    "definition": "Fine particulate matter 2.5 micrometres or smaller, which can reach deep into the lungs.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc1; EQc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "breathing zone",
+    "definition": "The part of an occupied space where people breathe; EQc1 Option 1 raises outdoor air delivered there.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc1; EQc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "spatial daylight autonomy",
+    "abbr": "sDA",
+    "definition": "The share of floor area that gets enough daylight (300 lux for 50% of occupied hours in sDA300/50%).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "annual sunlight exposure",
+    "abbr": "ASE",
+    "definition": "The share of floor area getting too much direct sun (1,000 lux for over 250 hours a year), a glare risk.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "visible light transmittance",
+    "abbr": "VLT",
+    "definition": "The share of visible light that passes through glazing; EQc2 needs above 40%.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "biophilic design",
+    "definition": "Design that connects people with nature to support health and well-being.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "unified glare rating",
+    "abbr": "UGR",
+    "definition": "A measure of discomfort glare from lights; EQc2 quality lighting needs 19 or lower.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "color rendering index",
+    "abbr": "CRI",
+    "definition": "How accurately a light source shows colours compared with a reference; EQc2 needs at least 90.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "thermal safety zone",
+    "definition": "A designated area that stays thermally habitable during a power outage.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "management mode",
+    "definition": "A pre-planned way to run building systems during an event such as wildfire smoke or a disease outbreak.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EQc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
     "term": "embodied carbon",
     "definition": "Greenhouse gas emissions from extracting, manufacturing, transporting, installing and disposing of building products.",
     "exam": [
