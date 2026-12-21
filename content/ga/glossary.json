@@ -1405,5 +1405,190 @@
     },
     "lastChecked": "2026-12-21",
     "status": "verified"
+  },
+  {
+    "term": "potable water",
+    "definition": "Water that meets drinking-water quality standards.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WE Overview"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "alternative water",
+    "definition": "Non-potable water sources such as rainwater, graywater, reclaimed water or condensate.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WE Overview; WEc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "gallons per flush",
+    "abbr": "gpf",
+    "definition": "The unit for toilet and urinal water use.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "gallons per minute",
+    "abbr": "gpm",
+    "definition": "The unit for faucet and showerhead flow.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "WaterSense",
+    "definition": "A U.S. EPA label for water-efficient fixtures, recommended in WEp2.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "theoretical irrigation requirement",
+    "abbr": "TIR",
+    "definition": "The calculated water a landscape needs, used to measure irrigation savings (EPA method).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEp2; WEc2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "establishment period",
+    "definition": "The time, up to two years, when new plants may be temporarily watered.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "once-through cooling",
+    "definition": "Using water once to absorb heat and then sending it to drain; not allowed with potable water.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "cycles of concentration",
+    "definition": "How many times cooling tower water is reused before bleed-off, as dissolved minerals build up.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEc2 Option 5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "reclaimed water",
+    "definition": "Treated wastewater supplied for non-potable uses such as irrigation and flushing.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEc2 Option 6"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "graywater",
+    "definition": "Used water from sinks, showers and washing machines (not toilets) that can be treated and reused.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEc2 Option 6"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "submeter",
+    "definition": "A meter that measures water (or energy) use of one subsystem or space, downstream of the main meter.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEc1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "makeup water",
+    "definition": "Water added to a system, like a cooling tower or hot-water loop, to replace losses.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "WEc1; WEp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
   }
 ]

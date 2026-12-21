@@ -1,0 +1,107 @@
+{
+ "exam": "ga",
+ "domain": "we",
+ "title": "Water Efficiency on one page",
+ "blocks": [
+  {
+   "heading": "Why it matters",
+   "points": [
+    "Water is limited: ~2.4 billion people in water-stressed regions (2020).",
+    "Water uses energy: WE is decarbonization as well as ecology.",
+    "9 points NC (8 CS) + 2 prerequisites."
+   ],
+   "diagram": {
+    "id": "compare",
+    "props": {
+     "left": {
+      "title": "Potable",
+      "tone": "we",
+      "items": [
+       "Save it"
+      ]
+     },
+     "right": {
+      "title": "Alternative",
+      "tone": "we",
+      "items": [
+       "Use it safely"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "heading": "WEp2 fixtures",
+   "points": [
+    "Prescriptive: toilet 1.28 gpf, urinal 0.5, public lav 0.5 gpm, private lav 1.5, kitchen 1.8, shower 2.0.",
+    "Or performance: 20% below baseline.",
+    "Dual flush: full flush ≤ 1.28."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "color": "we",
+     "rows": [
+      {
+       "label": "Toilet gpf",
+       "value": 1.28
+      },
+      {
+       "label": "Urinal gpf",
+       "value": 0.5
+      },
+      {
+       "label": "Shower gpm",
+       "value": 2.0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Outdoors and equipment",
+   "points": [
+    "No irrigation after 2-year establishment, or TIR −30% (WEp2).",
+    "WEc2: no irrigation 2; TIR −50% 1, −100% 2.",
+    "No potable once-through cooling; ENERGY STAR appliances."
+   ]
+  },
+  {
+   "heading": "WEc2",
+   "points": [
+    "Option 1 alone, or Options 2–6 combined, up to 8.",
+    "Whole project 30% → 1 ... 65% → 8.",
+    "Fixtures 30/35/40% → 1/2/3. Reuse-ready 1; alternative water 2."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "%",
+     "max": 70,
+     "color": "we",
+     "rows": [
+      {
+       "label": "1 pt",
+       "value": 30
+      },
+      {
+       "label": "5 pts",
+       "value": 50
+      },
+      {
+       "label": "8 pts",
+       "value": 65
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Metering",
+   "points": [
+    "WEp1: whole-project meters, report yearly for 5 years.",
+    "WEc1: submeters (80% fixtures, irrigation, makeup...) or leak detection (50% flush fixtures)."
+   ]
+  }
+ ]
+}

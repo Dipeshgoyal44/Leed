@@ -1,0 +1,1729 @@
+[
+ {
+  "id": "ga-we-l01-q01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "recall",
+  "stem": "How many points does WE offer in BD+C: New Construction?",
+  "options": [
+   {
+    "text": "9",
+    "correct": true,
+    "why": "Right: 8 of them are in WEc2."
+   },
+   {
+    "text": "11",
+    "correct": false,
+    "why": "Wrong: 11 is Sustainable Sites."
+   },
+   {
+    "text": "13",
+    "correct": false,
+    "why": "Wrong: 13 is EQ."
+   },
+   {
+    "text": "15",
+    "correct": false,
+    "why": "Wrong: 15 is LT."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-q02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "recall",
+  "stem": "Which WE item is tagged with all three impact areas?",
+  "options": [
+   {
+    "text": "WEc1 Water Metering and Leak Detection",
+    "correct": true,
+    "why": "Right: decarbonization, quality of life and ecological conservation."
+   },
+   {
+    "text": "WEp1 Water Metering and Reporting",
+    "correct": false,
+    "why": "Wrong: ecological conservation only."
+   },
+   {
+    "text": "WEp2 Minimum Water Efficiency",
+    "correct": false,
+    "why": "Wrong: decarbonization and ecological conservation."
+   },
+   {
+    "text": "WEc2 Enhanced Water Efficiency",
+    "correct": false,
+    "why": "Wrong: decarbonization and ecological conservation."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-q03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "application",
+  "stem": "Why does the Reference Guide link water efficiency to decarbonization?",
+  "options": [
+   {
+    "text": "Treating, distributing and heating water uses energy",
+    "correct": true,
+    "why": "Right: saving water saves that energy."
+   },
+   {
+    "text": "Water vapour is a greenhouse gas from buildings",
+    "correct": false,
+    "why": "Wrong: that's not the reason given."
+   },
+   {
+    "text": "Low-flow fixtures are made from recycled metal",
+    "correct": false,
+    "why": "Wrong: unrelated."
+   },
+   {
+    "text": "It isn't linked",
+    "correct": false,
+    "why": "Wrong: WEp2 and WEc2 are tagged decarbonization."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-q04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "analysis",
+  "stem": "Using the chart, what share of WE's New Construction points is in Enhanced Water Efficiency?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "we",
+    "rows": [
+     {
+      "label": "Enhanced Water Efficiency",
+      "value": 8
+     },
+     {
+      "label": "Metering and Leak Detection",
+      "value": 1
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "8 of 9",
+    "correct": true,
+    "why": "Right: WEc1 holds the other point."
+   },
+   {
+    "text": "1 of 9",
+    "correct": false,
+    "why": "Wrong: that's WEc1."
+   },
+   {
+    "text": "All 9",
+    "correct": false,
+    "why": "Wrong: WEc1 has 1."
+   },
+   {
+    "text": "5 of 9",
+    "correct": false,
+    "why": "Wrong: WEc2 holds 8."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-q05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "recall",
+  "stem": "What is \"potable\" water?",
+  "options": [
+   {
+    "text": "Water treated to drinking-water quality",
+    "correct": true,
+    "why": "Right: WE aims to reduce its use."
+   },
+   {
+    "text": "Rainwater collected from roofs",
+    "correct": false,
+    "why": "Wrong: that's an alternative water source."
+   },
+   {
+    "text": "Water from cooling towers",
+    "correct": false,
+    "why": "Wrong: that's process water."
+   },
+   {
+    "text": "Wastewater",
+    "correct": false,
+    "why": "Wrong: wastewater isn't potable."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-q06",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "recall",
+  "stem": "About how many people lived in water-stressed regions in 2020, according to the WE overview?",
+  "options": [
+   {
+    "text": "2.4 billion",
+    "correct": true,
+    "why": "Right: as cited in the Reference Guide."
+   },
+   {
+    "text": "240 million",
+    "correct": false,
+    "why": "Wrong: the figure is 2.4 billion."
+   },
+   {
+    "text": "8 billion",
+    "correct": false,
+    "why": "Wrong: that's roughly the world population."
+   },
+   {
+    "text": "24 million",
+    "correct": false,
+    "why": "Wrong: far too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-q07",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "level": "analysis",
+  "stem": "Which pair matches impact areas correctly?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "we",
+    "items": [
+     {
+      "t": "WEp1",
+      "s": "Ecological"
+     },
+     {
+      "t": "WEp2",
+      "s": "Decarbonization · ecological"
+     },
+     {
+      "t": "WEc1",
+      "s": "All three"
+     },
+     {
+      "t": "WEc2",
+      "s": "Decarbonization · ecological"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "WEp1: ecological conservation",
+    "correct": true,
+    "why": "Right: WEp1 is tagged ecological conservation only."
+   },
+   {
+    "text": "WEp2: quality of life only",
+    "correct": false,
+    "why": "Wrong: WEp2 is decarbonization and ecological."
+   },
+   {
+    "text": "WEc2: quality of life only",
+    "correct": false,
+    "why": "Wrong: WEc2 is decarbonization and ecological."
+   },
+   {
+    "text": "WEc1: decarbonization only",
+    "correct": false,
+    "why": "Wrong: WEc1 has all three."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "recall",
+  "stem": "What is the WEp2 prescriptive maximum for a toilet?",
+  "options": [
+   {
+    "text": "1.28 gpf",
+    "correct": true,
+    "why": "Right: 4.8 litres per flush."
+   },
+   {
+    "text": "1.6 gpf",
+    "correct": false,
+    "why": "Wrong: that's the performance baseline."
+   },
+   {
+    "text": "0.5 gpf",
+    "correct": false,
+    "why": "Wrong: that's the urinal maximum."
+   },
+   {
+    "text": "2.0 gpf",
+    "correct": false,
+    "why": "Wrong: too high."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "recall",
+  "stem": "Under the WEp2 performance path, how much must aggregate fixture water use fall below the baseline?",
+  "options": [
+   {
+    "text": "20%",
+    "correct": true,
+    "why": "Right: points for further savings come in WEc2."
+   },
+   {
+    "text": "30%",
+    "correct": false,
+    "why": "Wrong: 30% is the first WEc2 threshold."
+   },
+   {
+    "text": "10%",
+    "correct": false,
+    "why": "Wrong: too low."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: too high."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "analysis",
+  "stem": "Using the chart, which fixture has the lowest prescriptive maximum flow rate in gpm?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "we",
+    "rows": [
+     {
+      "label": "Public lavatory",
+      "value": 0.5
+     },
+     {
+      "label": "Private lavatory",
+      "value": 1.5
+     },
+     {
+      "label": "Kitchen faucet",
+      "value": 1.8
+     },
+     {
+      "label": "Showerhead",
+      "value": 2.0
+     }
+    ],
+    "caption": "gpm"
+   }
+  },
+  "options": [
+   {
+    "text": "Public lavatory faucet (0.5 gpm)",
+    "correct": true,
+    "why": "Right: much lower than a private lavatory faucet (1.5 gpm)."
+   },
+   {
+    "text": "Kitchen faucet (1.8 gpm)",
+    "correct": false,
+    "why": "Wrong: higher."
+   },
+   {
+    "text": "Showerhead (2.0 gpm)",
+    "correct": false,
+    "why": "Wrong: the highest."
+   },
+   {
+    "text": "Private lavatory faucet (1.5 gpm)",
+    "correct": false,
+    "why": "Wrong: three times the public faucet."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "application",
+  "stem": "A dual-flush toilet uses 1.6 gallons for a full flush and 0.8 for a half flush. Does it meet the WEp2 prescriptive path?",
+  "options": [
+   {
+    "text": "No: the full flush must be 1.28 gpf or less",
+    "correct": true,
+    "why": "Right: averaging the two flushes isn't allowed."
+   },
+   {
+    "text": "Yes: the average is 1.2 gpf",
+    "correct": false,
+    "why": "Wrong: a weighted average can't be used."
+   },
+   {
+    "text": "Yes: dual-flush toilets are exempt",
+    "correct": false,
+    "why": "Wrong: they're covered."
+   },
+   {
+    "text": "Only if it's WaterSense labelled",
+    "correct": false,
+    "why": "Wrong: the full-flush limit still applies."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "recall",
+  "stem": "What is the WEp2 prescriptive maximum for a showerhead?",
+  "options": [
+   {
+    "text": "2.0 gpm",
+    "correct": true,
+    "why": "Right: the baseline is 2.5 gpm."
+   },
+   {
+    "text": "2.5 gpm",
+    "correct": false,
+    "why": "Wrong: that's the baseline."
+   },
+   {
+    "text": "1.5 gpm",
+    "correct": false,
+    "why": "Wrong: that's a private lavatory faucet."
+   },
+   {
+    "text": "1.28 gpm",
+    "correct": false,
+    "why": "Wrong: 1.28 is the toilet, in gpf."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q06",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "analysis",
+  "stem": "Compare the columns. By how much is the prescriptive urinal maximum lower than the baseline?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "Baseline",
+     "tone": "muted",
+     "items": [
+      "Toilet 1.6 gpf",
+      "Urinal 1.0 gpf",
+      "Shower 2.5 gpm"
+     ]
+    },
+    "right": {
+     "title": "Prescriptive max",
+     "tone": "we",
+     "items": [
+      "Toilet 1.28 gpf",
+      "Urinal 0.5 gpf",
+      "Shower 2.0 gpm"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "Half: 0.5 gpf vs 1.0 gpf",
+    "correct": true,
+    "why": "Right: the biggest relative cut of the three shown."
+   },
+   {
+    "text": "It's the same",
+    "correct": false,
+    "why": "Wrong: 0.5 is lower than 1.0."
+   },
+   {
+    "text": "0.28 gpf lower",
+    "correct": false,
+    "why": "Wrong: that's roughly the toilet difference (1.6 vs 1.28 is 0.32)."
+   },
+   {
+    "text": "Two-thirds lower",
+    "correct": false,
+    "why": "Wrong: it's half."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q07",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "recall",
+  "stem": "Which label does WEp2 recommend for fixtures in the U.S. and Canada?",
+  "options": [
+   {
+    "text": "WaterSense",
+    "correct": true,
+    "why": "Right: available for toilets, urinals, private faucets and showerheads."
+   },
+   {
+    "text": "ENERGY STAR",
+    "correct": false,
+    "why": "Wrong: ENERGY STAR applies to appliances like clothes washers."
+   },
+   {
+    "text": "Green-e",
+    "correct": false,
+    "why": "Wrong: that's renewable energy."
+   },
+   {
+    "text": "FSC",
+    "correct": false,
+    "why": "Wrong: that's wood certification."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-q08",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "level": "recall",
+  "stem": "Which fixtures does WEp2's fixture requirement cover?",
+  "options": [
+   {
+    "text": "All new and existing fixtures and fittings in the project boundary",
+    "correct": true,
+    "why": "Right: existing ones are included."
+   },
+   {
+    "text": "New fixtures only",
+    "correct": false,
+    "why": "Wrong: existing fixtures count too."
+   },
+   {
+    "text": "Only toilets and urinals",
+    "correct": false,
+    "why": "Wrong: faucets and showers too."
+   },
+   {
+    "text": "Only fixtures in tenant spaces",
+    "correct": false,
+    "why": "Wrong: Core and Shell covers the base building."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "recall",
+  "stem": "How long may temporary irrigation run under the WEp2 and WEc2 \"no irrigation\" option?",
+  "options": [
+   {
+    "text": "Up to two years, for plant establishment",
+    "correct": true,
+    "why": "Right: no permanent system after that."
+   },
+   {
+    "text": "Up to five years",
+    "correct": false,
+    "why": "Wrong: the maximum is two years."
+   },
+   {
+    "text": "Not at all",
+    "correct": false,
+    "why": "Wrong: an establishment period is allowed."
+   },
+   {
+    "text": "Indefinitely if using rainwater",
+    "correct": false,
+    "why": "Wrong: that would be permanent irrigation."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "recall",
+  "stem": "What minimum reduction in the theoretical irrigation requirement does WEp2 Option 2 require?",
+  "options": [
+   {
+    "text": "30%",
+    "correct": true,
+    "why": "Right: through plant species and irrigation efficiency."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: 50% is the first WEc2 threshold."
+   },
+   {
+    "text": "20%",
+    "correct": false,
+    "why": "Wrong: 20% is the fixture performance path."
+   },
+   {
+    "text": "100%",
+    "correct": false,
+    "why": "Wrong: 100% earns 2 points in WEc2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "analysis",
+  "stem": "A landscape design cuts the TIR by 55%. Using the scale, what does it achieve?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "ticks": [
+     0,
+     30,
+     50,
+     100
+    ],
+    "marker": 55,
+    "segments": [
+     {
+      "from": 0,
+      "to": 30,
+      "label": "Fails",
+      "tone": "bad"
+     },
+     {
+      "from": 30,
+      "to": 50,
+      "label": "WEp2",
+      "tone": "muted"
+     },
+     {
+      "from": 50,
+      "to": 100,
+      "label": "1 point",
+      "tone": "we"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Meets WEp2 and earns 1 point in WEc2",
+    "correct": true,
+    "why": "Right: over 30% meets WEp2; 50% earns 1 point."
+   },
+   {
+    "text": "Meets WEp2 only",
+    "correct": false,
+    "why": "Wrong: 55% clears the 50% WEc2 threshold."
+   },
+   {
+    "text": "2 points in WEc2",
+    "correct": false,
+    "why": "Wrong: 2 points needs 100% or no irrigation."
+   },
+   {
+    "text": "Fails WEp2",
+    "correct": false,
+    "why": "Wrong: 55% is above 30%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "recall",
+  "stem": "Which process is prohibited by WEp2?",
+  "options": [
+   {
+    "text": "Once-through cooling with potable water",
+    "correct": true,
+    "why": "Right: for any equipment that rejects heat."
+   },
+   {
+    "text": "Cooling towers",
+    "correct": false,
+    "why": "Wrong: allowed, with meters, controllers, alarms and drift eliminators."
+   },
+   {
+    "text": "Commercial dishwashers",
+    "correct": false,
+    "why": "Wrong: allowed if they meet the limits."
+   },
+   {
+    "text": "Ice machines",
+    "correct": false,
+    "why": "Wrong: allowed if ENERGY STAR and air-cooled or closed-loop."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "recall",
+  "stem": "What maximum flow rate does WEp2 set for pre-rinse spray valves?",
+  "options": [
+   {
+    "text": "1.3 gpm",
+    "correct": true,
+    "why": "Right: 4.9 lpm."
+   },
+   {
+    "text": "2.2 gpm",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "0.5 gpm",
+    "correct": false,
+    "why": "Wrong: that's a public lavatory faucet."
+   },
+   {
+    "text": "1.8 gpm",
+    "correct": false,
+    "why": "Wrong: that's a kitchen faucet."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q06",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "analysis",
+  "stem": "In the cooling tower cycle shown, what does WEc2 Option 5 reward?",
+  "diagram": {
+   "id": "cycle",
+   "props": {
+    "color": "we",
+    "centre": "Cooling tower",
+    "items": [
+     "Warm water in",
+     "Evaporation",
+     "Minerals concentrate",
+     "Bleed-off and makeup"
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Running more cycles of concentration without exceeding water quality limits",
+    "correct": true,
+    "why": "Right: fewer bleed-offs means less makeup water."
+   },
+   {
+    "text": "Running fewer cycles",
+    "correct": false,
+    "why": "Wrong: more cycles saves water."
+   },
+   {
+    "text": "Removing the drift eliminator",
+    "correct": false,
+    "why": "Wrong: drift eliminators are required."
+   },
+   {
+    "text": "Using once-through cooling instead",
+    "correct": false,
+    "why": "Wrong: that's prohibited with potable water."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q07",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "application",
+  "stem": "A project keeps its existing commercial dishwasher. What does WEp2 say?",
+  "options": [
+   {
+    "text": "Existing appliances and equipment can be excluded",
+    "correct": true,
+    "why": "Right: the rules apply to newly installed equipment."
+   },
+   {
+    "text": "It must be replaced with ENERGY STAR",
+    "correct": false,
+    "why": "Wrong: existing equipment can be excluded."
+   },
+   {
+    "text": "The project fails WEp2",
+    "correct": false,
+    "why": "Wrong: it doesn't."
+   },
+   {
+    "text": "It must be fitted with a meter",
+    "correct": false,
+    "why": "Wrong: not a WEp2 requirement for existing appliances."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-q08",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "level": "recall",
+  "stem": "How many WEc2 points does a no-irrigation landscape earn in New Construction?",
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: Option 4 Path 1."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 point is for a 50% TIR reduction."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 is Core and Shell."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: it's rewarded."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "recall",
+  "stem": "In WEc2, which options can be combined?",
+  "options": [
+   {
+    "text": "Any combination of Options 2–6; Option 1 is used on its own",
+    "correct": true,
+    "why": "Right: Option 1 is the whole-project alternative."
+   },
+   {
+    "text": "Option 1 with any other option",
+    "correct": false,
+    "why": "Wrong: Option 1 can't be combined."
+   },
+   {
+    "text": "Only Options 1 and 2",
+    "correct": false,
+    "why": "Wrong: they're alternatives."
+   },
+   {
+    "text": "None; pick one option",
+    "correct": false,
+    "why": "Wrong: Options 2–6 can be combined."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "analysis",
+  "stem": "A whole-project model (Option 1) shows 50% savings with no alternative water. Using the chart, how many points?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "%",
+    "max": 70,
+    "color": "we",
+    "rows": [
+     {
+      "label": "1 point",
+      "value": 30
+     },
+     {
+      "label": "3 points",
+      "value": 40
+     },
+     {
+      "label": "5 points",
+      "value": 50
+     },
+     {
+      "label": "7 points",
+      "value": 60
+     },
+     {
+      "label": "8 points",
+      "value": 65
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "5",
+    "correct": true,
+    "why": "Right: 30% = 1, then 1 point per 5%."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: 6 needs 55%, or 50% with alternative water."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 4 is for 45%."
+   },
+   {
+    "text": "8",
+    "correct": false,
+    "why": "Wrong: 8 needs 65%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "recall",
+  "stem": "What fixture savings earns 1 point in WEc2 Option 2?",
+  "options": [
+   {
+    "text": "30% below the WEp2 baseline",
+    "correct": true,
+    "why": "Right: 35% earns 2, 40% earns 3."
+   },
+   {
+    "text": "20%",
+    "correct": false,
+    "why": "Wrong: that's the prerequisite."
+   },
+   {
+    "text": "25%",
+    "correct": false,
+    "why": "Wrong: the first threshold is 30%."
+   },
+   {
+    "text": "40%",
+    "correct": false,
+    "why": "Wrong: 40% earns 3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "recall",
+  "stem": "What does WEc2 Option 6 Path 2 (2 points) require?",
+  "options": [
+   {
+    "text": "Using an on-site water reuse system or municipal reclaimed water for one or more end uses",
+    "correct": true,
+    "why": "Right: Path 1 reuse-ready earns 1."
+   },
+   {
+    "text": "Installing piping so reclaimed water can reach end uses later",
+    "correct": false,
+    "why": "Wrong: that's reuse-ready (Path 1)."
+   },
+   {
+    "text": "Buying bottled water",
+    "correct": false,
+    "why": "Wrong: not alternative water."
+   },
+   {
+    "text": "Metering potable water",
+    "correct": false,
+    "why": "Wrong: that's WEp1/WEc1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "application",
+  "stem": "A café in the building serves 60 meals a day. Can the team use the commercial kitchen table in WEc2 Option 3?",
+  "options": [
+   {
+    "text": "No: the kitchen must serve at least 100 meals per day",
+    "correct": true,
+    "why": "Right: below that, the table doesn't apply."
+   },
+   {
+    "text": "Yes: any commercial kitchen qualifies",
+    "correct": false,
+    "why": "Wrong: there's a 100-meal threshold."
+   },
+   {
+    "text": "Yes, if it has a dishwasher",
+    "correct": false,
+    "why": "Wrong: the meal threshold still applies."
+   },
+   {
+    "text": "Only in Core and Shell",
+    "correct": false,
+    "why": "Wrong: the threshold applies to both."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q06",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "analysis",
+  "stem": "A project uses Options 2–6: fixtures 36% (Option 2), no irrigation (Option 4) and a reuse-ready system (Option 6 Path 1). Using the diagrams, how many WEc2 points?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "we",
+    "items": [
+     {
+      "t": "Fixtures: 30% / 35% / 40%",
+      "tag": "1 / 2 / 3"
+     },
+     {
+      "t": "No irrigation",
+      "tag": "2"
+     },
+     {
+      "t": "Reuse-ready",
+      "tag": "1"
+     },
+     {
+      "t": "Alternative water in use",
+      "tag": "2"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "5",
+    "correct": true,
+    "why": "Right: 2 + 2 + 1."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: reuse-ready is 1 point, not 2."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 36% fixture savings earns 2."
+   },
+   {
+    "text": "8",
+    "correct": false,
+    "why": "Wrong: the options add to 5."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q07",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "recall",
+  "stem": "What is the maximum number of WEc2 points in BD+C: New Construction?",
+  "options": [
+   {
+    "text": "8",
+    "correct": true,
+    "why": "Right: Core and Shell is 7."
+   },
+   {
+    "text": "9",
+    "correct": false,
+    "why": "Wrong: 9 is all of WE."
+   },
+   {
+    "text": "10",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "5",
+    "correct": false,
+    "why": "Wrong: too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-q08",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "level": "recall",
+  "stem": "Which end uses are eligible for water reuse in WEc2 Option 6?",
+  "options": [
+   {
+    "text": "Irrigation, flush fixtures, makeup water and other process water",
+    "correct": true,
+    "why": "Right: as listed for both paths."
+   },
+   {
+    "text": "Drinking fountains",
+    "correct": false,
+    "why": "Wrong: not an eligible end use."
+   },
+   {
+    "text": "Showers only",
+    "correct": false,
+    "why": "Wrong: not listed."
+   },
+   {
+    "text": "Kitchen sinks",
+    "correct": false,
+    "why": "Wrong: not listed."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "recall",
+  "stem": "For how long must a project commit to sharing whole-project water data with USGBC under WEp1?",
+  "options": [
+   {
+    "text": "At least annually for five years, or until ownership or lessee changes",
+    "correct": true,
+    "why": "Right: that's the WEp1 commitment."
+   },
+   {
+    "text": "Monthly for one year",
+    "correct": false,
+    "why": "Wrong: it's at least yearly for five years."
+   },
+   {
+    "text": "Once, at certification",
+    "correct": false,
+    "why": "Wrong: it continues for five years."
+   },
+   {
+    "text": "For the life of the building",
+    "correct": false,
+    "why": "Wrong: five years or until a change of ownership."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "recall",
+  "stem": "Which subsystem must be submetered under WEc1 Option 1 only if it meets a size threshold?",
+  "options": [
+   {
+    "text": "Commercial kitchen: at least 100 meals per day",
+    "correct": true,
+    "why": "Right: laundry also has a threshold (120,000 lb a year)."
+   },
+   {
+    "text": "Irrigation",
+    "correct": false,
+    "why": "Wrong: irrigation has no size threshold."
+   },
+   {
+    "text": "Makeup water systems",
+    "correct": false,
+    "why": "Wrong: each makeup water system is metered."
+   },
+   {
+    "text": "Indoor plumbing fixtures",
+    "correct": false,
+    "why": "Wrong: systems serving 80% of fixtures are always required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "recall",
+  "stem": "How must WEp1 treat alternative water sources?",
+  "options": [
+   {
+    "text": "Meter them separately from municipally supplied potable water",
+    "correct": true,
+    "why": "Right: so each source is reported."
+   },
+   {
+    "text": "Ignore them",
+    "correct": false,
+    "why": "Wrong: they're included."
+   },
+   {
+    "text": "Combine them with potable water on one meter",
+    "correct": false,
+    "why": "Wrong: they're metered separately."
+   },
+   {
+    "text": "Report them only if over 50%",
+    "correct": false,
+    "why": "Wrong: there's no such threshold."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "analysis",
+  "stem": "Using the diagram, which order matches how a WEc1 leak detection system should work?",
+  "diagram": {
+   "id": "steps",
+   "props": {
+    "color": "we",
+    "items": [
+     {
+      "t": "Sense"
+     },
+     {
+      "t": "Alarm"
+     },
+     {
+      "t": "Act"
+     }
+    ],
+    "numbered": false
+   }
+  },
+  "options": [
+   {
+    "text": "Sense abnormal flow → raise an alarm → act on the action plan",
+    "correct": true,
+    "why": "Right: detection, alarm and a plan to fix it."
+   },
+   {
+    "text": "Alarm → sense → act",
+    "correct": false,
+    "why": "Wrong: sensing comes first."
+   },
+   {
+    "text": "Act → sense → alarm",
+    "correct": false,
+    "why": "Wrong: action follows the alarm."
+   },
+   {
+    "text": "Sense → act → alarm",
+    "correct": false,
+    "why": "Wrong: the alarm prompts action."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "recall",
+  "stem": "What share of indoor fixtures must submetered systems serve in WEc1 Option 1?",
+  "options": [
+   {
+    "text": "At least 80%",
+    "correct": true,
+    "why": "Right: fixtures from WEp2; janitor sinks and bottle fillers are optional."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: 50% is the flush fixture share for leak detection."
+   },
+   {
+    "text": "100%",
+    "correct": false,
+    "why": "Wrong: 80% is enough."
+   },
+   {
+    "text": "25%",
+    "correct": false,
+    "why": "Wrong: too low."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q06",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "application",
+  "stem": "A Core and Shell project pursues WEc1 submetering. What extra requirement applies?",
+  "options": [
+   {
+    "text": "Install meters for future tenant spaces, at least one per floor",
+    "correct": true,
+    "why": "Right: so tenants can meter their own use."
+   },
+   {
+    "text": "Install leak sensors on every fixture",
+    "correct": false,
+    "why": "Wrong: that's not the Core and Shell extra."
+   },
+   {
+    "text": "Report to USGBC monthly",
+    "correct": false,
+    "why": "Wrong: not required."
+   },
+   {
+    "text": "Nothing extra",
+    "correct": false,
+    "why": "Wrong: tenant metering is required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-q07",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "level": "analysis",
+  "stem": "Which statement correctly separates WEp1 from WEc1?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "WEp1 (required)",
+     "tone": "we",
+     "items": [
+      "Whole-project meters",
+      "Share data yearly"
+     ]
+    },
+    "right": {
+     "title": "WEc1 (1 point)",
+     "tone": "we",
+     "items": [
+      "Submeters",
+      "OR leak detection"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "WEp1 is required whole-project metering; WEc1 earns 1 point for submeters or leak detection",
+    "correct": true,
+    "why": "Right: as the diagram shows."
+   },
+   {
+    "text": "WEp1 is leak detection; WEc1 is reporting",
+    "correct": false,
+    "why": "Wrong: reversed and incomplete."
+   },
+   {
+    "text": "Both are optional",
+    "correct": false,
+    "why": "Wrong: WEp1 is a prerequisite."
+   },
+   {
+    "text": "WEc1 earns 2 points for doing both options",
+    "correct": false,
+    "why": "Wrong: it's 1 point, either option."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

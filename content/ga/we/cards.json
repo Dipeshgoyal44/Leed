@@ -1,0 +1,390 @@
+[
+ {
+  "id": "ga-we-l01-c01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "front": "WE points",
+  "back": "New Construction 9 · Core and Shell 8 · 2 prerequisites.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-c02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "front": "Potable vs alternative water",
+  "back": "Potable: drinking quality. Alternative: rainwater, reclaimed, reused water.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-c03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "front": "Water–energy link",
+  "back": "Treating, pumping and heating water uses energy, so saving water cuts carbon.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l01-c04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "front": "WE impact areas",
+  "back": "WEp1 ecological · WEp2/WEc2 decarbonization + ecological · WEc1 all three.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-c01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "front": "WEp2 prescriptive maximums",
+  "back": "Toilet 1.28 gpf · urinal 0.5 gpf · public lav 0.5 gpm · private lav 1.5 gpm · kitchen 1.8 gpm · shower 2.0 gpm.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-c02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "front": "WEp2 performance baseline",
+  "back": "Toilet 1.6 · urinal 1.0 · public lav 0.5 · private lav 2.2 · kitchen 2.2 · shower 2.5.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-c03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "front": "WEp2 performance path",
+  "back": "Total fixture water use at least 20% below the baseline.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02-c04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "front": "Dual-flush rule",
+  "back": "Full flush ≤ 1.28 gpf; no weighted average.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-c01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "front": "WEp2 outdoor",
+  "back": "No permanent irrigation after 2-year establishment, or TIR −30% (plants + efficiency).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-c02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "front": "WEc2 Option 4 (NC)",
+  "back": "No irrigation 2 · TIR −50% 1 · TIR −100% 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-c03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "front": "WEp2 equipment",
+  "back": "ENERGY STAR appliances · pre-rinse ≤ 1.3 gpm · kitchen limits · existing excluded.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03-c04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "front": "WEp2 processes",
+  "back": "No potable once-through cooling · no venturi vacuums · cooling towers: meters, conductivity, alarms, drift eliminators.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-c01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "front": "WEc2 structure",
+  "back": "Option 1 alone (whole project) OR any combination of Options 2–6. Max 8 NC, 7 CS.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-c02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "front": "WEc2 Option 1 (NC)",
+  "back": "30% → 1, +1 per 5%, 60% → 7, 65% → 8. Alternative water adds 1 at each step.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-c03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "front": "WEc2 Option 2",
+  "back": "Fixtures 30% → 1 · 35% → 2 · 40% → 3.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04-c04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "front": "WEc2 Option 6",
+  "back": "Reuse-ready 1 · alternative water in use (on-site or municipal reclaimed) 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-c01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "front": "WEp1",
+  "back": "Whole-project meters (alternative water separate) · data access · share with USGBC yearly for 5 years.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-c02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "front": "WEc1 Option 1 submeters",
+  "back": "Indoor fixtures ≥ 80% · irrigation · each makeup water · kitchen 100+ meals/day · laundry 120,000+ lb/yr · hourly data.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-c03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "front": "WEc1 Option 2 leak detection",
+  "back": "Irrigation entry · ≥ 50% of flush fixtures · each makeup water · alarm · action plan.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05-c04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "front": "WEc1 points",
+  "back": "1 point: Option 1 OR Option 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

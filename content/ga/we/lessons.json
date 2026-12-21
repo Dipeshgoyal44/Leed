@@ -1,0 +1,966 @@
+[
+ {
+  "id": "ga-we-l01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Why water matters",
+  "subtitle": "Scarcity, energy and where WE's points sit",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "A limited resource",
+    "body": [
+     "v5 treats water as **valuable and limited**. The Reference Guide notes about **2.4 billion people** lived in water-stressed regions in 2020, and climate change and population growth make it worse.",
+     "[[WE]] asks projects to save **potable** (drinking-quality) water and to use **alternative water** (such as rainwater or reclaimed water) where it's safe."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Potable water",
+       "tone": "we",
+       "icon": "faucet",
+       "items": [
+        "Treated to drinking quality",
+        "Save it wherever possible"
+       ]
+      },
+      "right": {
+       "title": "Alternative water",
+       "tone": "we",
+       "icon": "water",
+       "items": [
+        "Rainwater, reclaimed, reused",
+        "For flushing, irrigation, process"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Water is energy too",
+    "body": [
+     "Treating, pumping and heating water uses energy. The guide's example: running a faucet for **five minutes** uses about as much energy as a **60-watt bulb for 14 hours**.",
+     "So saving water also cuts carbon. That's why most [[WE]] items are tagged **decarbonization** as well as **ecological conservation**."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "we",
+      "title": "Energy along the water's path",
+      "items": [
+       {
+        "t": "Treatment",
+        "icon": "gear"
+       },
+       {
+        "t": "Pumping and distribution",
+        "icon": "bolt"
+       },
+       {
+        "t": "Heating in the building",
+        "icon": "flame"
+       },
+       {
+        "t": "Wastewater treatment",
+        "icon": "recycle"
+       }
+      ],
+      "numbered": false
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Where WE's points sit",
+    "body": [
+     "In [[BD+C]]: New Construction, [[WE]] has **2 prerequisites** and **9 points** (Core and Shell: 8).",
+     "**WEc2 Enhanced Water Efficiency** holds **8** of them; **WEc1 Water Metering and Leak Detection** holds 1."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "WE credits, New Construction points",
+      "color": "we",
+      "rows": [
+       {
+        "label": "Enhanced Water Efficiency",
+        "value": 8,
+        "highlight": true
+       },
+       {
+        "label": "Water Metering and Leak Detection",
+        "value": 1
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Impact areas in WE",
+    "body": [
+     "**WEp1** metering: ecological conservation. **WEp2** and **WEc2** efficiency: decarbonization and ecological conservation.",
+     "**WEc1** metering and leak detection is the only [[WE]] item tagged with **all three** impact areas."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "we",
+      "items": [
+       {
+        "t": "WEp1 Metering and Reporting",
+        "s": "Ecological conservation",
+        "color": "eco"
+       },
+       {
+        "t": "WEp2 Minimum Efficiency",
+        "s": "Decarbonization · ecological",
+        "color": "decarb"
+       },
+       {
+        "t": "WEc1 Metering and Leak Detection",
+        "s": "All three",
+        "color": "qol"
+       },
+       {
+        "t": "WEc2 Enhanced Efficiency",
+        "s": "Decarbonization · ecological",
+        "color": "decarb"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's water brief",
+    "body": [
+     "Hollin Yard's city has had hosepipe bans three summers running. The client wants the building to use as little mains water as possible.",
+     "The plan: efficient fixtures inside, planting that needs no irrigation, rainwater from the roof for toilet flushing, and meters that show tenants where water goes."
+    ],
+    "table": {
+     "caption": "Plan to credits",
+     "head": [
+      "Idea",
+      "Where it lands"
+     ],
+     "rows": [
+      [
+       "Efficient fixtures",
+       "WEp2, WEc2"
+      ],
+      [
+       "No irrigation",
+       "WEp2, WEc2"
+      ],
+      [
+       "Rainwater for flushing",
+       "WEc2"
+      ],
+      [
+       "Meters and leak alarms",
+       "WEp1, WEc1"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"WE is worth 11 points.\"",
+      "fix": "9 in New Construction, 8 in Core and Shell. 11 is [[SS]]."
+     },
+     {
+      "trap": "\"Water efficiency is only about ecology.\"",
+      "fix": "Treating, moving and heating water uses energy, so it's decarbonization too."
+     },
+     {
+      "trap": "\"Alternative water means bottled water.\"",
+      "fix": "It means non-potable sources like rainwater, graywater or reclaimed water."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-we-l01-q01",
+   "ga-we-l01-q02",
+   "ga-we-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Water Efficiency: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "Fixtures: the prerequisite",
+  "subtitle": "WEp2 Minimum Fixture and Fittings Efficiency",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Two ways to comply",
+    "body": [
+     "**Option 1 Prescriptive:** no fixture or fitting exceeds the maximum flush or flow rate in the table.",
+     "**Option 2 Performance:** calculate the whole project's fixture water use and show at least **20% less** than the baseline."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Option 1 Prescriptive",
+       "tone": "we",
+       "icon": "clipboard",
+       "items": [
+        "Every fixture under its max rate"
+       ]
+      },
+      "right": {
+       "title": "Option 2 Performance",
+       "tone": "we",
+       "icon": "chart",
+       "items": [
+        "20% less than baseline, in total"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "The prescriptive maximums",
+    "body": [
+     "**Toilet 1.28 gpf · urinal 0.5 gpf · public lavatory faucet 0.5 gpm · private lavatory faucet 1.5 gpm · kitchen faucet 1.8 gpm · showerhead 2.0 gpm.**",
+     "**WaterSense**-labelled fixtures are recommended in the U.S. and Canada. Dual-flush toilets: the **full** flush must be 1.28 [[gpf]] or less; no averaging."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "WEp2 prescriptive maximums",
+      "color": "we",
+      "unit": "",
+      "rows": [
+       {
+        "label": "Toilet (gpf)",
+        "value": 1.28
+       },
+       {
+        "label": "Urinal (gpf)",
+        "value": 0.5
+       },
+       {
+        "label": "Public lavatory (gpm)",
+        "value": 0.5
+       },
+       {
+        "label": "Private lavatory (gpm)",
+        "value": 1.5
+       },
+       {
+        "label": "Kitchen faucet (gpm)",
+        "value": 1.8
+       },
+       {
+        "label": "Showerhead (gpm)",
+        "value": 2.0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "The performance baseline",
+    "body": [
+     "The baseline rates are higher: **toilet 1.6 gpf, urinal 1.0 gpf, public lavatory 0.5 gpm, private lavatory and kitchen 2.2 gpm, shower 2.5 gpm**.",
+     "Mixing low-flow and very-low-flow fixtures is fine, as long as the total is **20%** below this baseline."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Baseline",
+       "tone": "muted",
+       "items": [
+        "Toilet 1.6 gpf",
+        "Urinal 1.0 gpf",
+        "Shower 2.5 gpm"
+       ]
+      },
+      "right": {
+       "title": "Prescriptive max",
+       "tone": "we",
+       "items": [
+        "Toilet 1.28 gpf",
+        "Urinal 0.5 gpf",
+        "Shower 2.0 gpm"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Units and scope",
+    "body": [
+     "**gpf** = gallons per flush (toilets, urinals). **gpm** = gallons per minute (faucets, showers).",
+     "The rule covers **all new and existing** fixtures and fittings in the project boundary. Core and Shell covers the base building and passes fixture information to tenants in the **tenant guidelines**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "we",
+      "cols": 2,
+      "items": [
+       {
+        "t": "gpf",
+        "s": "Toilets, urinals",
+        "icon": "drop"
+       },
+       {
+        "t": "gpm",
+        "s": "Faucets, showers",
+        "icon": "faucet"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's restrooms",
+    "body": [
+     "The plumber's first schedule has 1.6 [[gpf]] toilets, which would fail the prescriptive path. The team swaps them for 1.1 gpf WaterSense models and specifies 0.35 [[gpm]] public faucets.",
+     "Every fixture is now under its maximum, so WEp2 is met by **Option 1**. They also run the performance calculation for WEc2, since the fixtures beat the baseline by much more than 20%."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Dual-flush toilets can average the two flushes.\"",
+      "fix": "The full-flush volume must be 1.28 [[gpf]] or less; no weighted average."
+     },
+     {
+      "trap": "\"The performance path needs 30% savings.\"",
+      "fix": "WEp2 needs 20%. 30% and up earns points in WEc2."
+     },
+     {
+      "trap": "\"Existing fixtures are exempt.\"",
+      "fix": "WEp2 covers all new and existing fixtures and fittings in the boundary."
+     },
+     {
+      "trap": "\"Showerheads are measured in gpf.\"",
+      "fix": "Showers and faucets are [[gpm]]; toilets and urinals are gpf."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-we-l02-q01",
+   "ga-we-l02-q02",
+   "ga-we-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Outdoors and equipment",
+  "subtitle": "WEp2 outdoor and equipment rules, WEc2 outdoor water",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Outdoor water in WEp2",
+    "body": [
+     "**Option 1 No irrigation:** show the landscape doesn't need permanent irrigation beyond a **two-year establishment period**.",
+     "**Option 2 Efficient irrigation:** cut the **theoretical irrigation requirement (TIR)** by at least **30%** from the baseline, through **plant choice** and **irrigation efficiency** (EPA method)."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "No irrigation",
+       "tone": "we",
+       "icon": "leaf",
+       "items": [
+        "Temporary watering up to 2 years only"
+       ]
+      },
+      "right": {
+       "title": "Efficient irrigation",
+       "tone": "we",
+       "icon": "drop",
+       "items": [
+        "TIR at least 30% below baseline",
+        "Plants + system efficiency"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Going further: WEc2 outdoor",
+    "body": [
+     "WEc2 Option 4 rewards more: **no irrigation = 2 points**, or cut the [[TIR]] by **50% = 1 point**, **100% = 2 points**.",
+     "Native and adapted plants need less water, so they're the first step."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "ticks": [
+       0,
+       30,
+       50,
+       100
+      ],
+      "segments": [
+       {
+        "from": 0,
+        "to": 30,
+        "label": "Fails WEp2",
+        "tone": "bad"
+       },
+       {
+        "from": 30,
+        "to": 50,
+        "label": "WEp2 met",
+        "tone": "muted"
+       },
+       {
+        "from": 50,
+        "to": 100,
+        "label": "WEc2: 1 point",
+        "tone": "we"
+       }
+      ],
+      "top": "Reduction in theoretical irrigation requirement"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Equipment in WEp2",
+    "body": [
+     "Newly installed appliances must meet set standards: **ENERGY STAR** clothes washers, dishwashers and ice machines; **pre-rinse spray valves ≤ 1.3 gpm**; limits for commercial kitchen equipment.",
+     "Processes: **no once-through cooling with potable water**, no water-driven venturi vacuum generators, and **cooling towers** need makeup water meters, conductivity controllers, overflow alarms and efficient drift eliminators."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "we",
+      "cols": 2,
+      "items": [
+       {
+        "t": "ENERGY STAR appliances",
+        "icon": "bolt"
+       },
+       {
+        "t": "Pre-rinse valves ≤ 1.3 gpm",
+        "icon": "faucet"
+       },
+       {
+        "t": "No once-through cooling",
+        "icon": "snow"
+       },
+       {
+        "t": "Cooling tower controls",
+        "icon": "gauge"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Cooling towers, briefly",
+    "body": [
+     "Cooling towers evaporate water to reject heat, and minerals build up in what's left. Each **cycle of concentration** reuses the water before it's flushed out.",
+     "WEc2 Option 5 rewards running **more cycles** without exceeding limits on five water parameters (calcium, alkalinity, silica, chloride, conductivity), or using **alternative water**."
+    ],
+    "diagram": {
+     "id": "cycle",
+     "props": {
+      "color": "we",
+      "centre": "Cooling tower",
+      "items": [
+       "Warm water in",
+       "Evaporation",
+       "Minerals concentrate",
+       "Bleed-off and makeup"
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's courtyard",
+    "body": [
+     "The landscape architect plants the courtyard with native grasses and shrubs. A gardener hand-waters them for the first summer, and after that they need no irrigation system.",
+     "That meets WEp2 **Option 1** and earns **2 points** in WEc2 Option 4. The building's heat pumps are air-source, so there's no cooling tower to worry about."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"No irrigation means no watering ever.\"",
+      "fix": "Temporary irrigation for up to two years of establishment is allowed."
+     },
+     {
+      "trap": "\"Efficient irrigation in WEp2 needs 50%.\"",
+      "fix": "WEp2 needs 30%; 50% earns a point in WEc2."
+     },
+     {
+      "trap": "\"Once-through cooling is fine if the water is metered.\"",
+      "fix": "Once-through cooling with potable water isn't allowed."
+     },
+     {
+      "trap": "\"Existing appliances must be replaced.\"",
+      "fix": "Existing appliances and equipment can be excluded."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-we-l03-q01",
+   "ga-we-l03-q02",
+   "ga-we-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "order": 4,
+  "title": "Enhanced water efficiency",
+  "subtitle": "WEc2: whole project or pick and mix",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Two strategies, up to 8 points",
+    "body": [
+     "Choose **Option 1 Whole-Project Water Use** on its own, **or** combine **Options 2–6**.",
+     "Option 1 models all water use against a baseline. Options 2–6 reward fixtures, appliances, outdoor water, process water and water reuse separately."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Option 1",
+       "tone": "we",
+       "icon": "chart",
+       "items": [
+        "Whole-project model",
+        "1–8 points"
+       ]
+      },
+      "right": {
+       "title": "Options 2–6",
+       "tone": "we",
+       "icon": "clipboard",
+       "items": [
+        "Fixtures 1–3",
+        "Appliances 1–2",
+        "Outdoor 1–2",
+        "Process 1–2",
+        "Reuse 1–2"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 1: whole-project water use",
+    "body": [
+     "Points start at **30% savings = 1 point** and go up one point per **5%**: 35% = 2 ... **60% = 7**, and **65% = 8**.",
+     "Using **alternative water** adds a point at each step (30% with alternative water = 2 points). This approach was made permanent in v5."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Option 1 points",
+      "unit": "%",
+      "max": 70,
+      "color": "we",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 30
+       },
+       {
+        "label": "3 points",
+        "value": 40
+       },
+       {
+        "label": "5 points",
+        "value": 50
+       },
+       {
+        "label": "7 points",
+        "value": 60
+       },
+       {
+        "label": "8 points",
+        "value": 65,
+        "highlight": true
+       }
+      ],
+      "caption": "Reduction from baseline (without alternative water)"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Options 2 and 3",
+    "body": [
+     "**Option 2 Fixtures:** go beyond the WEp2 baseline: **30% = 1, 35% = 2, 40% = 3** points. Alternative water can add savings.",
+     "**Option 3 Appliances and process:** 1 point per equipment table fully met (laundry, kitchen, lab/medical, municipal steam), up to 2. Kitchen equipment only applies if the kitchen serves at least **100 meals a day**; laundry at **120,000 lb a year**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Option 2 fixture points",
+      "unit": "%",
+      "max": 50,
+      "color": "we",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 30
+       },
+       {
+        "label": "2 points",
+        "value": 35
+       },
+       {
+        "label": "3 points",
+        "value": 40
+       }
+      ],
+      "caption": "Reduction from the WEp2 fixture baseline"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 6: water reuse",
+    "body": [
+     "**Path 1 Reuse-ready (1 point):** pipe the building so reclaimed or alternative water can reach end uses later, with space for treatment equipment.",
+     "**Path 2 Alternative water (2 points):** actually use an **on-site reuse system** or **municipal reclaimed water**. Eligible end uses: irrigation, flush fixtures, makeup water (cooling towers, boilers) and other process water."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "we",
+      "items": [
+       {
+        "t": "Collect",
+        "s": "Rainwater, graywater, condensate",
+        "icon": "water"
+       },
+       {
+        "t": "Treat",
+        "s": "To suit the end use",
+        "icon": "gear"
+       },
+       {
+        "t": "Reuse",
+        "s": "Flushing, irrigation, makeup water",
+        "icon": "recycle"
+       }
+      ],
+      "numbered": false
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard adds it up",
+    "body": [
+     "The team chooses **Options 2–6**. Fixtures beat the baseline by **38%**: **2 points**. No irrigation: **2 points**. Roof rainwater feeds every toilet and urinal through an on-site system: **2 points** (Option 6 Path 2).",
+     "That's **6** of WEc2's 8 points. They can't also claim Option 1, because it's either Option 1 or a combination of the others."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Combine Option 1 with Options 2–6 for more points.\"",
+      "fix": "It's Option 1 alone, or any combination of Options 2–6."
+     },
+     {
+      "trap": "\"Option 2 starts at 20%.\"",
+      "fix": "20% is the WEp2 prerequisite; WEc2 Option 2 starts at 30%."
+     },
+     {
+      "trap": "\"Reuse-ready piping earns 2 points.\"",
+      "fix": "Reuse-ready is 1 point; actually using alternative water is 2."
+     },
+     {
+      "trap": "\"Any kitchen counts for Option 3.\"",
+      "fix": "The kitchen table applies only if it serves at least 100 meals a day."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-we-l04-q01",
+   "ga-we-l04-q02",
+   "ga-we-l04-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-we-l05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "order": 5,
+  "title": "Meters and leaks",
+  "subtitle": "WEp1 Water Metering and Reporting and WEc1 Water Metering and Leak Detection",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "WEp1: one meter, shared data",
+    "body": [
+     "Install permanent meters (or use existing ones) for **total water use**, potable and alternative, for the building and grounds. Meter **alternative water separately** from mains water.",
+     "Facility managers or tenants must be able to see the data, and the owner commits to share whole-project water data with **USGBC at least once a year** for **five years** (or until ownership changes)."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "we",
+      "items": [
+       {
+        "t": "Whole-project meters",
+        "s": "Potable and alternative, separately",
+        "icon": "gauge"
+       },
+       {
+        "t": "Data access",
+        "s": "Facility manager and/or tenants",
+        "icon": "eye"
+       },
+       {
+        "t": "Report to USGBC",
+        "s": "At least yearly, for 5 years",
+        "icon": "calendar"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "WEc1 Option 1: submeters",
+    "body": [
+     "Submeter each applicable subsystem: **indoor fixtures** (systems serving at least **80%**), **irrigation**, each **makeup water** system, **commercial kitchens** serving 100+ meals a day, and **laundry** processing 120,000+ lb a year.",
+     "Data must be available in **real time** and recorded at least **hourly**. Core and Shell adds meters for future tenants, at least **one per floor**."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "Submeters",
+      "color": "we",
+      "items": [
+       {
+        "t": "Indoor fixtures ≥ 80%",
+        "icon": "faucet"
+       },
+       {
+        "t": "Irrigation",
+        "icon": "leaf"
+       },
+       {
+        "t": "Makeup water",
+        "icon": "water"
+       },
+       {
+        "t": "Kitchen (100+ meals)",
+        "icon": "flame"
+       },
+       {
+        "t": "Laundry (120,000+ lb)",
+        "icon": "box"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "WEc1 Option 2: leak detection",
+    "body": [
+     "Install flow meters or sensors on **irrigation** (at its point of entry), at least **50% of flush fixtures** (one per restroom is fine) and each **makeup water** system.",
+     "The system must spot abnormal flow or physical leaks and **raise an alarm**. Write an **action plan** for how the manager or tenant will see the data and fix leaks."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "we",
+      "items": [
+       {
+        "t": "Sense",
+        "s": "Abnormal flow or water present",
+        "icon": "magnifier"
+       },
+       {
+        "t": "Alarm",
+        "s": "Real-time alert",
+        "icon": "bolt"
+       },
+       {
+        "t": "Act",
+        "s": "Follow the action plan",
+        "icon": "clipboard"
+       }
+      ],
+      "numbered": false
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Don't mix these up",
+    "body": [
+     "**WEp1** is required: whole-project metering and yearly reporting to [[USGBC]].",
+     "**WEc1** is 1 point: **either** submetering subsystems **or** leak detection, not both."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "WEp1 (required)",
+       "tone": "we",
+       "items": [
+        "Whole-project meters",
+        "Share data yearly, 5 years"
+       ]
+      },
+      "right": {
+       "title": "WEc1 (1 point)",
+       "tone": "we",
+       "items": [
+        "Option 1: submeters",
+        "OR Option 2: leak detection"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's water dashboard",
+    "body": [
+     "The main meter and a separate rainwater meter feed the building management system: **WEp1**. The owner signs the commitment to share yearly totals with [[USGBC]].",
+     "For WEc1 the team chooses **leak detection**: a flow sensor in each restroom block and on the domestic hot-water makeup line, set to text the facilities team if water runs all night."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"WEp1 reporting lasts one year.\"",
+      "fix": "At least annually for five years, or until ownership or lessee changes."
+     },
+     {
+      "trap": "\"Alternative water can share the potable meter.\"",
+      "fix": "Alternative water sources must be metered separately."
+     },
+     {
+      "trap": "\"Leak detection needs a sensor on every toilet.\"",
+      "fix": "At least 50% of flush fixtures; a sensor can serve a group, like a restroom."
+     },
+     {
+      "trap": "\"WEc1 gives a point for each option.\"",
+      "fix": "WEc1 is 1 point: Option 1 or Option 2."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-we-l05-q01",
+   "ga-we-l05-q02",
+   "ga-we-l05-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp1 Water Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]
