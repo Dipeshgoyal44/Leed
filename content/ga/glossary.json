@@ -347,7 +347,7 @@
     ],
     "source": {
       "id": "usgbc-glossary-v5",
-      "where": "project boundary"
+      "where": "LEED boundary"
     },
     "lastChecked": "2026-12-16",
     "status": "verified"
@@ -533,6 +533,370 @@
       "where": "Preface"
     },
     "lastChecked": "2026-12-16",
+    "status": "verified"
+  },
+  {
+    "term": "business as usual (BAU)",
+    "abbr": "BAU",
+    "definition": "In EAp1, the scenario where a building's operations don't change; USGBC projects its carbon emissions over 25 years.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp1 Requirements Explained"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "future source energy",
+    "definition": "Source energy estimated with electric site-to-source factors that assume more renewable generation through 2050; 2.0 for U.S. projects.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "Glossary; EAp2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "ASHRAE 90.1",
+    "definition": "The energy standard behind EAp2: 90.1-2019 (with Addendum cr) or 90.1-2022 before 1 Jan 2028, 90.1-2022 after.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp2 Requirements"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "building performance standard",
+    "abbr": "BPS",
+    "definition": "A local law setting energy or carbon limits for existing buildings; EAp1 asks affected projects to project against its caps.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp1 Requirements"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "commissioning",
+    "abbr": "Cx",
+    "definition": "A quality process that checks building systems are designed, installed and working as the owner requires, from predesign into occupancy.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp3; EAc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "commissioning provider",
+    "abbr": "CxP",
+    "definition": "The person or firm leading commissioning; EAp3 requires experience on at least two comparable projects.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp3 Requirements"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Owner's Project Requirements",
+    "abbr": "OPR",
+    "definition": "A document written or approved by the owner stating the building's functional requirements, expected use and goals.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "Glossary"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Basis of Design",
+    "abbr": "BOD",
+    "definition": "The design team's record of how the design meets the Owner's Project Requirements.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "monitoring-based commissioning",
+    "abbr": "MBCx",
+    "definition": "Ongoing commissioning that uses software and building data to find faults; EAc5 requires at least three years.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc5 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "coefficient of performance",
+    "abbr": "COP",
+    "definition": "Heat (or cooling) delivered divided by energy used. EAc1 requires a weighted average of at least 1.8 for heating and hot water.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "electrification",
+    "definition": "Designing a building to run without burning fuel on site, so its emissions fall as the grid decarbonizes (EAc1).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc1 Intent"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "thermal bridge",
+    "definition": "A part of the envelope (such as a slab edge or balcony) that conducts heat through the insulation; addressed in EAc2 Option 3.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc2 Option 3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "energy recovery ventilation",
+    "abbr": "ERV",
+    "definition": "Recovering heat (and moisture) from exhaust air to pre-condition incoming air; EAc2 needs ≥70% enthalpy or ≥75% sensible recovery.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc2 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "plug and process loads",
+    "abbr": "PPL",
+    "definition": "Energy used by equipment not regulated by the energy code, such as computers, appliances, lifts and kitchen or lab equipment.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "regulated loads",
+    "definition": "Energy uses covered by the energy code: HVAC, lighting and service water heating.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "energy modeling",
+    "definition": "Computer simulation of a building's energy use, compared against an ASHRAE 90.1 Appendix G baseline for EAc3 Option 2.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc3 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "passive design",
+    "definition": "Using form, orientation, shading, insulation and daylight to reduce energy loads before adding systems.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "ga-handbook",
+      "where": "Exam specifications: Energy and Atmosphere"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "renewable energy certificate",
+    "abbr": "REC",
+    "definition": "A tradable certificate representing the environmental attributes of a unit of renewable power; must be retired for the project in EAc4.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Green-e",
+    "definition": "A certification for renewable energy products; Green-e certified off-site supply is Tier 3 in EAc4.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc4 Tier 3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "demand response",
+    "abbr": "DR",
+    "definition": "Reducing or shifting electricity use when the grid asks, usually under a contract; EAc6 Option 2.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc6"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "energy storage",
+    "definition": "Batteries or thermal storage that store energy when it's cheap or clean and release it at peak times; EAc6 Option 1.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAc6 Option 1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "global warming potential",
+    "abbr": "GWP",
+    "definition": "How much a gas warms the atmosphere compared with the same mass of CO₂ (which has a GWP of 1).",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "hydrochlorofluorocarbon",
+    "abbr": "HCFC",
+    "definition": "A refrigerant class (e.g. R-22, R-123) that damages the ozone layer; not allowed in new equipment under EAp5.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "ozone depletion",
+    "definition": "Damage to the stratospheric ozone layer, caused by refrigerants such as HCFCs.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Montreal Protocol",
+    "definition": "International treaty phasing out ozone-depleting substances; its Kigali Amendment phases down high-GWP refrigerants.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "EAp5"
+    },
+    "lastChecked": "2026-12-21",
     "status": "verified"
   }
 ]

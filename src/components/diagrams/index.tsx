@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import type { DiagramRef } from '@/lib/types';
 import * as P from './process';
+import * as G from './generic';
 
 type DiagramComponent = (props: Record<string, unknown>) => React.ReactElement;
 
@@ -37,6 +38,15 @@ export const DIAGRAMS: Record<string, DiagramComponent> = {
   'benefits-grid': P.BenefitsGrid,
   occupants: P.Occupants,
   'average-peak': P.AveragePeak,
+  // Data-driven diagrams used by the other domains (props come from the content JSON).
+  steps: G.Steps as unknown as DiagramComponent,
+  compare: G.Compare as unknown as DiagramComponent,
+  bars: G.Bars as unknown as DiagramComponent,
+  tiles: G.Tiles as unknown as DiagramComponent,
+  scale: G.Scale as unknown as DiagramComponent,
+  hub: G.Hub as unknown as DiagramComponent,
+  rows: G.Rows as unknown as DiagramComponent,
+  cycle: G.Cycle as unknown as DiagramComponent,
 };
 
 /**

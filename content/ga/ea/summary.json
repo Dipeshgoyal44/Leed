@@ -1,0 +1,130 @@
+{
+ "exam": "ga",
+ "domain": "ea",
+ "title": "Energy and Atmosphere on one page",
+ "blocks": [
+  {
+   "heading": "Why it matters",
+   "points": [
+    "Buildings: ~34% of energy demand, ~37% of energy and process carbon.",
+    "Grid electricity gets cleaner; on-site combustion doesn't.",
+    "33 of 110 points (NC); all EA items are decarbonization."
+   ],
+   "diagram": {
+    "id": "compare",
+    "props": {
+     "left": {
+      "title": "Electricity",
+      "tone": "ok",
+      "items": [
+       "Falls as grid decarbonizes"
+      ]
+     },
+     "right": {
+      "title": "On-site fuel",
+      "tone": "bad",
+      "items": [
+       "Stays the same"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "heading": "Five prerequisites",
+   "points": [
+    "EAp1 carbon projection (USGBC's 25-year BAU) and decarbonization plan.",
+    "EAp2 ASHRAE 90.1 (2019 or 2022; 2022 only from 2028).",
+    "EAp3 fundamental commissioning · EAp4 metering and 5-year reporting · EAp5 refrigerants."
+   ],
+   "diagram": {
+    "id": "steps",
+    "props": {
+     "color": "ea",
+     "items": [
+      {
+       "t": "Carbon projection"
+      },
+      {
+       "t": "Minimum efficiency"
+      },
+      {
+       "t": "Commissioning"
+      },
+      {
+       "t": "Metering"
+      },
+      {
+       "t": "Refrigerants"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Three critical steps",
+   "points": [
+    "EAc1 Electrification: no on-site combustion = 5 pts; COP ≥ 1.8.",
+    "EAc2 Reduce Peak Thermal Loads: airtight, heat recovery, thermal bridges, peaks.",
+    "EAc3 Enhanced Energy Efficiency: prescriptive or simulation, up to 10."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "color": "ea",
+     "rows": [
+      {
+       "label": "EAc1",
+       "value": 5
+      },
+      {
+       "label": "EAc2",
+       "value": 5
+      },
+      {
+       "label": "EAc3",
+       "value": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Supply and grid",
+   "points": [
+    "EAc4 Tier 1 on-site · Tier 2 new off-site · Tier 3 Green-e. RECs retired, 10-year contracts.",
+    "EAc6 storage, demand response, automated controls, resilience."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "%",
+     "color": "ea",
+     "max": 50,
+     "rows": [
+      {
+       "label": "Tier 1",
+       "value": 5
+      },
+      {
+       "label": "Tier 2",
+       "value": 20
+      },
+      {
+       "label": "Tier 3",
+       "value": 50
+      }
+     ],
+     "caption": "Share of site energy for 1 point"
+    }
+   }
+  },
+  {
+   "heading": "Commissioning and refrigerants",
+   "points": [
+    "OPR (owner) vs BOD (design team). CxP by end of DD (EAp3) or predesign (EAc5).",
+    "No HCFCs; evaluate GWP > 700; EAc7 benchmarks 700 HVAC, 1,400 HPWH, 300 process."
+   ]
+  }
+ ]
+}

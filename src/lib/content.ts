@@ -1,26 +1,25 @@
 // Content index. Content lives in /content as JSON, separate from code.
-// To add a domain: add its JSON files and list them below.
+// To add a domain: add its JSON files, then run node scripts/gen-content-index.mjs.
 import type { Card, DomainId, DomainSummary, ExamId, GlossaryEntry, Lesson, Question, Source } from './types';
 
 import sourcesJson from '@content/sources.json';
 import glossaryGa from '@content/ga/glossary.json';
-import processLessons from '@content/ga/process/lessons.json';
-import processQuestions from '@content/ga/process/questions.json';
-import processCards from '@content/ga/process/cards.json';
-import processSummary from '@content/ga/process/summary.json';
+import { LESSONS_RAW, QUESTIONS_RAW, CARDS_RAW, SUMMARY_RAW } from './content-index';
+import { GA_DOMAINS } from './domains';
 
 export const SOURCES = sourcesJson as Source[];
 export const GLOSSARY = glossaryGa as GlossaryEntry[];
 
-const LESSONS = [...(processLessons as Lesson[])];
-const QUESTIONS = [...(processQuestions as Question[])];
-const CARDS = [...(processCards as Card[])];
-const SUMMARIES = [processSummary as DomainSummary];
+const LESSONS = LESSONS_RAW as Lesson[];
+const QUESTIONS = QUESTIONS_RAW as Question[];
+const CARDS = CARDS_RAW as Card[];
+const SUMMARIES = (SUMMARY_RAW as (DomainSummary | null)[]).filter((s): s is DomainSummary => !!s);
+const pathIndex = (d: string) => GA_DOMAINS.findIndex((g) => g.id === d);
 
 export const ALL = { lessons: LESSONS, questions: QUESTIONS, cards: CARDS, summaries: SUMMARIES };
 
 export function lessonsFor(exam: ExamId): Lesson[] {
-  return LESSONS.filter((l) => l.exam === exam).sort((a, b) => a.order - b.order);
+  return LESSONS.filter((l) => l.exam === exam).sort((a, b) => pathIndex(a.domain) - pathIndex(b.domain) || a.order - b.order);
 }
 export function questionsFor(exam: ExamId): Question[] {
   return QUESTIONS.filter((q) => q.exam === exam);

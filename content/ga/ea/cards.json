@@ -1,0 +1,494 @@
+[
+ {
+  "id": "ga-ea-l01-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "front": "EA points in BD+C: New Construction",
+  "back": "33 of 110 (the largest category). Core and Shell: 27.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "front": "The three critical decarbonization steps",
+  "back": "Electrification · reduced peak thermal loads · energy efficiency.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "front": "The four additional EA strategies",
+  "back": "Commissioning · renewable energy · grid interactive · refrigerant management.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "front": "Why electrify?",
+  "back": "Grid electricity gets cleaner over time; on-site combustion emissions don't.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "front": "EAp1 in four parts",
+  "back": "Design analysis · site energy estimate · review USGBC's 25-year BAU projection · decarbonization plan.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1; EAp2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "front": "EAp1 decarbonization plan paths",
+  "back": "Path 1: 4–5 points in EAc1 Electrification. Path 2: a plan of max 2 pages over 25 years.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1; EAp2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "front": "EAp2 standard",
+  "back": "ASHRAE 90.1-2019 (with Addendum cr) or 90.1-2022 before 1 Jan 2028; 90.1-2022 after.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1; EAp2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "front": "Future source energy",
+  "back": "A metric assuming a cleaner future grid; U.S. electric site-to-source factor 2.0.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1; EAp2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "front": "OPR vs BOD",
+  "back": "OPR: the owner's requirements. BOD: the design team's explanation of how the design meets them.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3; EAp4; EAc5"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "front": "EAp3 CxP deadline",
+  "back": "Named by the end of design development; experience on 2+ similar projects.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3; EAp4; EAc5"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "front": "EAc5 Enhanced Commissioning",
+  "back": "Independent CxP in predesign. MEP 2 pts, enclosure 1 pt; MBCx 1–2 pts (3+ years).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3; EAp4; EAc5"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "front": "EAp4 reporting",
+  "back": "Monthly energy data, reported to USGBC at least annually for 5 years.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3; EAp4; EAc5"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "front": "EAc1 options (NC)",
+  "back": "Option 1: no on-site combustion, 5 pts. Option 2: space heating 2 + SWH 1 + cooking/process 1 (max 4).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1; EAc2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "front": "COP 1.8",
+  "back": "Heat out ÷ energy in = 1.8. Required weighted average for heating and hot water.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1; EAc2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "front": "EAc2 options",
+  "back": "Airtight + balanced · energy recovery · thermal bridging · peak load reductions. Max 5.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1; EAc2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "front": "EAc1 \"low temperatures\"",
+  "back": "Outdoor air below 20°F (−6.5°C).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1; EAc2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "front": "EAc3 two options",
+  "back": "Option 1 prescriptive (ASHRAE 90.1 Section 11 measures + plug/process). Option 2 energy simulation. Max 10 (NC).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3; Platinum Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "front": "Regulated vs plug & process loads",
+  "back": "Regulated: HVAC, lighting, hot water. Plug & process: computers, appliances, lifts, kitchen, labs.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3; Platinum Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "front": "Order of energy strategies",
+  "back": "Reduce loads → efficient systems → renewables.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3; Platinum Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "front": "EAc3 for Platinum",
+  "back": "New Construction 8 of 10 points; Core and Shell 5 of 7.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3; Platinum Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "front": "EAc4 tiers",
+  "back": "T1 on site/campus/social impact · T2 new off-site electricity · T3 Green-e or equivalent.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4; EAc6"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "front": "1 point in EAc4 (NC)",
+  "back": "5% Tier 1 · 20% Tier 2 · 50% Tier 3. 100% Tier 1/2 = 5 points.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4; EAc6"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "front": "RECs",
+  "back": "Renewable energy certificates must be retired for the project. Contracts 10 years.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4; EAc6"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "front": "EAc6 Grid Interactive",
+  "back": "Storage · demand response · automated demand management · power resilience. Max 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4; EAc6"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-c01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "front": "GWP",
+  "back": "Warming effect compared with the same mass of CO₂ (CO₂ = 1).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5; EAc7"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-c02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "front": "EAp5 Option 2",
+  "back": "Inventory · no HCFCs in new equipment · evaluate alternatives if GWP > 700 · leak check before substantial completion.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5; EAc7"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-c03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "front": "EAp5 small-unit exception",
+  "back": "Equipment under 0.5 lb (225 g) of refrigerant, like a household fridge, doesn't stop Option 1.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5; EAc7"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-c04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "front": "EAc7 GWP benchmarks",
+  "back": "HVAC 700 · heat-pump water heaters 1,400 · other process refrigeration 300.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5; EAc7"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

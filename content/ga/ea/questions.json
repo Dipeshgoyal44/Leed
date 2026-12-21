@@ -1,0 +1,2321 @@
+[
+ {
+  "id": "ga-ea-l01-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "recall",
+  "stem": "How many points does Energy and Atmosphere offer in LEED v5 BD+C: New Construction?",
+  "options": [
+   {
+    "text": "18",
+    "correct": false,
+    "why": "Wrong: 18 is Materials and Resources in New Construction."
+   },
+   {
+    "text": "33",
+    "correct": true,
+    "why": "Right: EA has 33 of the 110 points, the largest category."
+   },
+   {
+    "text": "15",
+    "correct": false,
+    "why": "Wrong: 15 is Location and Transportation."
+   },
+   {
+    "text": "110",
+    "correct": false,
+    "why": "Wrong: 110 is the total for the whole rating system."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "application",
+  "stem": "A client asks why the team prefers heat pumps over a new gas boiler. Which reason matches the v5 Reference Guide?",
+  "options": [
+   {
+    "text": "Gas boilers are banned by LEED",
+    "correct": false,
+    "why": "Wrong: LEED doesn't ban them; v5 rewards avoiding on-site combustion through EAc1."
+   },
+   {
+    "text": "Emissions from on-site combustion stay the same while grid electricity gets cleaner over time",
+    "correct": true,
+    "why": "Right: that difference is the core reason v5 rewards electrification."
+   },
+   {
+    "text": "Heat pumps earn the Renewable Energy credit automatically",
+    "correct": false,
+    "why": "Wrong: a heat pump isn't renewable generation; EAc4 is about renewable supply."
+   },
+   {
+    "text": "Electricity always has zero emissions",
+    "correct": false,
+    "why": "Wrong: most grids aren't carbon-neutral yet, which is why efficiency still matters."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "recall",
+  "stem": "Which three steps does the Reference Guide call critical for decarbonizing a building's operations?",
+  "options": [
+   {
+    "text": "Renewables, storage and refrigerants",
+    "correct": false,
+    "why": "Wrong: those are among the additional strategies."
+   },
+   {
+    "text": "Electrification, reduced peak thermal loads and energy efficiency",
+    "correct": true,
+    "why": "Right: these three come first; four additional strategies build on them."
+   },
+   {
+    "text": "Commissioning, metering and reporting",
+    "correct": false,
+    "why": "Wrong: those support performance but aren't the three critical steps."
+   },
+   {
+    "text": "Daylight, views and ventilation",
+    "correct": false,
+    "why": "Wrong: those are indoor environmental quality topics."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "recall",
+  "stem": "Which impact area are all EA prerequisites and credits aligned with?",
+  "options": [
+   {
+    "text": "Quality of life",
+    "correct": false,
+    "why": "Wrong: EA items are listed under decarbonization in the Impact Area View."
+   },
+   {
+    "text": "Decarbonization",
+    "correct": true,
+    "why": "Right: every EA prerequisite and credit appears under decarbonization."
+   },
+   {
+    "text": "Ecological conservation and restoration",
+    "correct": false,
+    "why": "Wrong: that's mainly SS, LT and WE items."
+   },
+   {
+    "text": "None: EA isn't tagged",
+    "correct": false,
+    "why": "Wrong: every v5 prerequisite and credit is tagged to at least one impact area."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "analysis",
+  "stem": "Look at the chart. Which EA credit would a team prioritise if they want the most EA points from a single credit in New Construction?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "title": "EA credit points",
+    "color": "ea",
+    "rows": [
+     {
+      "label": "Electrification",
+      "value": 5
+     },
+     {
+      "label": "Enhanced Energy Efficiency",
+      "value": 10
+     },
+     {
+      "label": "Grid Interactive",
+      "value": 2
+     },
+     {
+      "label": "Enhanced Commissioning",
+      "value": 4
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Electrification",
+    "correct": false,
+    "why": "Wrong: it offers up to 5 points."
+   },
+   {
+    "text": "Enhanced Energy Efficiency",
+    "correct": true,
+    "why": "Right: up to 10 points in New Construction, the largest EA credit."
+   },
+   {
+    "text": "Grid Interactive",
+    "correct": false,
+    "why": "Wrong: up to 2 points."
+   },
+   {
+    "text": "Enhanced Commissioning",
+    "correct": false,
+    "why": "Wrong: up to 4 points in New Construction."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "recall",
+  "stem": "According to the EA overview, what do LEED v5 Platinum projects achieve for energy?",
+  "options": [
+   {
+    "text": "Best-practice efficiency, no on-site combustion (except emergency and backup), 100% renewable energy, and reduced embodied carbon",
+    "correct": true,
+    "why": "Right: that's how the EA overview describes v5 Platinum."
+   },
+   {
+    "text": "80 points from EA alone",
+    "correct": false,
+    "why": "Wrong: EA has 33 points; Platinum needs 80 in total plus specific requirements."
+   },
+   {
+    "text": "Net zero water",
+    "correct": false,
+    "why": "Wrong: water isn't part of the v5 Platinum requirements."
+   },
+   {
+    "text": "Any 80 points, with no extra requirements",
+    "correct": false,
+    "why": "Wrong: v5 Platinum adds decarbonization requirements."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "application",
+  "stem": "A building in a region whose grid is decarbonizing fast keeps a gas boiler for heating. Over 25 years, what happens to the boiler's share of the building's emissions?",
+  "options": [
+   {
+    "text": "It shrinks, like everything else",
+    "correct": false,
+    "why": "Wrong: combustion emissions don't fall with the grid."
+   },
+   {
+    "text": "It grows, because electricity emissions fall while the boiler's stay the same",
+    "correct": true,
+    "why": "Right: the boiler becomes a bigger share of a shrinking total."
+   },
+   {
+    "text": "It disappears in 2050 automatically",
+    "correct": false,
+    "why": "Wrong: only grid electricity decarbonizes; burning gas on site still emits."
+   },
+   {
+    "text": "It stays exactly the same share",
+    "correct": false,
+    "why": "Wrong: the electricity share falls, so the boiler's share rises."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l01-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "level": "recall",
+  "stem": "By which year does the Reference Guide say the world needs to decarbonize new and existing buildings?",
+  "options": [
+   {
+    "text": "2030",
+    "correct": false,
+    "why": "Wrong: some regions target 2030 for new construction, but the overall goal stated is 2050."
+   },
+   {
+    "text": "2050",
+    "correct": true,
+    "why": "Right: the EA overview states buildings must be decarbonized by 2050."
+   },
+   {
+    "text": "2040",
+    "correct": false,
+    "why": "Wrong: the guide gives 2050."
+   },
+   {
+    "text": "2100",
+    "correct": false,
+    "why": "Wrong: the guide gives 2050."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "recall",
+  "stem": "In EAp1, who generates the 25-year business-as-usual carbon projection?",
+  "options": [
+   {
+    "text": "The project's energy modeller",
+    "correct": false,
+    "why": "Wrong: the team submits site energy data; USGBC produces the projection."
+   },
+   {
+    "text": "USGBC, from the site energy data the team submits",
+    "correct": true,
+    "why": "Right: USGBC uses the submitted data, grid data and location."
+   },
+   {
+    "text": "The local utility",
+    "correct": false,
+    "why": "Wrong: the projection comes from USGBC."
+   },
+   {
+    "text": "GBCI during final review",
+    "correct": false,
+    "why": "Wrong: it's produced early, by USGBC, as part of the prerequisite."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "recall",
+  "stem": "What does \"business as usual\" (BAU) mean in the EAp1 projection?",
+  "options": [
+   {
+    "text": "The building's operations don't change over the period",
+    "correct": true,
+    "why": "Right: BAU assumes no change in how the building operates."
+   },
+   {
+    "text": "The building follows its decarbonization plan",
+    "correct": false,
+    "why": "Wrong: that's the improved scenario, not BAU."
+   },
+   {
+    "text": "The grid never changes",
+    "correct": false,
+    "why": "Wrong: USGBC's projection assumes grids decarbonize."
+   },
+   {
+    "text": "The building meets code only",
+    "correct": false,
+    "why": "Wrong: BAU is about operations staying the same."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Requirements Explained"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "application",
+  "stem": "A team keeps gas boilers and won't earn points in EAc1. How can it still meet the decarbonization plan part of EAp1?",
+  "options": [
+   {
+    "text": "It can't; EAp1 requires an all-electric building",
+    "correct": false,
+    "why": "Wrong: there's a second path."
+   },
+   {
+    "text": "Write a plan of up to two pages describing retrofits, timing, costs and readiness measures over 25 years",
+    "correct": true,
+    "why": "Right: that's Path 2, Plan for Decarbonization."
+   },
+   {
+    "text": "Buy renewable energy certificates",
+    "correct": false,
+    "why": "Wrong: RECs relate to EAc4, not the EAp1 plan."
+   },
+   {
+    "text": "Ask GBCI for an exemption",
+    "correct": false,
+    "why": "Wrong: there's no exemption; Path 2 exists for this case."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Path 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "recall",
+  "stem": "Which EAc1 result satisfies EAp1's Path 1, Design for Electrification?",
+  "options": [
+   {
+    "text": "Any 1 point",
+    "correct": false,
+    "why": "Wrong: Path 1 needs 4 or 5 points in EAc1."
+   },
+   {
+    "text": "4 or 5 points",
+    "correct": true,
+    "why": "Right: earning 4 or 5 points in EAc1: Electrification meets Path 1."
+   },
+   {
+    "text": "2 points for space heating only",
+    "correct": false,
+    "why": "Wrong: that alone isn't enough."
+   },
+   {
+    "text": "EAc1 isn't related to EAp1",
+    "correct": false,
+    "why": "Wrong: Path 1 is defined by EAc1 points."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Path 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "recall",
+  "stem": "A project registers in March 2028. Which ASHRAE 90.1 version must it meet for EAp2?",
+  "options": [
+   {
+    "text": "90.1-2019 or 90.1-2022",
+    "correct": false,
+    "why": "Wrong: the choice only applies to projects registering before 1 January 2028."
+   },
+   {
+    "text": "90.1-2022",
+    "correct": true,
+    "why": "Right: from 1 January 2028, Option 2 (90.1-2022) is required."
+   },
+   {
+    "text": "90.1-2016",
+    "correct": false,
+    "why": "Wrong: v5 doesn't reference 90.1-2016 for EAp2."
+   },
+   {
+    "text": "Any locally adopted energy code",
+    "correct": false,
+    "why": "Wrong: EAp2 references ASHRAE 90.1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp2 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "recall",
+  "stem": "Which methods does EAp1 accept for the early design analysis?",
+  "options": [
+   {
+    "text": "Only a full ASHRAE Appendix G energy model",
+    "correct": false,
+    "why": "Wrong: simpler methods are allowed."
+   },
+   {
+    "text": "Simplified energy modelling, analysis from similar projects, or analysis from published data",
+    "correct": true,
+    "why": "Right: at least one of these three."
+   },
+   {
+    "text": "A utility bill review",
+    "correct": false,
+    "why": "Wrong: a new building has no bills yet."
+   },
+   {
+    "text": "A commissioning report",
+    "correct": false,
+    "why": "Wrong: commissioning is EAp3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Design Analysis"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "analysis",
+  "stem": "The chart compares two designs over USGBC's 25-year projection. Which statement explains the difference?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "All-electric",
+     "tone": "ok",
+     "items": [
+      "Projected emissions fall steeply"
+     ]
+    },
+    "right": {
+     "title": "Gas heating",
+     "tone": "bad",
+     "items": [
+      "Combustion emissions stay flat"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "The all-electric design falls because grid electricity decarbonizes; the gas design's combustion emissions stay flat",
+    "correct": true,
+    "why": "Right: that's why electrification pays off over time."
+   },
+   {
+    "text": "The gas design falls faster because gas gets cleaner",
+    "correct": false,
+    "why": "Wrong: burning gas on site doesn't decarbonize with the grid."
+   },
+   {
+    "text": "Both stay flat because BAU assumes nothing changes",
+    "correct": false,
+    "why": "Wrong: BAU assumes operations don't change, but the grid still decarbonizes."
+   },
+   {
+    "text": "The difference is caused by renewable energy certificates",
+    "correct": false,
+    "why": "Wrong: the projection isn't about RECs."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Requirements Explained"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "level": "application",
+  "stem": "A city has a carbon-based building performance standard (BPS) that applies to the project. What extra does EAp1 ask for?",
+  "options": [
+   {
+    "text": "Nothing extra",
+    "correct": false,
+    "why": "Wrong: BPS projects need an ordinance-specific projection."
+   },
+   {
+    "text": "An ordinance-specific BAU projection with the caps overlaid, plus any projected fines or fees",
+    "correct": true,
+    "why": "Right: the team shows where the building would exceed the caps and what it would cost."
+   },
+   {
+    "text": "Only a written letter from the city",
+    "correct": false,
+    "why": "Wrong: the requirement is a projection with caps and fees."
+   },
+   {
+    "text": "A switch to Core and Shell",
+    "correct": false,
+    "why": "Wrong: rating system choice isn't affected."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Review Carbon Projection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "recall",
+  "stem": "Which document records the owner's functional requirements and goals for the building?",
+  "options": [
+   {
+    "text": "Basis of Design (BOD)",
+    "correct": false,
+    "why": "Wrong: the BOD is the design team's account of how the design meets those needs."
+   },
+   {
+    "text": "Owner's Project Requirements (OPR)",
+    "correct": true,
+    "why": "Right: written or approved by the owner."
+   },
+   {
+    "text": "Commissioning report",
+    "correct": false,
+    "why": "Wrong: that records commissioning results."
+   },
+   {
+    "text": "Energy model",
+    "correct": false,
+    "why": "Wrong: a model estimates energy use."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3; Glossary: OPR"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "recall",
+  "stem": "For EAp3, by when must the owner designate a commissioning provider?",
+  "options": [
+   {
+    "text": "By the end of the design development phase",
+    "correct": true,
+    "why": "Right: that's the EAp3 deadline."
+   },
+   {
+    "text": "Before occupancy",
+    "correct": false,
+    "why": "Wrong: far too late for design review."
+   },
+   {
+    "text": "At final review",
+    "correct": false,
+    "why": "Wrong: commissioning happens during the project, not at review."
+   },
+   {
+    "text": "Within 10 days of registration",
+    "correct": false,
+    "why": "Wrong: the deadline is the end of design development."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "application",
+  "stem": "A team wants Enhanced Commissioning (EAc5, Option 1). When should the independent CxP be appointed?",
+  "options": [
+   {
+    "text": "During predesign or very early in design",
+    "correct": true,
+    "why": "Right: EAc5 Option 1 requires early designation."
+   },
+   {
+    "text": "At the end of construction documents",
+    "correct": false,
+    "why": "Wrong: that's too late for enhanced commissioning."
+   },
+   {
+    "text": "Once the building is occupied",
+    "correct": false,
+    "why": "Wrong: that's when ongoing commissioning happens."
+   },
+   {
+    "text": "Only if the energy model fails",
+    "correct": false,
+    "why": "Wrong: timing isn't conditional."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc5 Option 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "recall",
+  "stem": "Which systems does EAp3: Fundamental Commissioning cover?",
+  "options": [
+   {
+    "text": "Building systems, controls and the building envelope",
+    "correct": true,
+    "why": "Right: EAp3 includes the envelope alongside systems and controls."
+   },
+   {
+    "text": "Lighting only",
+    "correct": false,
+    "why": "Wrong: much more than lighting."
+   },
+   {
+    "text": "Only systems over a cost threshold",
+    "correct": false,
+    "why": "Wrong: there's no cost threshold."
+   },
+   {
+    "text": "Only on-site renewables",
+    "correct": false,
+    "why": "Wrong: those are included, but so is much more."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "recall",
+  "stem": "Under EAp4, for how long must a project commit to reporting energy data to USGBC?",
+  "options": [
+   {
+    "text": "One year",
+    "correct": false,
+    "why": "Wrong: the commitment is longer."
+   },
+   {
+    "text": "Five years, or until the building changes ownership or lessee",
+    "correct": true,
+    "why": "Right: that's the EAp4 commitment."
+   },
+   {
+    "text": "Ten years",
+    "correct": false,
+    "why": "Wrong: five years."
+   },
+   {
+    "text": "Only until certification",
+    "correct": false,
+    "why": "Wrong: reporting continues after certification."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp4 Report Energy Data"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "analysis",
+  "stem": "A CxP finds that the Basis of Design specifies one heating zone for the whole building, but the OPR asks for tenant control per floor. What should happen?",
+  "options": [
+   {
+    "text": "Nothing; the BOD overrides the OPR",
+    "correct": false,
+    "why": "Wrong: the BOD must meet the OPR."
+   },
+   {
+    "text": "Flag it so the design is changed (or the owner updates the OPR)",
+    "correct": true,
+    "why": "Right: checking the BOD against the OPR is exactly the CxP's design-phase job."
+   },
+   {
+    "text": "Wait to test it during occupancy",
+    "correct": false,
+    "why": "Wrong: catching it in design is far cheaper."
+   },
+   {
+    "text": "Remove the requirement from the OPR without asking the owner",
+    "correct": false,
+    "why": "Wrong: only the owner can change their requirements."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "recall",
+  "stem": "What is monitoring-based commissioning (MBCx)?",
+  "options": [
+   {
+    "text": "Using software to track building data and find problems, committed for at least three years",
+    "correct": true,
+    "why": "Right: EAc5 Option 2 requires at least three years, starting by occupancy."
+   },
+   {
+    "text": "A one-off test before handover",
+    "correct": false,
+    "why": "Wrong: MBCx is ongoing."
+   },
+   {
+    "text": "Metering water only",
+    "correct": false,
+    "why": "Wrong: it covers building systems' performance."
+   },
+   {
+    "text": "A design-phase review of drawings",
+    "correct": false,
+    "why": "Wrong: that's part of design-phase commissioning."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc5 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "level": "recall",
+  "stem": "What minimum experience does EAp3 require of the commissioning provider?",
+  "options": [
+   {
+    "text": "Commissioning on at least two projects of equal or larger scope and complexity",
+    "correct": true,
+    "why": "Right."
+   },
+   {
+    "text": "A LEED AP credential",
+    "correct": false,
+    "why": "Wrong: EAp3 doesn't require one."
+   },
+   {
+    "text": "Ten years in practice",
+    "correct": false,
+    "why": "Wrong: the requirement is two comparable projects."
+   },
+   {
+    "text": "Being the project's mechanical engineer",
+    "correct": false,
+    "why": "Wrong: experience is the requirement."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "recall",
+  "stem": "How many points does EAc1 Option 1, No On-Site Combustion, earn in New Construction?",
+  "options": [
+   {
+    "text": "5",
+    "correct": true,
+    "why": "Right: Option 1 earns the full 5 points."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 is the space-heating path in Option 2."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 4 is the maximum for Option 2."
+   },
+   {
+    "text": "10",
+    "correct": false,
+    "why": "Wrong: 10 is Enhanced Energy Efficiency."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "application",
+  "stem": "Hollin Yard has heat pumps for heating and hot water, an electric kitchen and a diesel emergency generator. Can it earn EAc1 Option 1?",
+  "options": [
+   {
+    "text": "No, the generator burns fuel",
+    "correct": false,
+    "why": "Wrong: emergency support systems are excluded."
+   },
+   {
+    "text": "Yes, provided the heating and hot water reach the 1.8 COP weighted average",
+    "correct": true,
+    "why": "Right: no on-site combustion except emergency systems, plus the COP requirement."
+   },
+   {
+    "text": "Only if the generator is removed",
+    "correct": false,
+    "why": "Wrong: emergency systems are allowed."
+   },
+   {
+    "text": "Only with Core and Shell",
+    "correct": false,
+    "why": "Wrong: the option applies to New Construction."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Option 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "recall",
+  "stem": "What does a coefficient of performance (COP) of 1.8 mean?",
+  "options": [
+   {
+    "text": "1.8 units of heat delivered per unit of energy used",
+    "correct": true,
+    "why": "Right: COP is output over input."
+   },
+   {
+    "text": "The system is 18% efficient",
+    "correct": false,
+    "why": "Wrong: COP 1.8 means output is 180% of input energy."
+   },
+   {
+    "text": "It uses 1.8 kWh per hour",
+    "correct": false,
+    "why": "Wrong: COP is a ratio, not a consumption rate."
+   },
+   {
+    "text": "The system runs 1.8 times a day",
+    "correct": false,
+    "why": "Wrong: unrelated to run time."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Option 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "recall",
+  "stem": "What is the intent of EAc2: Reduce Peak Thermal Loads?",
+  "options": [
+   {
+    "text": "To minimise demand on grid resources and improve the building's resilience",
+    "correct": true,
+    "why": "Right: that's the stated intent."
+   },
+   {
+    "text": "To add more cooling capacity",
+    "correct": false,
+    "why": "Wrong: it aims to reduce peak loads."
+   },
+   {
+    "text": "To encourage gas backup heating",
+    "correct": false,
+    "why": "Wrong: that's the opposite of v5's direction."
+   },
+   {
+    "text": "To reduce water use",
+    "correct": false,
+    "why": "Wrong: that's WE."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc2 Intent"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "analysis",
+  "stem": "Which pair of measures in the diagram could each earn a point in EAc2?",
+  "diagram": {
+   "id": "tiles",
+   "props": {
+    "color": "ea",
+    "items": [
+     {
+      "icon": "wind",
+      "t": "Energy recovery"
+     },
+     {
+      "icon": "thermo",
+      "t": "Thermal bridging"
+     },
+     {
+      "icon": "faucet",
+      "t": "Low-flow taps"
+     },
+     {
+      "icon": "sun",
+      "t": "Daylight"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Ventilation energy recovery and thermal bridging",
+    "correct": true,
+    "why": "Right: Options 2 and 3, 1 point each."
+   },
+   {
+    "text": "Low-flow taps and a green roof",
+    "correct": false,
+    "why": "Wrong: those relate to WE and SS."
+   },
+   {
+    "text": "Renewable energy and refrigerants",
+    "correct": false,
+    "why": "Wrong: those are EAc4 and EAc7."
+   },
+   {
+    "text": "Daylight and views",
+    "correct": false,
+    "why": "Wrong: those are EQ."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "recall",
+  "stem": "In EAc1, what does \"low temperatures\" mean?",
+  "options": [
+   {
+    "text": "Outdoor air below 20°F (−6.5°C)",
+    "correct": true,
+    "why": "Right: that's the definition used in the credit."
+   },
+   {
+    "text": "Below freezing indoors",
+    "correct": false,
+    "why": "Wrong: it refers to outdoor dry-bulb temperature."
+   },
+   {
+    "text": "Any winter day",
+    "correct": false,
+    "why": "Wrong: it's a specific threshold."
+   },
+   {
+    "text": "Below 50°F (10°C)",
+    "correct": false,
+    "why": "Wrong: the threshold is 20°F (−6.5°C)."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Definitions"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "application",
+  "stem": "A team proposes a weaker wall insulation spec offset by a very efficient chiller, to earn EAc2. Is that allowed?",
+  "options": [
+   {
+    "text": "Yes, any trade-off is fine",
+    "correct": false,
+    "why": "Wrong: EAc2 forbids trading off envelope efficiency."
+   },
+   {
+    "text": "No, envelope efficiency can't be traded off against other systems",
+    "correct": true,
+    "why": "Right: the envelope must meet ASHRAE 90.1's envelope path on its own."
+   },
+   {
+    "text": "Only in Core and Shell",
+    "correct": false,
+    "why": "Wrong: the rule applies to all."
+   },
+   {
+    "text": "Only with energy modelling",
+    "correct": false,
+    "why": "Wrong: still not allowed."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc2 Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "level": "recall",
+  "stem": "Under EAc1 Option 2, how many points does designing space heating without on-site combustion (except at low temperatures) earn?",
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: Path 1, Space Heating, is 2 points."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 point is for service water heating or cooking/process."
+   },
+   {
+    "text": "5",
+    "correct": false,
+    "why": "Wrong: 5 is Option 1."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: space heating is 2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "recall",
+  "stem": "Which EAc3 option allows full points without energy modelling?",
+  "options": [
+   {
+    "text": "Option 1, Prescriptive Path",
+    "correct": true,
+    "why": "Right: new in v5, it awards points for listed measures."
+   },
+   {
+    "text": "Option 2, Energy Simulation",
+    "correct": false,
+    "why": "Wrong: that requires a model."
+   },
+   {
+    "text": "Neither; both need a model",
+    "correct": false,
+    "why": "Wrong: Option 1 is prescriptive."
+   },
+   {
+    "text": "Only Core and Shell projects can skip modelling",
+    "correct": false,
+    "why": "Wrong: Option 1 is available to New Construction too."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3; EA Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "recall",
+  "stem": "Which of these is a plug or process load?",
+  "options": [
+   {
+    "text": "Office computers",
+    "correct": true,
+    "why": "Right: equipment plugged in by users is a plug load."
+   },
+   {
+    "text": "Space heating",
+    "correct": false,
+    "why": "Wrong: heating is a regulated load."
+   },
+   {
+    "text": "Interior lighting",
+    "correct": false,
+    "why": "Wrong: lighting is regulated by the energy code."
+   },
+   {
+    "text": "Ventilation fans",
+    "correct": false,
+    "why": "Wrong: HVAC is regulated."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3 Path 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "application",
+  "stem": "A team asks how to improve energy performance most cost-effectively. What's the right order?",
+  "options": [
+   {
+    "text": "Add solar panels, then insulation",
+    "correct": false,
+    "why": "Wrong: reduce loads first."
+   },
+   {
+    "text": "Reduce loads through passive design, then efficient systems, then renewables",
+    "correct": true,
+    "why": "Right: smaller loads mean smaller, cheaper systems and less renewable capacity."
+   },
+   {
+    "text": "Buy offsets first",
+    "correct": false,
+    "why": "Wrong: offsets don't reduce the building's energy use."
+   },
+   {
+    "text": "Oversize the HVAC for safety",
+    "correct": false,
+    "why": "Wrong: oversizing wastes energy."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "recall",
+  "stem": "How many EAc3 points does a New Construction project need for Platinum?",
+  "options": [
+   {
+    "text": "8",
+    "correct": true,
+    "why": "Right: 8 of 10 points. Core and Shell needs 5 of 7."
+   },
+   {
+    "text": "10",
+    "correct": false,
+    "why": "Wrong: not all 10."
+   },
+   {
+    "text": "5",
+    "correct": false,
+    "why": "Wrong: 5 is the Core and Shell requirement."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 8."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LEED Platinum Requirements; EAc3"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "recall",
+  "stem": "In EAc3 Option 2, which metric replaces cost when comparing the design to the baseline?",
+  "options": [
+   {
+    "text": "Future source energy",
+    "correct": true,
+    "why": "Right: v5 uses future source energy for the simulation path."
+   },
+   {
+    "text": "Energy cost",
+    "correct": false,
+    "why": "Wrong: the Reference Guide replaces cost with future source energy."
+   },
+   {
+    "text": "Water use",
+    "correct": false,
+    "why": "Wrong: unrelated."
+   },
+   {
+    "text": "Peak demand",
+    "correct": false,
+    "why": "Wrong: peak loads are EAc2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "analysis",
+  "stem": "Hollin Yard's model shows most solar gain coming through its large east windows. What's the best first response?",
+  "options": [
+   {
+    "text": "Add shading and better glazing to cut the load",
+    "correct": true,
+    "why": "Right: passive measures reduce the load the systems must meet."
+   },
+   {
+    "text": "Install bigger chillers",
+    "correct": false,
+    "why": "Wrong: that treats the symptom and raises energy use."
+   },
+   {
+    "text": "Add more renewables to offset it",
+    "correct": false,
+    "why": "Wrong: efficiency first."
+   },
+   {
+    "text": "Ignore it; solar gain isn't counted",
+    "correct": false,
+    "why": "Wrong: cooling loads drive energy use."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "recall",
+  "stem": "Why are the EAc3 Option 2 thresholds much higher when on-site renewables are counted?",
+  "options": [
+   {
+    "text": "To prioritise efficiency over on-site renewables",
+    "correct": true,
+    "why": "Right: the guide says thresholds are more than three times higher with renewables included."
+   },
+   {
+    "text": "Because renewables are banned",
+    "correct": false,
+    "why": "Wrong: they earn points in EAc4."
+   },
+   {
+    "text": "Because renewables raise energy use",
+    "correct": false,
+    "why": "Wrong: they generate energy."
+   },
+   {
+    "text": "To make Core and Shell easier",
+    "correct": false,
+    "why": "Wrong: unrelated."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3 Option 2 Explained"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "level": "analysis",
+  "stem": "Which item in the comparison is a regulated load?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "Regulated",
+     "tone": "ea",
+     "items": [
+      "HVAC",
+      "Lighting",
+      "?"
+     ]
+    },
+    "right": {
+     "title": "Plug and process",
+     "tone": "muted",
+     "items": [
+      "Lifts",
+      "Kitchen",
+      "Laptops"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "Service water heating",
+    "correct": true,
+    "why": "Right: hot water is covered by the energy code."
+   },
+   {
+    "text": "Lifts",
+    "correct": false,
+    "why": "Wrong: a process load."
+   },
+   {
+    "text": "Kitchen equipment",
+    "correct": false,
+    "why": "Wrong: a process load."
+   },
+   {
+    "text": "Laptops",
+    "correct": false,
+    "why": "Wrong: a plug load."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "recall",
+  "stem": "Which tier is on-site renewable generation in EAc4?",
+  "options": [
+   {
+    "text": "Tier 1",
+    "correct": true,
+    "why": "Right: on site, on campus, or a donated social impact project."
+   },
+   {
+    "text": "Tier 2",
+    "correct": false,
+    "why": "Wrong: Tier 2 is new off-site renewable electricity."
+   },
+   {
+    "text": "Tier 3",
+    "correct": false,
+    "why": "Wrong: Tier 3 is Green-e certified off-site supply."
+   },
+   {
+    "text": "It isn't counted",
+    "correct": false,
+    "why": "Wrong: it's the most valued tier."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Renewable Energy Criteria"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "recall",
+  "stem": "What must happen to renewable energy certificates (RECs) used for EAc4?",
+  "options": [
+   {
+    "text": "They must be retired on the project's behalf",
+    "correct": true,
+    "why": "Right: so the same renewable attribute isn't claimed twice."
+   },
+   {
+    "text": "They can be sold on after a year",
+    "correct": false,
+    "why": "Wrong: they must be retired."
+   },
+   {
+    "text": "They must be bought before registration",
+    "correct": false,
+    "why": "Wrong: timing isn't the rule; retirement is."
+   },
+   {
+    "text": "They're only needed for Tier 1",
+    "correct": false,
+    "why": "Wrong: attribute ownership rules apply to supply and procurement."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Environmental Attributes"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "application",
+  "stem": "A client buys Green-e certified renewable electricity covering 20% of site energy. How does this compare with 20% from rooftop solar?",
+  "options": [
+   {
+    "text": "It earns fewer points, because Tier 3 needs much higher percentages",
+    "correct": true,
+    "why": "Right: 20% Tier 1 is 3 points; Tier 3 needs 50% for 1 point."
+   },
+   {
+    "text": "It earns exactly the same",
+    "correct": false,
+    "why": "Wrong: tiers are valued differently."
+   },
+   {
+    "text": "It earns more, because it's certified",
+    "correct": false,
+    "why": "Wrong: on-site generation is valued most."
+   },
+   {
+    "text": "It isn't eligible",
+    "correct": false,
+    "why": "Wrong: Green-e supply is Tier 3."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Table 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "recall",
+  "stem": "What minimum contract length does EAc4 require for off-site renewable energy?",
+  "options": [
+   {
+    "text": "10 years, or prorated across 10 years for shorter contracts",
+    "correct": true,
+    "why": "Right."
+   },
+   {
+    "text": "1 year",
+    "correct": false,
+    "why": "Wrong: much longer."
+   },
+   {
+    "text": "5 years",
+    "correct": false,
+    "why": "Wrong: 10 years."
+   },
+   {
+    "text": "25 years",
+    "correct": false,
+    "why": "Wrong: 10 years."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Contract Length"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "analysis",
+  "stem": "Using the chart, what share of annual site energy from Tier 2 earns one point in New Construction?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "title": "Share of site energy for 1 point",
+    "unit": "%",
+    "color": "ea",
+    "max": 50,
+    "rows": [
+     {
+      "label": "Tier 1",
+      "value": 5
+     },
+     {
+      "label": "Tier 2",
+      "value": 20
+     },
+     {
+      "label": "Tier 3",
+      "value": 50
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "5%",
+    "correct": false,
+    "why": "Wrong: that's Tier 1."
+   },
+   {
+    "text": "20%",
+    "correct": true,
+    "why": "Right: 20% Tier 2 earns 1 point."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: that's Tier 3."
+   },
+   {
+    "text": "100%",
+    "correct": false,
+    "why": "Wrong: 100% Tier 1 and/or 2 earns 5 points."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Table 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "recall",
+  "stem": "Which strategy is part of EAc6: Grid Interactive?",
+  "options": [
+   {
+    "text": "Storing energy off-peak and using it at peak times",
+    "correct": true,
+    "why": "Right: Option 1, Energy Storage."
+   },
+   {
+    "text": "Low-flow plumbing",
+    "correct": false,
+    "why": "Wrong: that's WE."
+   },
+   {
+    "text": "Recycling construction waste",
+    "correct": false,
+    "why": "Wrong: that's MR."
+   },
+   {
+    "text": "Bigger windows",
+    "correct": false,
+    "why": "Wrong: unrelated to grid interaction."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc6"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "recall",
+  "stem": "What does a demand response programme involve?",
+  "options": [
+   {
+    "text": "Agreeing to cut or shift electricity use when the grid asks",
+    "correct": true,
+    "why": "Right: EAc6 Option 2 needs at least a one-year contract."
+   },
+   {
+    "text": "Generating power from a diesel generator",
+    "correct": false,
+    "why": "Wrong: on-site generation and combustion can't be used for demand-side management."
+   },
+   {
+    "text": "Buying RECs",
+    "correct": false,
+    "why": "Wrong: that's renewable procurement."
+   },
+   {
+    "text": "Responding to occupant complaints",
+    "correct": false,
+    "why": "Wrong: unrelated."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc6 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "level": "application",
+  "stem": "Which Hollin Yard combination earns all 5 EAc4 points and meets the New Construction Platinum renewable requirement?",
+  "options": [
+   {
+    "text": "10% rooftop solar plus new off-site wind covering the rest, under a 10-year contract",
+    "correct": true,
+    "why": "Right: 100% from Tier 1 and/or Tier 2."
+   },
+   {
+    "text": "10% rooftop solar only",
+    "correct": false,
+    "why": "Wrong: that earns 2 points."
+   },
+   {
+    "text": "50% Green-e certified supply",
+    "correct": false,
+    "why": "Wrong: 1 point; Platinum needs 100%."
+   },
+   {
+    "text": "Any amount of RECs that aren't retired",
+    "correct": false,
+    "why": "Wrong: unretired RECs don't count."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4; Platinum Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "recall",
+  "stem": "What does global warming potential (GWP) compare?",
+  "options": [
+   {
+    "text": "A substance's warming effect with the same mass of carbon dioxide",
+    "correct": true,
+    "why": "Right: CO₂ has a GWP of 1."
+   },
+   {
+    "text": "A substance's effect on the ozone layer",
+    "correct": false,
+    "why": "Wrong: that's ozone depletion potential."
+   },
+   {
+    "text": "A refrigerant's cooling efficiency",
+    "correct": false,
+    "why": "Wrong: unrelated to efficiency."
+   },
+   {
+    "text": "The cost of a refrigerant",
+    "correct": false,
+    "why": "Wrong: GWP isn't a cost."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Requirements Explained"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "recall",
+  "stem": "Which refrigerants are not allowed in new equipment under EAp5?",
+  "options": [
+   {
+    "text": "HCFCs",
+    "correct": true,
+    "why": "Right: hydrochlorofluorocarbons damage the ozone layer."
+   },
+   {
+    "text": "Any refrigerant with GWP above 10",
+    "correct": false,
+    "why": "Wrong: there's no such ban."
+   },
+   {
+    "text": "Natural refrigerants",
+    "correct": false,
+    "why": "Wrong: they're allowed."
+   },
+   {
+    "text": "All refrigerants",
+    "correct": false,
+    "why": "Wrong: Option 2 covers projects with refrigerants."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "application",
+  "stem": "Hollin Yard's preferred heat pump uses a refrigerant with a GWP of 2,000. What does EAp5 require?",
+  "options": [
+   {
+    "text": "Evaluate available alternatives during design",
+    "correct": true,
+    "why": "Right: refrigerants with GWP over 700 need an evaluation of alternatives."
+   },
+   {
+    "text": "Reject it outright",
+    "correct": false,
+    "why": "Wrong: EAp5 asks for evaluation, not a ban."
+   },
+   {
+    "text": "Nothing",
+    "correct": false,
+    "why": "Wrong: GWP above 700 triggers the evaluation."
+   },
+   {
+    "text": "Buy carbon offsets",
+    "correct": false,
+    "why": "Wrong: not part of EAp5."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "recall",
+  "stem": "A building's only refrigerant-containing equipment is a small household fridge with under 0.5 lb (225 g) of refrigerant. Which EAp5 option applies?",
+  "options": [
+   {
+    "text": "Option 1, No Refrigerants",
+    "correct": true,
+    "why": "Right: small units under 0.5 lb don't prevent Option 1."
+   },
+   {
+    "text": "Option 2, with a full inventory",
+    "correct": false,
+    "why": "Wrong: equipment this small is excluded."
+   },
+   {
+    "text": "Neither; it fails the prerequisite",
+    "correct": false,
+    "why": "Wrong: Option 1 still applies."
+   },
+   {
+    "text": "EAc7 only",
+    "correct": false,
+    "why": "Wrong: EAp5 is required for every project."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Option 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "recall",
+  "stem": "Which international agreement led developed countries to phase out HCFCs in new equipment?",
+  "options": [
+   {
+    "text": "The Montreal Protocol (with its Kigali Amendment)",
+    "correct": true,
+    "why": "Right: as the Reference Guide notes."
+   },
+   {
+    "text": "The Paris Agreement",
+    "correct": false,
+    "why": "Wrong: the guide refers to the Montreal Protocol's Kigali Amendment."
+   },
+   {
+    "text": "The Kyoto Protocol",
+    "correct": false,
+    "why": "Wrong: the guide cites the Montreal Protocol."
+   },
+   {
+    "text": "ASHRAE 90.1",
+    "correct": false,
+    "why": "Wrong: that's an energy standard, not a treaty."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Requirements Explained"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "analysis",
+  "stem": "Using the benchmarks shown, which equipment type has the strictest (lowest) GWP benchmark?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "title": "GWP benchmarks",
+    "color": "ea",
+    "rows": [
+     {
+      "label": "Heat-pump water heaters",
+      "value": 1400
+     },
+     {
+      "label": "HVAC",
+      "value": 700
+     },
+     {
+      "label": "Other process refrigeration",
+      "value": 300
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Other process refrigeration (300)",
+    "correct": true,
+    "why": "Right: retail, industrial and cold storage process refrigeration has the lowest benchmark."
+   },
+   {
+    "text": "HVAC (700)",
+    "correct": false,
+    "why": "Wrong: 700 is higher than 300."
+   },
+   {
+    "text": "Heat-pump water heaters (1,400)",
+    "correct": false,
+    "why": "Wrong: that's the highest benchmark."
+   },
+   {
+    "text": "They're all the same",
+    "correct": false,
+    "why": "Wrong: they differ by equipment type."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc7 Table 1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "recall",
+  "stem": "In EAc7, what weighted average GWP earns 2 points under the low-GWP path?",
+  "options": [
+   {
+    "text": "50% or less of the benchmark average",
+    "correct": true,
+    "why": "Right: 80% earns 1 point; 50% earns 2."
+   },
+   {
+    "text": "80% of the benchmark average",
+    "correct": false,
+    "why": "Wrong: that earns 1 point."
+   },
+   {
+    "text": "Any refrigerant under 700",
+    "correct": false,
+    "why": "Wrong: it's a percentage of the weighted benchmarks."
+   },
+   {
+    "text": "Exactly the benchmark",
+    "correct": false,
+    "why": "Wrong: that earns nothing extra."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc7 Option 1 Path 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07-q08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "level": "recall",
+  "stem": "When must new and existing refrigerant equipment be leak-checked under EAp5?",
+  "options": [
+   {
+    "text": "Before substantial completion",
+    "correct": true,
+    "why": "Right: leaks found must be repaired."
+   },
+   {
+    "text": "Within five years of occupancy",
+    "correct": false,
+    "why": "Wrong: the check is before substantial completion."
+   },
+   {
+    "text": "Only if a leak is reported",
+    "correct": false,
+    "why": "Wrong: the check is required."
+   },
+   {
+    "text": "At design development",
+    "correct": false,
+    "why": "Wrong: equipment isn't installed yet."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Option 2"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

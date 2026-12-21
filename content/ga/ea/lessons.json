@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "ga-ea-l01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Why energy and carbon come first",
+  "subtitle": "The biggest category and its plan for 2050",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Buildings and carbon",
+    "body": [
+     "The Reference Guide cites buildings as responsible for about a third of global energy emissions: over **34% of energy demand** and about **37% of energy and process-related carbon emissions**.",
+     "The goal it sets out: decarbonize new and existing buildings by **2050**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Buildings' share",
+      "unit": "%",
+      "max": 100,
+      "color": "ea",
+      "rows": [
+       {
+        "label": "Energy demand",
+        "value": 34
+       },
+       {
+        "label": "Energy and process carbon",
+        "value": 37
+       }
+      ],
+      "caption": "Global share from buildings, as cited in the Reference Guide's EA overview"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "The grid gets cleaner. Burning gas doesn't.",
+    "body": [
+     "As electricity grids add renewables, emissions from a building's **electricity** fall year by year, nearly vanishing on a fully decarbonized grid.",
+     "Emissions from fuel burned **on site** (boilers, gas water heaters, cooking) stay the same. That's why v5 pushes electrification."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Electricity",
+       "tone": "ok",
+       "icon": "plug",
+       "items": [
+        "Emissions fall as the grid adds renewables",
+        "Near zero on a decarbonized grid"
+       ]
+      },
+      "right": {
+       "title": "On-site fuel",
+       "tone": "bad",
+       "icon": "flame",
+       "items": [
+        "Emissions stay the same every year",
+        "Locked in for the equipment's life"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Three critical steps, four more strategies",
+    "body": [
+     "The [[EA]] framework: **electrification**, **reduced peak thermal loads** and **energy efficiency** come first.",
+     "Then four strategies that build on them: **commissioning**, **renewable energy**, **grid-interactive** operation and **refrigerant management**."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "title": "EA framework",
+      "items": [
+       {
+        "t": "Electrification",
+        "s": "EAc1 · no on-site combustion"
+       },
+       {
+        "t": "Reduce peak thermal loads",
+        "s": "EAc2 · envelope, airtightness, heat recovery"
+       },
+       {
+        "t": "Energy efficiency",
+        "s": "EAp2 minimum, EAc3 enhanced"
+       }
+      ],
+      "end": "Then: commissioning · renewables · grid interactive · refrigerants"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Where EA's 33 points sit",
+    "body": [
+     "In [[BD+C]]: New Construction, [[EA]] holds **33 of the 110 points**, the most of any category, plus **five prerequisites**.",
+     "Every EA prerequisite and credit is tagged with the **decarbonization** impact area."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "EA credits, New Construction points",
+      "color": "ea",
+      "rows": [
+       {
+        "label": "Enhanced Energy Efficiency",
+        "value": 10,
+        "highlight": true
+       },
+       {
+        "label": "Electrification",
+        "value": 5
+       },
+       {
+        "label": "Reduce Peak Thermal Loads",
+        "value": 5
+       },
+       {
+        "label": "Renewable Energy",
+        "value": 5
+       },
+       {
+        "label": "Enhanced Commissioning",
+        "value": 4
+       },
+       {
+        "label": "Grid Interactive",
+        "value": 2
+       },
+       {
+        "label": "Enhanced Refrigerant Mgmt",
+        "value": 2
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Meet Hollin Yard",
+    "body": [
+     "Through the rest of the app you'll follow one project: **Hollin Yard**, a six-storey office on a former car-repair yard, two streets from a rail station. (It's fictional; the rules are real.)",
+     "At the first design meeting the client asks: gas boilers or heat pumps? Knowing that grid emissions fall while on-site combustion emissions don't, the team starts from an all-electric scheme."
+    ],
+    "table": {
+     "caption": "Hollin Yard at a glance",
+     "head": [
+      "Item",
+      "Plan"
+     ],
+     "rows": [
+      [
+       "Type",
+       "Office, BD+C: New Construction"
+      ],
+      [
+       "Size",
+       "6 storeys"
+      ],
+      [
+       "Target",
+       "Gold, stretch for Platinum"
+      ],
+      [
+       "Heating",
+       "All-electric heat pumps"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Energy efficiency alone gets a building to zero carbon.\"",
+      "fix": "Efficiency is one of three critical steps. Electrification and reducing peak loads matter too."
+     },
+     {
+      "trap": "\"Electricity emissions are fixed, like gas.\"",
+      "fix": "Grid emissions fall over time as grids decarbonize; on-site combustion emissions don't."
+     },
+     {
+      "trap": "\"EA has one prerequisite.\"",
+      "fix": "It has five: carbon projection, minimum efficiency, commissioning, metering, refrigerants."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l01-q01",
+   "ga-ea-l01-q02",
+   "ga-ea-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "Carbon projection and minimum efficiency",
+  "subtitle": "EAp1 and EAp2: the starting line",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Picture the next 25 years",
+    "body": [
+     "**EAp1** makes the team see the carbon future of its design. Early on, they analyse efficiency and decarbonization options, then estimate the building's yearly **site energy** by fuel and submit it to [[USGBC]].",
+     "USGBC returns a **25-year business-as-usual (BAU) carbon projection**. The owner confirms they've reviewed it."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "title": "EAp1 in four parts",
+      "items": [
+       {
+        "t": "Design analysis",
+        "s": "Simplified modelling, similar projects or published data"
+       },
+       {
+        "t": "Site energy estimate",
+        "s": "Each energy type, per year, sent to USGBC"
+       },
+       {
+        "t": "Review carbon projection",
+        "s": "USGBC's 25-year BAU; owner attests"
+       },
+       {
+        "t": "Decarbonization plan",
+        "s": "Earn 4–5 pts in EAc1, or write a plan"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Business as usual",
+    "body": [
+     "[[BAU]] means the building's operations don't change. [[USGBC]]'s projection assumes every grid decarbonizes by **95%** over the period, so electricity emissions fall while combustion emissions stay flat.",
+     "Where a carbon-based **building performance standard (BPS)** applies, the team also projects against the ordinance's caps and any fines."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "All-electric",
+       "tone": "ok",
+       "items": [
+        "Projected emissions fall steeply",
+        "Little left by year 25"
+       ]
+      },
+      "right": {
+       "title": "Gas heating",
+       "tone": "bad",
+       "items": [
+        "Combustion emissions stay flat",
+        "May exceed BPS caps"
+       ]
+      },
+      "caption": "BAU projection: same building, two heating choices"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "The decarbonization plan: two paths",
+    "body": [
+     "**Path 1:** design for electrification by earning **4 or 5 points** in EAc1: Electrification.",
+     "**Path 2:** write a plan of **no more than two pages** showing how the building could decarbonize over 25 years: retrofits, timeline, cost, and \"readiness\" moves made now (bigger electrical panels, spare conduit, low-temperature-ready heating)."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Path 1",
+       "tone": "ea",
+       "icon": "plug",
+       "items": [
+        "Earn 4–5 points in EAc1"
+       ]
+      },
+      "right": {
+       "title": "Path 2",
+       "tone": "ea",
+       "icon": "doc",
+       "items": [
+        "Plan, max 2 pages",
+        "Retrofits, timeline, cost",
+        "Readiness measures"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAp2: minimum energy efficiency",
+    "body": [
+     "Every project must meet **ASHRAE 90.1**. Projects registering **before 1 January 2028** may use **90.1-2019** (with Addendum cr) or **90.1-2022**; from that date, **90.1-2022** only.",
+     "Teams using the performance (modelling) path can measure in **future source energy**, which assumes a cleaner grid. In the U.S. the electric site-to-source factor is **2.0**."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "title": "Which ASHRAE 90.1 version",
+      "unit": "",
+      "min": 0,
+      "max": 2,
+      "ticks": [],
+      "segments": [
+       {
+        "from": 0,
+        "to": 1,
+        "label": "Before 1 Jan 2028: 90.1-2019 or 2022",
+        "tone": "ea"
+       },
+       {
+        "from": 1,
+        "to": 2,
+        "label": "From 1 Jan 2028: 90.1-2022 only",
+        "tone": "ea"
+       }
+      ],
+      "top": "By project registration date"
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's 25-year picture",
+    "body": [
+     "The team runs a quick simplified energy model at concept stage, estimates annual site energy (all electric) and submits it. [[USGBC]]'s [[BAU]] chart shows emissions falling steeply as the local grid cleans up.",
+     "Because the scheme has no on-site combustion and aims for the full 5 points in EAc1, they choose **Path 1** for the decarbonization plan, with no separate written plan needed."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"The team builds the 25-year projection themselves.\"",
+      "fix": "The team submits site energy data; [[USGBC]] generates the [[BAU]] projection."
+     },
+     {
+      "trap": "\"EAp1 requires an all-electric building.\"",
+      "fix": "Path 2 lets a team write a decarbonization plan instead."
+     },
+     {
+      "trap": "\"Any version of ASHRAE 90.1 is fine.\"",
+      "fix": "2019 (with Addendum cr) or 2022 before 1 Jan 2028; 2022 only after."
+     },
+     {
+      "trap": "\"BAU means best-case.\"",
+      "fix": "BAU means operations don't change."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l02-q01",
+   "ga-ea-l02-q02",
+   "ga-ea-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Operational Carbon Projection and Decarbonization Plan"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EAp2 Minimum Energy Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Commissioning and metering",
+  "subtitle": "EAp3, EAp4 and EAc5: does it work as designed?",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "What commissioning is",
+    "body": [
+     "Commissioning ([[Cx]]) is a quality process: it checks that building systems are designed, installed and working **as the owner intended**.",
+     "It starts with the owner's goals and follows them through design, construction and into occupancy."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "title": "Commissioning through the project",
+      "items": [
+       {
+        "t": "Predesign",
+        "s": "CxP helps write the OPR"
+       },
+       {
+        "t": "Design",
+        "s": "CxP checks the BOD against the OPR"
+       },
+       {
+        "t": "Construction",
+        "s": "Submittals reviewed; milestone meetings at 50% and 100%"
+       },
+       {
+        "t": "Occupancy",
+        "s": "Ongoing commissioning plan"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "OPR and BOD",
+    "body": [
+     "The **Owner's Project Requirements (OPR)** say what the owner needs: functions, expectations, goals.",
+     "The **Basis of Design (BOD)** is the design team's explanation of how the design meets the [[OPR]]. The commissioning provider ([[CxP]]) checks one against the other."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "OPR",
+       "tone": "ea",
+       "icon": "person",
+       "items": [
+        "Written or approved by the owner",
+        "What the building must do"
+       ]
+      },
+      "right": {
+       "title": "BOD",
+       "tone": "ea",
+       "icon": "doc",
+       "items": [
+        "Written by the design team",
+        "How the design does it"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAp3: fundamental commissioning",
+    "body": [
+     "Follow ASHRAE 90.1's commissioning requirements for systems, controls and the **envelope**, plus LEED extras.",
+     "By the end of **design development**, the owner names a [[CxP]] with experience on at least **two** similar projects. The CxP reviews at least **10%** of contractor documentation and writes an **ongoing commissioning plan**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ea",
+      "items": [
+       {
+        "icon": "person",
+        "t": "CxP named",
+        "s": "By end of design development"
+       },
+       {
+        "icon": "check",
+        "t": "2 projects",
+        "s": "Minimum CxP experience"
+       },
+       {
+        "icon": "clipboard",
+        "t": "10% sample",
+        "s": "Of contractor documentation"
+       },
+       {
+        "icon": "calendar",
+        "t": "Ongoing plan",
+        "s": "For occupancy"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAc5: going further",
+    "body": [
+     "**Enhanced commissioning** brings in an independent [[CxP]] during **predesign** or very early design: MEP systems (2 points) and/or the building enclosure (1 point).",
+     "**Monitoring-based commissioning (MBCx)** uses software to watch the building's data and catch problems, committed for at least **three years**, starting no later than occupancy."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Fundamental (EAp3)",
+       "tone": "muted",
+       "items": [
+        "Required",
+        "CxP by end of design development"
+       ]
+      },
+      "right": {
+       "title": "Enhanced (EAc5)",
+       "tone": "ea",
+       "items": [
+        "Up to 4 points (NC)",
+        "Independent CxP in predesign",
+        "MBCx for 3+ years"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAp4: meter it and report it",
+    "body": [
+     "Install meters to monitor energy use as ASHRAE 90.1 requires, including any **on-site renewable** generation.",
+     "Commit to reporting **monthly** data for **12 consecutive months** to [[USGBC]] at least **annually**, for **five years** or until ownership or lessee changes."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "ea",
+      "items": [
+       {
+        "icon": "gauge",
+        "t": "Monitor",
+        "s": "Energy by source, renewable generation, peak demand"
+       },
+       {
+        "icon": "chart",
+        "t": "Report to USGBC",
+        "s": "Monthly data, at least once a year"
+       },
+       {
+        "icon": "calendar",
+        "t": "Commit for 5 years",
+        "s": "Or until ownership/lessee changes"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's CxP",
+    "body": [
+     "The owner wants the Enhanced Commissioning points, so they appoint an independent [[CxP]] at **predesign**, before the architect's concept is fixed.",
+     "The CxP helps write the [[OPR]] (\"tenants can control temperature by floor\", \"heating all-electric\"). At design review they spot that the [[BOD]] puts all floors on one control zone, which doesn't meet the OPR, and it's fixed on paper, not on site."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Commissioning is a final inspection.\"",
+      "fix": "It runs from predesign through occupancy."
+     },
+     {
+      "trap": "\"The designer writes the OPR.\"",
+      "fix": "The owner writes or approves the [[OPR]]; the design team writes the [[BOD]]."
+     },
+     {
+      "trap": "\"Fundamental commissioning covers MEP only.\"",
+      "fix": "EAp3 includes the building envelope too."
+     },
+     {
+      "trap": "\"Report energy data once, at certification.\"",
+      "fix": "EAp4: at least annually, for five years."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l03-q01",
+   "ga-ea-l03-q02",
+   "ga-ea-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3 Fundamental Commissioning"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EAp4 Energy Metering and Reporting"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EAc5 Enhanced Commissioning"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 4,
+  "title": "Electrification and peak loads",
+  "subtitle": "EAc1 and EAc2: two new v5 credits",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "EAc1: stop burning fuel on site",
+    "body": [
+     "**Option 1 (5 points):** no on-site combustion at all, except emergency systems, with heating and hot water averaging at least **1.8 COP**.",
+     "**Option 2 (up to 4 points):** no combustion except at very low temperatures: space heating **2**, service water heating **1**, cooking and process loads **1**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "EAc1 points, New Construction",
+      "color": "ea",
+      "rows": [
+       {
+        "label": "Option 1: no on-site combustion",
+        "value": 5,
+        "highlight": true
+       },
+       {
+        "label": "Space heating",
+        "value": 2
+       },
+       {
+        "label": "Service water heating",
+        "value": 1
+       },
+       {
+        "label": "Cooking and process",
+        "value": 1
+       }
+      ],
+      "caption": "Option 2 paths can be combined, up to 4 points"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "What 1.8 COP means",
+    "body": [
+     "**Coefficient of performance (COP)** is heat out divided by energy in. A [[COP]] of 1.8 means 1.8 units of heat for every unit of electricity. A heat pump can do this; a gas boiler can't.",
+     "\"Low temperatures\" in EAc1 means outdoor air below **20°F (−6.5°C)**. Emergency backup systems are allowed in every option."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "numbered": false,
+      "items": [
+       {
+        "t": "1 unit of electricity in",
+        "icon": "plug"
+       }
+      ],
+      "end": "1.8 units of heat out = COP 1.8"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAc2: reduce peak thermal loads",
+    "body": [
+     "As heating moves to electricity, grid demand peaks rise. Lower peaks make buildings more **resilient** and ease the grid.",
+     "Four options, up to **5 points**: an airtight envelope with balanced ventilation, ventilation **energy recovery**, fixing **thermal bridges**, and modelled **peak load reductions**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ea",
+      "items": [
+       {
+        "icon": "home",
+        "t": "Airtight + balanced",
+        "s": "Air leakage test; supply and exhaust within 10%",
+        "badge": "1"
+       },
+       {
+        "icon": "wind",
+        "t": "Energy recovery",
+        "s": "≥70% enthalpy or ≥75% sensible",
+        "badge": "1"
+       },
+       {
+        "icon": "thermo",
+        "t": "Thermal bridging",
+        "s": "ASHRAE 90.1-2022 rules",
+        "badge": "1"
+       },
+       {
+        "icon": "gauge",
+        "t": "Peak load cuts",
+        "s": "Modelled or prescriptive",
+        "badge": "1–3"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Envelope first",
+    "body": [
+     "For all EAc2 options the envelope must meet ASHRAE 90.1's envelope requirements, and envelope efficiency **can't be traded off** against other systems.",
+     "Airtightness is proven by a **pressure test**; buildings under 25,000 sq ft (2,322 m²) test the whole building."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Allowed",
+       "tone": "ok",
+       "items": [
+        "Better envelope",
+        "Heat recovery",
+        "Fewer thermal bridges"
+       ]
+      },
+      "right": {
+       "title": "Not allowed",
+       "tone": "bad",
+       "items": [
+        "Weaker envelope offset by efficient HVAC"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard goes all-electric",
+    "body": [
+     "Air-source heat pumps for heating, heat-pump water heaters and an electric staff kitchen: no on-site combustion except the emergency generator. Weighted [[COP]] for heating and hot water comes out above 1.8, so **Option 1: 5 points**.",
+     "For EAc2 the team specifies heat recovery on the ventilation units and tests airtightness. The emergency generator is fine; emergency systems are excluded."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"An emergency diesel generator rules out EAc1.\"",
+      "fix": "Emergency support systems are allowed in every option."
+     },
+     {
+      "trap": "\"Option 1 and Option 2 add up to 9 points.\"",
+      "fix": "Choose one: Option 1 is 5 points; Option 2 is up to 4."
+     },
+     {
+      "trap": "\"A gas boiler can meet 1.8 COP.\"",
+      "fix": "Combustion can't produce more heat than the fuel's energy; heat pumps can exceed 1."
+     },
+     {
+      "trap": "\"A great HVAC system can make up for a weak envelope in EAc2.\"",
+      "fix": "Envelope efficiency can't be traded off."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l04-q01",
+   "ga-ea-l04-q02",
+   "ga-ea-l04-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Electrification"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EAc2 Reduce Peak Thermal Loads"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 5,
+  "title": "Energy efficiency",
+  "subtitle": "EAc3: loads, design and two ways to earn 10 points",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Loads first, then systems",
+    "body": [
+     "Energy use starts with **loads**: heat lost through the envelope, cooling from sun and people, lighting, and the equipment people plug in.",
+     "Passive design (orientation, shading, insulation, daylight) shrinks loads; efficient systems then meet what's left."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "items": [
+       {
+        "t": "Reduce loads",
+        "s": "Orientation, shading, insulation, airtightness"
+       },
+       {
+        "t": "Efficient systems",
+        "s": "Heat pumps, lighting, controls"
+       },
+       {
+        "t": "Manage plug and process loads",
+        "s": "Efficient equipment, switching off"
+       }
+      ],
+      "end": "Then add renewables"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAc3: up to 10 points",
+    "body": [
+     "**Option 1, prescriptive:** pick efficiency measures from ASHRAE 90.1's Section 11 list (regulated loads, up to 7 points), plus **plug and process load** measures (up to 4). New in v5, so modelling isn't essential.",
+     "**Option 2, energy simulation:** model the design against an ASHRAE 90.1 Appendix G baseline using **future source energy**."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Option 1: Prescriptive",
+       "tone": "ea",
+       "icon": "clipboard",
+       "items": [
+        "Choose listed measures",
+        "Regulated loads 1–7",
+        "Plug & process 1–4"
+       ]
+      },
+      "right": {
+       "title": "Option 2: Simulation",
+       "tone": "ea",
+       "icon": "chart",
+       "items": [
+        "Energy model",
+        "Appendix G baseline",
+        "Future source energy"
+       ]
+      },
+      "caption": "Max 10 points in New Construction either way"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Regulated vs plug and process loads",
+    "body": [
+     "**Regulated** loads are covered by the energy code: heating, cooling, ventilation, lighting, hot water.",
+     "**Plug and process loads** are everything else: computers, appliances, lifts, kitchen and lab equipment. They're a growing share as buildings get more efficient."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Regulated",
+       "tone": "ea",
+       "items": [
+        "HVAC",
+        "Lighting",
+        "Service water heating"
+       ]
+      },
+      "right": {
+       "title": "Plug and process",
+       "tone": "muted",
+       "items": [
+        "Computers, appliances",
+        "Lifts, kitchen, lab"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Efficiency before renewables",
+    "body": [
+     "In Option 2, the improvement needed when **on-site renewables are counted** is more than **three times** higher than without them. LEED wants efficiency first.",
+     "Platinum in New Construction needs **8 of the 10** EAc3 points."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "title": "EAc3 points and Platinum",
+      "unit": "",
+      "min": 0,
+      "max": 10,
+      "ticks": [
+       0,
+       8,
+       10
+      ],
+      "segments": [
+       {
+        "from": 0,
+        "to": 8,
+        "label": "1–7 points",
+        "tone": "ea"
+       },
+       {
+        "from": 8,
+        "to": 10,
+        "label": "8+ for Platinum",
+        "tone": "plat"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's model",
+    "body": [
+     "The team's early simple model showed heating loads dominated by the glazed east façade. Adding external fins and better glazing cut the peak heating and cooling loads before any equipment was sized.",
+     "They then run a full Appendix G model for EAc3 Option 2, and separately plan efficient office equipment and plug-load controls."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"EAc3 requires an energy model.\"",
+      "fix": "Option 1 is a prescriptive path with no model needed."
+     },
+     {
+      "trap": "\"Solar panels are the first step to efficiency.\"",
+      "fix": "Reduce loads first; renewables come after."
+     },
+     {
+      "trap": "\"Plug loads are regulated by the energy code.\"",
+      "fix": "Plug and process loads are separate from regulated loads."
+     },
+     {
+      "trap": "\"Platinum needs all 10 EAc3 points.\"",
+      "fix": "New Construction Platinum needs 8; Core and Shell 5."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l05-q01",
+   "ga-ea-l05-q02",
+   "ga-ea-l05-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3 Enhanced Energy Efficiency"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Energy and Atmosphere: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 6,
+  "title": "Renewables and the grid",
+  "subtitle": "EAc4 and EAc6: clean supply, smart demand",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Three tiers of renewable energy",
+    "body": [
+     "**Tier 1:** on-site generation (or on campus, or a donated system at a **social impact** project).",
+     "**Tier 2:** **new** off-site renewable electricity, operational within 2 years of occupancy or contracted within 5 years of its start.",
+     "**Tier 3:** off-site renewables that are **Green-e** certified or equivalent."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "ea",
+      "items": [
+       {
+        "icon": "sun",
+        "t": "Tier 1",
+        "s": "On site, on campus, or a social impact project",
+        "tag": "most"
+       },
+       {
+        "icon": "plug",
+        "t": "Tier 2",
+        "s": "New off-site renewable electricity"
+       },
+       {
+        "icon": "doc",
+        "t": "Tier 3",
+        "s": "Green-e certified or equivalent",
+        "tag": "least"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "More credit for more impact",
+    "body": [
+     "Points depend on the tier: **5%** of annual site energy from Tier 1 earns a point, while Tier 3 needs **50%** for the same point.",
+     "**100%** from Tier 1 and/or Tier 2 earns the full **5 points** in New Construction. Tiers can be added together."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Share of site energy for 1 point (NC)",
+      "unit": "%",
+      "color": "ea",
+      "max": 50,
+      "rows": [
+       {
+        "label": "Tier 1",
+        "value": 5
+       },
+       {
+        "label": "Tier 2",
+        "value": 20
+       },
+       {
+        "label": "Tier 3",
+        "value": 50
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Contracts and certificates",
+    "body": [
+     "Off-site contracts must last **10 years** (or be prorated over 10).",
+     "The environmental attributes, **renewable energy certificates (RECs)** or other energy attribute certificates, must be **retired** on the project's behalf so nobody else can claim the same green power."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "numbered": false,
+      "items": [
+       {
+        "t": "Renewable power generated",
+        "icon": "sun"
+       },
+       {
+        "t": "Its environmental attributes are held as certificates (RECs)",
+        "icon": "doc"
+       }
+      ],
+      "end": "Certificates retired for the project: claimed once"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAc6: grid interactive",
+    "body": [
+     "Buildings can help the grid: **store** energy when it's cheap and clean and use it at peak times, join a **demand response** programme, automate load control, or plan for **power resilience**.",
+     "Up to **2 points**. Projects must also evaluate grid-interactive measures for their grid and location."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "ea",
+      "items": [
+       {
+        "icon": "battery",
+        "t": "Energy storage",
+        "s": "Electric or thermal",
+        "badge": "1–2"
+       },
+       {
+        "icon": "bolt",
+        "t": "Demand response",
+        "s": "1-year+ contract",
+        "badge": "1"
+       },
+       {
+        "icon": "gear",
+        "t": "Automated control",
+        "s": "System or BAS level",
+        "badge": "1"
+       },
+       {
+        "icon": "shield",
+        "t": "Power resilience",
+        "s": "Keep critical loads running",
+        "badge": "1"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's roof and contract",
+    "body": [
+     "Rooftop solar covers about 10% of annual site energy (Tier 1: 2 points). For the stretch to Platinum the client signs a 10-year contract for power from a new wind farm due online within two years of occupancy (Tier 2).",
+     "With Tier 1 and Tier 2 together covering 100% of site energy, the project earns all 5 points and meets the Platinum renewable requirement."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Buying RECs counts the same as rooftop solar.\"",
+      "fix": "Tier 3 needs far more for the same points than Tier 1."
+     },
+     {
+      "trap": "\"RECs can be resold after use.\"",
+      "fix": "They must be retired for the project."
+     },
+     {
+      "trap": "\"Any off-site wind contract is Tier 2.\"",
+      "fix": "Tier 2 is new generation, within set time limits."
+     },
+     {
+      "trap": "\"A 1-year green power contract is enough.\"",
+      "fix": "Contracts are 10 years or prorated across 10."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l06-q01",
+   "ga-ea-l06-q02",
+   "ga-ea-l06-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Renewable Energy"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EAc6 Grid Interactive"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-ea-l07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "order": 7,
+  "title": "Refrigerants",
+  "subtitle": "EAp5 and EAc7: small leaks, big warming",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Why refrigerants matter",
+    "body": [
+     "Refrigerants in heat pumps, chillers and fridges can be powerful greenhouse gases when they leak.",
+     "**Global warming potential (GWP)** compares a gas's warming effect with the same mass of CO₂. Some older refrigerants also deplete the **ozone layer**."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "GWP",
+       "tone": "ea",
+       "icon": "thermo",
+       "items": [
+        "Warming vs same mass of CO₂",
+        "Lower is better"
+       ]
+      },
+      "right": {
+       "title": "Ozone depletion",
+       "tone": "bad",
+       "icon": "globe",
+       "items": [
+        "Damages the ozone layer",
+        "HCFCs do this"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAp5: the basics",
+    "body": [
+     "**Option 1:** no refrigerants. Small units with under **0.5 lb (225 g)**, such as a household fridge, don't count.",
+     "**Option 2:** inventory all refrigerant equipment, use **no HCFCs** in new equipment, evaluate alternatives for any refrigerant with **GWP above 700**, and leak-check before substantial completion."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "ea",
+      "title": "EAp5 Option 2",
+      "items": [
+       {
+        "t": "Inventory",
+        "s": "Type, GWP and charge of each unit"
+       },
+       {
+        "t": "No HCFCs",
+        "s": "In new equipment"
+       },
+       {
+        "t": "GWP > 700?",
+        "s": "Evaluate alternatives in design"
+       },
+       {
+        "t": "Leak check and repair",
+        "s": "Before substantial completion"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "HCFCs and the Montreal Protocol",
+    "body": [
+     "[[HCFC]]s such as **R-22** and **R-123** damage the ozone layer and often have high [[GWP]]. Developed countries have already phased them out of new equipment under the **Montreal Protocol** and its **Kigali Amendment**.",
+     "In developing countries, teams must make sure specifications exclude them."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Avoid",
+       "tone": "bad",
+       "items": [
+        "HCFCs (e.g. R-22, R-123)",
+        "High-GWP refrigerants without review"
+       ]
+      },
+      "right": {
+       "title": "Prefer",
+       "tone": "ok",
+       "items": [
+        "No refrigerant",
+        "Low-GWP refrigerant",
+        "Low leakage design"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "EAc7: going further",
+    "body": [
+     "Up to **2 points**: no refrigerants, or **low-GWP** refrigerants (weighted average at **80%** of the benchmarks for 1 point, **50%** for 2), plus limiting leakage, or **GreenChill** certification for food retailers.",
+     "Benchmarks: **700** for HVAC, **1,400** for heat-pump water heaters, **300** for other process refrigeration."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "EAc7 GWP benchmarks",
+      "color": "ea",
+      "rows": [
+       {
+        "label": "Heat-pump water heaters",
+        "value": 1400
+       },
+       {
+        "label": "HVAC",
+        "value": 700
+       },
+       {
+        "label": "Other process refrigeration",
+        "value": 300
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's heat pumps",
+    "body": [
+     "Going all-electric means more refrigerant on the roof. The team builds an inventory early and, because the first-choice heat pump uses a refrigerant with [[GWP]] above 700, documents the lower-GWP alternatives they compared.",
+     "They pick units with a lower-GWP refrigerant, which also helps toward EAc7, and the contractor leak-tests every field joint before charging."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"A staff kitchen fridge means the project has refrigerants.\"",
+      "fix": "Units under 0.5 lb (225 g) don't stop Option 1."
+     },
+     {
+      "trap": "\"EAp5 bans refrigerants with GWP over 700.\"",
+      "fix": "It requires evaluating alternatives, not a ban."
+     },
+     {
+      "trap": "\"GWP and ozone depletion are the same thing.\"",
+      "fix": "[[GWP]] is warming; ozone depletion is damage to the ozone layer."
+     },
+     {
+      "trap": "\"HCFCs are fine in new equipment if serviced well.\"",
+      "fix": "EAp5 doesn't allow [[HCFC]]s in new equipment."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-ea-l07-q01",
+   "ga-ea-l07-q02",
+   "ga-ea-l07-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Fundamental Refrigerant Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "EAc7 Enhanced Refrigerant Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]
