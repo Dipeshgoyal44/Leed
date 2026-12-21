@@ -1,0 +1,1396 @@
+[
+ {
+  "id": "ga-num-process-01",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-proc-l03",
+  "value": "110",
+  "meaning": "Total points in LEED v5 BD+C (New Construction and Core and Shell)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-02",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-proc-l03",
+  "value": "40 / 50 / 60 / 80",
+  "meaning": "Points for Certified / Silver / Gold / Platinum (Platinum also needs the v5 decarbonization requirements)",
+  "sources": [
+   {
+    "id": "cert-guide",
+    "where": "Certify: Certification levels"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-03",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l04",
+  "value": "60%",
+  "meaning": "New Construction: at least this share of gross floor area must be complete",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Selection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-04",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l04",
+  "value": "40%",
+  "meaning": "Core and Shell: more than this share of gross floor area is incomplete",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Selection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-05",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l04",
+  "value": "40% to 60%",
+  "meaning": "The in-between zone where the team decides which rating system fits best",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Selection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-06",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l04",
+  "value": "60%",
+  "meaning": "A project type's extra requirements apply once it makes up this share of gross floor area",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Project Type Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-07",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l04",
+  "value": "1 year",
+  "meaning": "O+M: the building must be fully operational and occupied for at least this long",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Selection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-08",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l04",
+  "value": "4 storeys",
+  "meaning": "BD+C excludes single-family and multi-family residential buildings with fewer than this",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Selection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-09",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l05",
+  "value": "1,000 sq ft (93 m²)",
+  "meaning": "Minimum gross floor area for BD+C and O+M projects (MPR 3)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Minimum Program Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-10",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l05",
+  "value": "250 sq ft (22 m²)",
+  "meaning": "Minimum gross floor area for ID+C projects (MPR 3)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Minimum Program Requirements"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-11",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l07",
+  "value": "20–25 business days",
+  "meaning": "Standard time for GBCI to return a preliminary review",
+  "sources": [
+   {
+    "id": "cert-guide",
+    "where": "Review"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-process-12",
+  "exam": "ga",
+  "domain": "process",
+  "ratingSystem": "general",
+  "lessonId": "ga-proc-l01",
+  "value": "100 questions, 2 hours",
+  "meaning": "The Green Associate exam (plan for 2 hours 20 minutes in total)",
+  "sources": [
+   {
+    "id": "ga-handbook",
+    "where": "Exam format"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-01",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l01",
+  "value": "33",
+  "meaning": "EA points in New Construction, the largest category",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-02",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "value": "1 January 2028",
+  "meaning": "From this registration date, EAp2 must use ASHRAE 90.1-2022",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp2 Minimum Energy Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-03",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l02",
+  "value": "25 years",
+  "meaning": "Length of the carbon projection USGBC produces for EAp1",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp1 Operational Carbon Projection and Decarbonization Plan"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-04",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "value": "2 projects",
+  "meaning": "EAp3: the CxP's minimum experience, on projects of equal or larger scope",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp3 Fundamental Commissioning"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-05",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "value": "5 years",
+  "meaning": "EAp4: commitment to share energy data (or until ownership or lessee changes)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp4 Energy Metering and Reporting"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-06",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l03",
+  "value": "3 years",
+  "meaning": "EAc5 Option 2: minimum monitoring-based commissioning commitment",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc5 Enhanced Commissioning"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-07",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "value": "1.8 COP",
+  "meaning": "EAc1: minimum weighted heating and hot water efficiency",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Electrification"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-08",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l04",
+  "value": "20°F (−6.5°C)",
+  "meaning": "EAc1: outdoor temperature below which 'low temperatures' begin",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc1 Electrification"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-09",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l05",
+  "value": "8 of 10",
+  "meaning": "EAc3 points New Construction needs for Platinum (Core and Shell: 5 of 7)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc3 Enhanced Energy Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-10",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "value": "10 years",
+  "meaning": "EAc4: minimum off-site renewable contract (shorter ones are prorated)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Renewable Energy"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-11",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l06",
+  "value": "5% / 20% / 50%",
+  "meaning": "EAc4 New Construction: site energy for 1 point from Tier 1 / Tier 2 / Tier 3",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc4 Renewable Energy"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-12",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "value": "700 GWP",
+  "meaning": "EAp5: refrigerants above this need alternatives evaluated",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Fundamental Refrigerant Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-13",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "value": "0.5 lb (225 g)",
+  "meaning": "EAp5: equipment with less refrigerant than this doesn't stop Option 1",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAp5 Fundamental Refrigerant Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ea-14",
+  "exam": "ga",
+  "domain": "ea",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ea-l07",
+  "value": "80% / 50%",
+  "meaning": "EAc7: weighted GWP versus benchmarks for 1 / 2 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EAc7 Enhanced Refrigerant Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-01",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "value": "11%",
+  "meaning": "Minimum share of annual global emissions from building materials (MR overview)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Materials and Resources: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-02",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l01",
+  "value": "18 (21)",
+  "meaning": "MR points in New Construction (Core and Shell)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-03",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "value": "A1–A3",
+  "meaning": "MRp2: the cradle-to-gate stages the team must quantify",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRp2 Quantify and Assess Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-04",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l02",
+  "value": "10% / 20% / 30% / 40%",
+  "meaning": "MRc2 WBLCA (New Construction): GWP cut for 3 / 4 / 5 / 6 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc2 Reduce Embodied Carbon"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-05",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l03",
+  "value": "35% / 50%",
+  "meaning": "MRc1 New Construction: structure and enclosure reused for 2 / 3 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc1 Building and Materials Reuse"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-06",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "value": "90% / 80%",
+  "meaning": "MRc3: compliance for Path 1 categories / added categories",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc3 Low-Emitting Materials"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-07",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l04",
+  "value": "1× / 2× / 3×",
+  "meaning": "MRc4: multipliers for Level 1 / 2 / 3 (score capped at 5 per product)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc4 Building Product Selection and Procurement"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-08",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "value": "50% / 75%",
+  "meaning": "MRc5: C&D waste diverted for 1 / 2 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-09",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "value": "200%",
+  "meaning": "MRc5: how salvaged materials count compared with other diverted materials",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-mr-10",
+  "exam": "ga",
+  "domain": "mr",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-mr-l05",
+  "value": "35%",
+  "meaning": "MRc5: maximum recycling rate when a facility's rate isn't third-party verified",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "MRc5 Construction and Demolition Waste Diversion"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-01",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l01",
+  "value": "More than 1 hour",
+  "meaning": "Continuous time per person per day that makes a space regularly occupied",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Getting Started: space types"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-02",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "value": "MERV 13",
+  "meaning": "EQp2: minimum filter rating (or ISO ePM1 50%)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-03",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "value": "25 ft (7.5 m)",
+  "meaning": "EQp3: smoking areas must be at least this far from entries, intakes and operable windows",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp3 No Smoking or Vehicle Idling"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-04",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l02",
+  "value": "1,000 cfm (472 L/s)",
+  "meaning": "EQp2: outdoor air intake above which airflow must be measured",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQp2 Fundamental Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-05",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "value": "15%",
+  "meaning": "EQc1 Option 1: outdoor air above the EQp2 minimum (in 95% of regularly occupied spaces)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc1 Enhanced Air Quality"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-06",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "value": "500 µg/m³",
+  "meaning": "EQc5: TVOC level above which the team must investigate",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-07",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l03",
+  "value": "3–6 ft (1–2 m)",
+  "meaning": "EQc5: height above the floor for continuous monitors",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc5 Air Quality Testing and Monitoring"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-08",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "value": "40% / 55% / 65% / 75%",
+  "meaning": "EQc2 daylight simulation: average sDA for 1 / 2 / 3 / 4 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-09",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "value": "75% / 90%",
+  "meaning": "EQc2 quality views: regularly occupied floor area for 2 / 3 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-10",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "value": "VLT above 40%",
+  "meaning": "EQc2: glazing needed for quality views",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-11",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l04",
+  "value": "UGR 19 / CRI 90",
+  "meaning": "EQc2 quality lighting: maximum glare rating / minimum colour rendering",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc2 Occupant Experience"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-eq-12",
+  "exam": "ga",
+  "domain": "eq",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-eq-l05",
+  "value": "2 days",
+  "meaning": "EQc4: how long spaces must stay thermally habitable in a power outage",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "EQc4 Resilient Spaces"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-01",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l01",
+  "value": "9",
+  "meaning": "WE points in New Construction (8 of them in WEc2)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-02",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "value": "1.28 gpf",
+  "meaning": "WEp2 maximum for a toilet (full flush; baseline 1.6)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-03",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "value": "0.5 gpf",
+  "meaning": "WEp2 maximum for a urinal (baseline 1.0)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-04",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "value": "2.0 gpm",
+  "meaning": "WEp2 maximum for a showerhead (baseline 2.5)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-05",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "value": "0.5 / 1.5 gpm",
+  "meaning": "WEp2 maximum for public / private lavatory faucets",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-06",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l02",
+  "value": "20%",
+  "meaning": "WEp2 performance path: fixture water use below baseline",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-07",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "value": "30%",
+  "meaning": "WEp2: minimum cut in the irrigation requirement",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-08",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l03",
+  "value": "2 years",
+  "meaning": "Maximum temporary irrigation for 'no irrigation' (plant establishment)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEp2 Minimum Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-09",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "value": "30% / 35% / 40%",
+  "meaning": "WEc2 Option 2: fixture savings for 1 / 2 / 3 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-10",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l04",
+  "value": "100 meals a day",
+  "meaning": "Commercial kitchens below this don't use the WEc2 kitchen table (or need WEc1 submeters)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc2 Enhanced Water Efficiency; WEc1"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-we-11",
+  "exam": "ga",
+  "domain": "we",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-we-l05",
+  "value": "80%",
+  "meaning": "WEc1 submeters: share of indoor fixtures the metered systems must serve",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "WEc1 Water Metering and Leak Detection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "value": "15",
+  "meaning": "LT points (New Construction and Core and Shell)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "value": "100 ft / 50 ft",
+  "meaning": "LTc1 Option 2: keep away from water bodies / wetlands",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "value": "60% / 80% AMI",
+  "meaning": "LTc2: income cap for affordable rental / for-sale units",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "value": "15 years",
+  "meaning": "LTc2: minimum time rental units stay affordable",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-05",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "value": "15%",
+  "meaning": "LTc2: local hires (support local economy) or apprentice construction hours",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-06",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "value": "0.25 mi / 0.5 mi",
+  "meaning": "LTc3: walk to bus or streetcar stops / rail and BRT",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-07",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "value": "60 / 70 / 80",
+  "meaning": "LTc3: Walk Score for 1 / 2 / 3 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-08",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "value": "30% / 60% / 100%",
+  "meaning": "LTc4: parking cut from base ratios for 1 / 2 / 3 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-09",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "value": "600 ft / 300 ft",
+  "meaning": "LTc4: short-term bike racks from a main entrance / long-term storage from a functional entry",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-10",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "value": "1%",
+  "meaning": "LTc4: share of regular occupants served by showers and changing facilities",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-lt-11",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "value": "5% or 2 / 10% or 4",
+  "meaning": "LTc5 commercial: EV charging spaces for 1 / 2 points (whichever is greater)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-01",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "value": "11",
+  "meaning": "SS points (New Construction and Core and Shell)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-02",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l01",
+  "value": "7 days / 14 days",
+  "meaning": "SSp1 erosion control inspections (14 days plus within 24 hours of a 0.25 in storm)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSp1 Minimized Site Disturbance"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-03",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "value": "40%",
+  "meaning": "SSc1: greenfield area protected from development",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-04",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "value": "20% / 40%",
+  "meaning": "SSc1: previously disturbed area restored for 1 / 2 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-05",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "value": "50 ft",
+  "meaning": "SSc1: bird-friendly glass from grade up to this height",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc1 Biodiverse Habitat"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-06",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l02",
+  "value": "30% / 25%",
+  "meaning": "SSc2: outdoor space share of site / vegetated share of that space",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc2 Accessible Outdoor Space"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-07",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l03",
+  "value": "80th / 85th / 90th",
+  "meaning": "SSc3: rainfall percentile retained for 1 / 2 / 3 points",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc3 Rainwater Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-08",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "value": "SRI 82 / 39",
+  "meaning": "SSc5: initial SRI for low-sloped / steep-sloped roofs",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ss-09",
+  "exam": "ga",
+  "domain": "ss",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ss-l04",
+  "value": "SR 0.33",
+  "meaning": "SSc5: minimum initial solar reflectance for paving",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "SSc5 Heat Island Reduction"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ip-01",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l01",
+  "value": "4 perspectives",
+  "meaning": "IPc1 charrette: minimum key perspectives besides the owner",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc1 Integrative Design Process"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ip-02",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-ip-l02",
+  "value": "2 hazards",
+  "meaning": "IPp1: minimum priority hazards to address (used again in SSc4)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPp1 Climate Resilience Assessment"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-num-ip-03",
+  "exam": "ga",
+  "domain": "ip",
+  "ratingSystem": "bdc-cs",
+  "lessonId": "ga-ip-l03",
+  "value": "6",
+  "meaning": "IPc2 Green Leases: maximum points (Core and Shell only)",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "IPc2 Green Leases"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

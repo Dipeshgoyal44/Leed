@@ -18,6 +18,10 @@ export default function Cards() {
         <p className="t-foot mb-4">{unseen} not seen yet · {all.length} in total</p>
         {due ? <Button href="/cards/review/?mode=due">Review due cards</Button> : <Button href="/cards/review/?mode=new" kind="secondary" disabled={!unseen}>Learn new cards</Button>}
       </Card>
+      <Section title="Numbers to know" footer="Thresholds, limits and point bands, all on one page. Hide them to test yourself.">
+        <Row href="/numbers/" detail={all.filter((c) => c.deck === 'numbers').length}>See the list</Row>
+        <Row href="/cards/review/?mode=numbers">Practise them as cards</Row>
+      </Section>
       <Section title="Browse by domain">
         {domainsFor(settings.exam).map((d) => {
           const n = all.filter((c) => c.domain === d.id).length;

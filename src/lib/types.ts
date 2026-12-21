@@ -92,6 +92,17 @@ export interface Card extends ContentBase {
   front: string;
   back: string;
   frontDiagram?: DiagramRef;
+  /** Set on cards built from the numbers-to-know list */
+  deck?: 'numbers';
+}
+
+/** A key number to remember, shown on /numbers/ and used as a flashcard. */
+export interface NumberFact extends ContentBase {
+  lessonId: string;
+  /** The number itself, e.g. "1.28 gpf" */
+  value: string;
+  /** What it is, phrased so it works as a flashcard prompt */
+  meaning: string;
 }
 
 export interface GlossaryEntry {

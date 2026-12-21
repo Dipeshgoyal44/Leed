@@ -1,0 +1,37 @@
+{
+ "lastChecked": "2026-12-21",
+ "source": { "id": "ga-handbook", "where": "Identification requirements; Exam format; What to expect at a test center; What to expect at virtual check-in" },
+ "note": "Paraphrased from the official candidate handbook. Rules can change, so check the handbook and your Prometric confirmation email before the day.",
+ "groups": [
+  {
+   "id": "centre",
+   "title": "At a test centre",
+   "items": [
+    "Arrive at least 30 minutes before your appointment. If you arrive after the start time, you lose your seat and the fee.",
+    "Bring one original government-issued ID (no copies or digital IDs). It must show your first and last name exactly as you registered, a recent photo, your signature, and issue and expiry dates, and it must not be expired.",
+    "Your belongings go in a locker. Expect a security check: empty your pockets, and take off your watch, fitness tracker and jewellery (wedding rings and religious jewellery are exempt).",
+    "You can take a break by raising your hand, but the exam clock keeps running."
+   ]
+  },
+  {
+   "id": "online",
+   "title": "If you’re taking it online",
+   "items": [
+    "Log in to ProProctor 30 minutes before your appointment, with your ID ready.",
+    "Use a laptop or desktop with a single screen. iPads and tablets aren’t supported, and a wired internet connection is recommended.",
+    "Clear your desk, and cover any windows or glass doors in the room.",
+    "No breaks: stay in your seat and in view of the webcam. Use the on-screen notepad and calculator; paper and physical calculators aren’t allowed."
+   ]
+  },
+  {
+   "id": "during",
+   "title": "During the exam",
+   "items": [
+    "100 multiple-choice questions in 2 hours, each with one correct answer. Allow 2 hours 20 minutes in total.",
+    "Answer every question. Unscored questions are mixed in, and you won’t know which ones they are.",
+    "You can skip questions, flag them to come back to, and change your answers.",
+    "If you think a question has an error, use the comment button, then tell GBCI within 10 business days."
+   ]
+  }
+ ]
+}

@@ -8,6 +8,7 @@ import { masteryByDomain } from '@/lib/selectors';
 import { domainsWithContent, lessonsFor } from '@/lib/content';
 import { readiness, READY_MASTERY_PERCENT, READY_MOCK_PERCENT } from '@/lib/scoring';
 import * as db from '@/lib/db';
+import { CountdownPlan } from '@/components/CountdownPlan';
 
 const LEVEL = {
   'not-yet': { t: 'Not yet', c: 'var(--bad)', bg: 'var(--bad-soft)' },
@@ -51,6 +52,8 @@ export default function Progress() {
           A rough guide, not a prediction of your result. It looks for {READY_MOCK_PERCENT}%+ on your last two full mocks and {READY_MASTERY_PERCENT}%+ mastery in every domain.
         </p>
       </Card>
+
+      {settings.examDate ? <CountdownPlan full /> : null}
 
       <h2 className="t-caps mb-2 px-4">Mastery by domain</h2>
       <Card className="mb-2 space-y-4">

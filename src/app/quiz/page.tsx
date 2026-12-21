@@ -12,7 +12,7 @@ import { Button, Page, ProgressBar } from '@/components/ui';
 import { domainInfo } from '@/lib/domains';
 import type { DomainId, Question } from '@/lib/types';
 
-const TITLES: Record<string, string> = { weak: 'Weak spots', mistakes: 'My mistakes', lucky: 'Lucky guesses', mixed: 'Mixed review', domain: 'Practice' };
+const TITLES: Record<string, string> = { weak: 'Weak spots', mistakes: 'My mistakes', lucky: 'Lucky guesses', mixed: 'Mixed review', domain: 'Practice', warmup: 'Warm-up' };
 const MAX = 10;
 
 export default function Quiz() {
@@ -32,18 +32,23 @@ export default function Quiz() {
     else if (mode === 'mistakes') pool = mistakes(exam, app.items);
     else if (mode === 'lucky') pool = luckyGuesses(exam, app.items);
     else if (mode === 'domain') pool = questionsFor(exam).filter((x) => x.domain === q.get('d'));
-    else pool = questionsFor(exam);
+    else if (mode === 'warmup') {
+      // Confidence first: questions she last answered correctly, without guessing.
+      const known = questionsFor(exam).filter((x) => { const a = app.items.get(x.id)?.attempts.at(-1); return a?.correct && a.confidence !== 'guess'; });
+      pool = known.length >= MAX ? known : [...known, ...seededShuffle(questionsFor(exam).filter((x) => !known.includes(x)), Date.now() % 100000)].slice(0, MAX);
+    } else pool = questionsFor(exam);
     // Unseen questions first, then least recently answered; interleave domains.
     const seed = Date.now() % 100000;
-    const shuffled = seededShuffle(pool, seed).sort((a, b) => (app.items.get(a.id)?.attempts.length ?? 0) - (app.items.get(b.id)?.attempts.length ?? 0));
+    const shuffled = mode === 'warmup' ? seededShuffle(pool, seed) : seededShuffle(pool, seed).sort((a, b) => (app.items.get(a.id)?.attempts.length ?? 0) - (app.items.get(b.id)?.attempts.length ?? 0));
     setList(interleave(shuffled.slice(0, MAX)));
   }, [q, app.ready, app.settings.exam, app.items, list, mode]);
 
   if (!list) return null;
+  const backHref = mode === 'warmup' ? '/exam-day/' : '/practice/';
   const title = mode === 'domain' && q?.get('d') ? domainInfo(q.get('d') as DomainId, app.settings.exam).name : TITLES[mode] ?? 'Practice';
   if (!list.length)
     return (
-      <Page title={title} back={{ href: '/practice/', label: 'Practice' }}>
+      <Page title={title} back={{ href: backHref, label: mode === 'warmup' ? 'Exam day' : 'Practice' }}>
         <p>Nothing here yet. {mode === 'domain' ? '' : 'That’s good news.'}</p>
       </Page>
     );
@@ -56,7 +61,7 @@ export default function Quiz() {
         </p>
         <div className="mt-8 space-y-3">
           <Button onClick={() => { setList(null); setI(0); setRight(0); }}>Another 10</Button>
-          <Button kind="secondary" onClick={() => router.push('/practice/')}>Back to Practice</Button>
+          <Button kind="secondary" onClick={() => router.push(backHref)}>{mode === 'warmup' ? 'Back to Exam day' : 'Back to Practice'}</Button>
         </div>
       </main>
     );
@@ -64,7 +69,7 @@ export default function Quiz() {
   return (
     <main className="safe-top mx-auto max-w-xl px-4 pb-10">
       <div className="flex items-center gap-3 py-2">
-        <button onClick={() => router.push('/practice/')} className="min-h-11 pr-2 font-semibold text-[var(--accent)]">Close</button>
+        <button onClick={() => router.push(backHref)} className="min-h-11 pr-2 font-semibold text-[var(--accent)]">Close</button>
         <div className="flex-1"><ProgressBar value={(i / list.length) * 100} label="Practice progress" /></div>
         <span className="t-foot">{i + 1}/{list.length}</span>
       </div>

@@ -11,6 +11,7 @@ import { Sprout, WeekDots, stageFor, SPROUT_STAGES } from '@/components/Sprout';
 import { DomainIcon } from '@/components/DomainIcon';
 import { Diagram } from '@/components/diagrams';
 import { useStorageStatus } from '@/lib/storageStatus';
+import { CountdownPlan } from '@/components/CountdownPlan';
 
 function greeting() {
   const h = new Date().getHours();
@@ -73,6 +74,8 @@ export default function Today() {
         </Notice>
       ) : null}
 
+      {daysToExam !== null && daysToExam <= 3 ? <CountdownPlan /> : null}
+
       <Card className="mb-5">
         <div className="flex items-baseline justify-between">
           <p className="t-caps">Today’s session</p>
@@ -119,6 +122,8 @@ export default function Today() {
         </Link>
       ) : null}
 
+      {daysToExam !== null && daysToExam > 3 ? <CountdownPlan /> : null}
+
       <Card className="mb-5">
         <div className="mb-3 flex items-baseline justify-between">
           <p className="t-caps">This week</p>
@@ -145,11 +150,12 @@ export default function Today() {
         </Notice>
       ) : null}
 
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-2 gap-3">
         {[
           { href: '/mock/', label: 'Mock exams', icon: 'clock' },
+          { href: '/numbers/', label: 'Numbers to know', icon: 'percent' },
+          { href: '/exam-day/', label: 'Exam day', icon: 'calendar' },
           { href: '/glossary/', label: 'Glossary', icon: 'doc' },
-          { href: '/exam-info/', label: 'About the exam', icon: 'check' },
         ].map((t) => (
           <Link key={t.href} href={t.href} className="lift flex min-h-24 flex-col items-center justify-center gap-2 rounded-[20px] bg-[var(--surface)] p-3 text-center active:opacity-80">
             <DomainIcon icon={t.icon} size={34} />

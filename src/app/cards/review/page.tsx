@@ -25,6 +25,7 @@ export default function CardReview() {
     if (mode === 'due') pool = all.filter((c) => { const s = app.items.get(c.id); return s && isDue(s, app.today); });
     else if (mode === 'new') pool = all.filter((c) => !app.items.has(c.id)).slice(0, 10);
     else if (mode === 'domain') pool = all.filter((c) => c.domain === q.get('d'));
+    else if (mode === 'numbers') pool = all.filter((c) => c.deck === 'numbers' && (!q.get('d') || c.domain === q.get('d')));
     setList(interleave(pool));
   }, [q, app.ready, app.settings.exam, app.items, app.today, list]);
 

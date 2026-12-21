@@ -51,7 +51,7 @@ test('every screen loads without errors or sideways scrolling', async ({ page })
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
-  for (const path of ['/', '/learn/', '/practice/', '/cards/', '/progress/', '/settings/', '/mock/', '/glossary/', '/exam-info/', '/sources/', ...DOMAINS.map((d) => `/summary/?d=${d}`)]) {
+  for (const path of ['/', '/learn/', '/practice/', '/cards/', '/progress/', '/settings/', '/mock/', '/glossary/', '/exam-info/', '/sources/', '/numbers/', '/exam-day/', ...DOMAINS.map((d) => `/summary/?d=${d}`)]) {
     await page.goto(path);
     await expect(page.locator('h1').first()).toBeVisible();
     await noHorizontalScroll(page);
@@ -137,4 +137,40 @@ test('from the Home Screen, Settings says progress is saved and Today shows no t
   await expect(page.getByText('You’re in a browser tab.')).toHaveCount(0);
   await page.goto('/settings/');
   await expect(page.getByTestId('storage-status')).toContainText('Saved on this iPhone');
+});
+
+test('numbers to know: list, cover to self-test, and practise as cards', async ({ page }) => {
+  await page.goto('/numbers/');
+  await expect(page.getByText('1.28 gpf')).toBeVisible();
+  await page.getByRole('button', { name: 'Hide numbers' }).click();
+  await expect(page.getByText('1.28 gpf')).toHaveCount(0);
+  await page.getByRole('button', { name: /Show the number for: WEp2 maximum for a toilet/ }).click();
+  await expect(page.getByText('1.28 gpf')).toBeVisible();
+  await page.getByRole('link', { name: 'Practise as cards' }).click();
+  await expect(page.getByText(/What’s the number\?/)).toBeVisible();
+});
+
+test('with an exam date, Today and Progress show the countdown plan', async ({ page }) => {
+  const d = new Date(Date.now() + 40 * 86_400_000);
+  const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  await page.goto('/settings/');
+  await page.getByLabel('Exam date (optional)').fill(iso);
+  await page.goto('/');
+  await expect(page.getByTestId('countdown-days')).toHaveText('40 days to your exam');
+  await expect(page.getByText(/lessons? a week/)).toBeVisible();
+  await page.goto('/progress/');
+  await expect(page.getByText('Full mock exam 2')).toBeVisible();
+});
+
+test('exam day mode: checklist ticks stick, and the warm-up runs', async ({ page }) => {
+  await page.goto('/exam-day/');
+  const first = page.getByRole('checkbox').first();
+  await first.click();
+  await expect(first).toHaveAttribute('aria-checked', 'true');
+  await page.reload();
+  await expect(page.getByRole('checkbox').first()).toHaveAttribute('aria-checked', 'true');
+  await page.getByRole('link', { name: '10-question warm-up' }).click();
+  await expect(page).toHaveURL(/mode=warmup/);
+  await expect(page.getByText('Warm-up', { exact: true })).toBeVisible();
+  await expect(page.getByText('1/10')).toBeVisible();
 });

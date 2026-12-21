@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { DIAGRAMS } from '../src/components/diagrams/index';
 import { GA_DOMAINS } from '../src/lib/domains';
-import type { Card, DiagramRef, DomainSummary, GlossaryEntry, Lesson, Question, Source } from '../src/lib/types';
+import type { Card, DiagramRef, DomainSummary, GlossaryEntry, Lesson, NumberFact, Question, Source } from '../src/lib/types';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const strict = process.argv.includes('--strict');
@@ -19,6 +19,7 @@ const err = (m: string) => errors.push(m);
 const sources = read<Source[]>('content/sources.json');
 const sourceIds = new Set(sources.map((s) => s.id));
 const glossary = read<GlossaryEntry[]>('content/ga/glossary.json');
+const numbers = read<NumberFact[]>('content/ga/numbers.json');
 
 const lessons: Lesson[] = [];
 const questions: Question[] = [];
@@ -112,6 +113,17 @@ for (const c of cards) {
   if (!c.front.trim() || !c.back.trim()) err(`${c.id}: empty side`);
 }
 
+for (const n of numbers) {
+  checkBase(n);
+  checkProvenance(n.id, n);
+  if (!lessonIds.has(n.lessonId)) err(`${n.id}: lesson ${n.lessonId} not found`);
+  if (!n.value?.trim() || !n.meaning?.trim()) err(`${n.id}: empty value or meaning`);
+}
+
+const examDay = read<{ lastChecked: string; source: { id: string; where: string }; groups: { items: string[] }[] }>('content/exam-day.json');
+checkProvenance('exam-day', { sources: [examDay.source], lastChecked: examDay.lastChecked, status: 'verified' });
+if (!examDay.groups.every((g) => g.items.length)) err('exam-day: empty group');
+
 const terms = new Set<string>();
 for (const g of glossary) {
   const k = g.term.toLowerCase();
@@ -155,7 +167,7 @@ const unverifiedGloss = glossary.filter((g) => g.status === 'unverified').map((g
 const diagQs = questions.filter((q) => q.diagram).length;
 
 console.log('\nContent coverage (Green Associate)\n' + rows.join('\n'));
-console.log(`\nTotals: ${lessons.length} lessons, ${questions.length} questions (${diagQs} diagram-based), ${cards.length} cards, ${glossary.length} glossary terms`);
+console.log(`\nTotals: ${lessons.length} lessons, ${questions.length} questions (${diagQs} diagram-based), ${cards.length} cards, ${glossary.length} glossary terms, ${numbers.length} numbers to know`);
 const lv = (l: string) => questions.filter((q) => q.level === l).length;
 console.log(`Question levels: recall ${lv('recall')}, application ${lv('application')}, analysis ${lv('analysis')}`);
 if (unverified.length || unverifiedGloss.length) console.log(`Unverified: ${[...unverified, ...unverifiedGloss.map((t) => 'glossary:' + t)].join(', ')}`);

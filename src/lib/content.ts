@@ -1,9 +1,10 @@
 // Content index. Content lives in /content as JSON, separate from code.
 // To add a domain: add its JSON files, then run node scripts/gen-content-index.mjs.
-import type { Card, DomainId, DomainSummary, ExamId, GlossaryEntry, Lesson, Question, Source } from './types';
+import type { Card, DomainId, DomainSummary, ExamId, GlossaryEntry, Lesson, NumberFact, Question, Source } from './types';
 
 import sourcesJson from '@content/sources.json';
 import glossaryGa from '@content/ga/glossary.json';
+import numbersGa from '@content/ga/numbers.json';
 import { LESSONS_RAW, QUESTIONS_RAW, CARDS_RAW, SUMMARY_RAW } from './content-index';
 import { GA_DOMAINS } from './domains';
 
@@ -12,7 +13,13 @@ export const GLOSSARY = glossaryGa as GlossaryEntry[];
 
 const LESSONS = LESSONS_RAW as Lesson[];
 const QUESTIONS = QUESTIONS_RAW as Question[];
-const CARDS = CARDS_RAW as Card[];
+export const NUMBERS = numbersGa as NumberFact[];
+/** Each number becomes a flashcard: the meaning on the front, the number on the back. */
+export function numberCard(n: NumberFact): Card {
+  const { value, meaning, ...rest } = n;
+  return { ...rest, front: `What’s the number? ${meaning}`, back: `**${value}**`, deck: 'numbers' };
+}
+const CARDS = [...(CARDS_RAW as Card[]), ...NUMBERS.map(numberCard)];
 const SUMMARIES = (SUMMARY_RAW as (DomainSummary | null)[]).filter((s): s is DomainSummary => !!s);
 const pathIndex = (d: string) => GA_DOMAINS.findIndex((g) => g.id === d);
 
@@ -26,6 +33,9 @@ export function questionsFor(exam: ExamId): Question[] {
 }
 export function cardsFor(exam: ExamId): Card[] {
   return CARDS.filter((c) => c.exam === exam);
+}
+export function numbersFor(exam: ExamId): NumberFact[] {
+  return NUMBERS.filter((n) => n.exam === exam).sort((a, b) => pathIndex(a.domain) - pathIndex(b.domain));
 }
 export function summaryFor(exam: ExamId, domain: DomainId): DomainSummary | undefined {
   return SUMMARIES.find((s) => s.exam === exam && s.domain === domain);
