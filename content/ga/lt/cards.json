@@ -1,0 +1,322 @@
+[
+ {
+  "id": "ga-lt-l01-c01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "front": "LT points",
+  "back": "15 in both New Construction and Core and Shell · no prerequisites.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Location and Transportation: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-c02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "front": "LTc1 options",
+  "back": "Previously developed site (1) OR avoid sensitive land on an undeveloped site (1).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Location and Transportation: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-c03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "front": "Sensitive land",
+  "back": "Prime farmland · floodplain · notable habitat · 100 ft of water bodies · 50 ft of wetlands · steep slopes.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Location and Transportation: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-c04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "front": "Transport facts (LT overview)",
+  "back": "Transport ≈ ¼ of energy-related carbon; transit cuts emissions up to ⅔ per passenger-km.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Location and Transportation: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-c01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "front": "LTc2 priority sites",
+  "back": "Brownfield remediation 2 · historic district 1.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-c02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "front": "LTc2 housing and jobs",
+  "back": "15% local construction jobs 1 · affordable housing (10% of floor area; rent ≤ 60% AMI for 15 yrs, sale ≤ 80% AMI) 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-c03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "front": "LTc2 equitable construction",
+  "back": "Apprentices ≥ 15% of hours, or monthly on-site life-skills course → 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-c04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "front": "LTc2 maximum",
+  "back": "2 points.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-c01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "front": "LTc3 transit distances",
+  "back": "Bus/streetcar 0.25 mi (400 m) · rail, BRT, ferry 0.5 mi (800 m).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-c02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "front": "LTc3 transit trips",
+  "back": "Weekday/weekend: 72/30 → 1 · 132/78 → 2 · 160/120 → 3 · 360/216 → 4.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-c03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "front": "LTc3 walkable location",
+  "back": "Walk Score 60/70/80 → 1/2/3, or 4/8/11 uses within 0.5 mi (3 of 5 categories, max 2 per type).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-c04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "front": "LTc3 maximum",
+  "back": "6 points (density 1–2 · transit 1–4 · walkable 1–3).",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-c01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "front": "LTc4 parking",
+  "back": "Reduce 30% → 1 · 60% → 2 · no parking → 3. Or market-rate fee → 2.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-c02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "front": "LTc4 active travel",
+  "back": "Bike network + storage (1) · showers for 1% (1) · repair station (1). Max 4.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-c03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "front": "Bike storage distances",
+  "back": "Network within 600 ft · short-term within 600 ft of main entrance · long-term within 300 ft.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-c04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "front": "LTc5 EVs (commercial)",
+  "back": "EVSE 5% or 2 → 1 · 10% or 4 → 2. EV-ready 10% or 10 → 1. No double counting.",
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

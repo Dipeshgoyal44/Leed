@@ -1,0 +1,116 @@
+{
+ "exam": "ga",
+ "domain": "lt",
+ "title": "Location and Transportation on one page",
+ "blocks": [
+  {
+   "heading": "Why it matters",
+   "points": [
+    "Third-largest category: 15 points, no prerequisites.",
+    "Transport ≈ ¼ of energy-related carbon; transit cuts up to ⅔ per passenger-km.",
+    "LTc3 is the big one (6)."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "color": "lt",
+     "rows": [
+      {
+       "label": "LTc3",
+       "value": 6
+      },
+      {
+       "label": "LTc4",
+       "value": 4
+      },
+      {
+       "label": "LTc2",
+       "value": 2
+      },
+      {
+       "label": "LTc5",
+       "value": 2
+      },
+      {
+       "label": "LTc1",
+       "value": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Land and equity",
+   "points": [
+    "LTc1: previously developed site, or avoid sensitive land (water 100 ft, wetland 50 ft).",
+    "LTc2: brownfield 2 · historic 1 · 15% local jobs 1 · affordable housing 2 · apprentices 2. Max 2."
+   ]
+  },
+  {
+   "heading": "Compact and connected",
+   "points": [
+    "Bus 0.25 mi · rail/BRT/ferry 0.5 mi.",
+    "Trips 72/30 → 1 ... 360/216 → 4.",
+    "Walk Score 60/70/80 or 4/8/11 uses."
+   ],
+   "diagram": {
+    "id": "compare",
+    "props": {
+     "left": {
+      "title": "0.25 mi",
+      "tone": "lt",
+      "items": [
+       "Bus, streetcar",
+       "Density radius"
+      ]
+     },
+     "right": {
+      "title": "0.5 mi",
+      "tone": "lt",
+      "items": [
+       "Rail, BRT, ferry",
+       "Walkable uses"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "heading": "Fewer cars",
+   "points": [
+    "TDM assessment: VMT and carbon.",
+    "Parking −30/−60/−100% → 1/2/3; market-rate fee 2.",
+    "Bikes: network 600 ft, long-term storage 300 ft; showers 1%."
+   ],
+   "diagram": {
+    "id": "bars",
+    "props": {
+     "unit": "%",
+     "max": 100,
+     "color": "lt",
+     "rows": [
+      {
+       "label": "1 pt",
+       "value": 30
+      },
+      {
+       "label": "2 pts",
+       "value": 60
+      },
+      {
+       "label": "3 pts",
+       "value": 100
+      }
+     ]
+    }
+   }
+  },
+  {
+   "heading": "Electric vehicles",
+   "points": [
+    "EVSE commercial: 5% or 2 → 1; 10% or 4 → 2.",
+    "EV-ready: 10% or 10 → 1, 40 A circuits."
+   ]
+  }
+ ]
+}

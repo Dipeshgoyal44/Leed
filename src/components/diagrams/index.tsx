@@ -73,7 +73,7 @@ export function Diagram({ d, plain }: { d: DiagramRef; plain?: boolean }) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="lift relative block w-full rounded-[20px] bg-[var(--surface)] p-3 text-left active:opacity-80"
+        className="lift relative block w-full rounded-[20px] bg-[var(--surface)] px-3 pt-3 pb-9 text-left active:opacity-80"
         aria-label="Enlarge diagram"
       >
         <Comp {...(d.props ?? {})} />

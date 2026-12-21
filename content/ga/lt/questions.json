@@ -1,0 +1,1462 @@
+[
+ {
+  "id": "ga-lt-l01-q01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "recall",
+  "stem": "How many points does LT offer in BD+C: New Construction?",
+  "options": [
+   {
+    "text": "15",
+    "correct": true,
+    "why": "Right: the same in Core and Shell."
+   },
+   {
+    "text": "11",
+    "correct": false,
+    "why": "Wrong: 11 is SS."
+   },
+   {
+    "text": "10",
+    "correct": false,
+    "why": "Wrong: 10 is Project Priorities."
+   },
+   {
+    "text": "33",
+    "correct": false,
+    "why": "Wrong: 33 is EA."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "recall",
+  "stem": "What does \"previously developed\" mean in LEED v5?",
+  "options": [
+   {
+    "text": "Land already altered by paving, infrastructure or buildings before the project's permits",
+    "correct": true,
+    "why": "Right: as the v5 glossary defines it."
+   },
+   {
+    "text": "Land that has been farmed",
+    "correct": false,
+    "why": "Wrong: agricultural use doesn't count."
+   },
+   {
+    "text": "Any land with a development permit",
+    "correct": false,
+    "why": "Wrong: it must actually have been altered."
+   },
+   {
+    "text": "Land in a city",
+    "correct": false,
+    "why": "Wrong: it's about the land's history, not its location."
+   }
+  ],
+  "sources": [
+   {
+    "id": "usgbc-glossary-v5",
+    "where": "previously developed"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "recall",
+  "stem": "Under LTc1 Option 2, how far from a wetland must development stay?",
+  "options": [
+   {
+    "text": "50 ft (15 m), except for minor improvements",
+    "correct": true,
+    "why": "Right: water bodies need 100 ft."
+   },
+   {
+    "text": "100 ft (30 m)",
+    "correct": false,
+    "why": "Wrong: that's water bodies."
+   },
+   {
+    "text": "25 ft",
+    "correct": false,
+    "why": "Wrong: too close."
+   },
+   {
+    "text": "500 ft",
+    "correct": false,
+    "why": "Wrong: too far."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "analysis",
+  "stem": "Using the chart, which LT credit offers the most points?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "color": "lt",
+    "rows": [
+     {
+      "label": "Compact and Connected",
+      "value": 6
+     },
+     {
+      "label": "TDM",
+      "value": 4
+     },
+     {
+      "label": "Equitable Development",
+      "value": 2
+     },
+     {
+      "label": "Electric Vehicles",
+      "value": 2
+     },
+     {
+      "label": "Sensitive Land",
+      "value": 1
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Compact and Connected Development",
+    "correct": true,
+    "why": "Right: up to 6 of LT's 15 points."
+   },
+   {
+    "text": "Transportation Demand Management",
+    "correct": false,
+    "why": "Wrong: up to 4."
+   },
+   {
+    "text": "Electric Vehicles",
+    "correct": false,
+    "why": "Wrong: up to 2."
+   },
+   {
+    "text": "Sensitive Land Protection",
+    "correct": false,
+    "why": "Wrong: 1 point."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q05",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "recall",
+  "stem": "According to the LT overview, transportation causes about what share of global energy-related carbon emissions?",
+  "options": [
+   {
+    "text": "Nearly one-quarter",
+    "correct": true,
+    "why": "Right: which is why v5 pushes mode shift and EVs."
+   },
+   {
+    "text": "Nearly two-thirds",
+    "correct": false,
+    "why": "Wrong: two-thirds is how much transit can cut emissions per passenger-km."
+   },
+   {
+    "text": "About 5%",
+    "correct": false,
+    "why": "Wrong: far too low."
+   },
+   {
+    "text": "About half",
+    "correct": false,
+    "why": "Wrong: the guide says nearly one-quarter."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Location and Transportation: Overview"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q06",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "application",
+  "stem": "A greenfield site has a stream along one edge. The team wants LTc1 Option 2. What must it do?",
+  "options": [
+   {
+    "text": "Keep development at least 100 ft (30 m) from the stream, except minor improvements",
+    "correct": true,
+    "why": "Right: and avoid the other sensitive land types."
+   },
+   {
+    "text": "Nothing; streams aren't sensitive land",
+    "correct": false,
+    "why": "Wrong: water bodies are."
+   },
+   {
+    "text": "Keep 50 ft from the stream",
+    "correct": false,
+    "why": "Wrong: 50 ft is for wetlands."
+   },
+   {
+    "text": "It can't earn LTc1",
+    "correct": false,
+    "why": "Wrong: Option 2 is for previously undeveloped sites."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q07",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "analysis",
+  "stem": "Which LT credit is tagged with all three impact areas?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "lt",
+    "items": [
+     {
+      "t": "LTc1",
+      "s": "Ecological"
+     },
+     {
+      "t": "LTc2",
+      "s": "Quality of life"
+     },
+     {
+      "t": "LTc3",
+      "s": "All three"
+     },
+     {
+      "t": "LTc4",
+      "s": "Decarbonization · QoL"
+     },
+     {
+      "t": "LTc5",
+      "s": "Decarbonization"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "LTc3 Compact and Connected Development",
+    "correct": true,
+    "why": "Right: decarbonization, quality of life and ecological conservation."
+   },
+   {
+    "text": "LTc1 Sensitive Land Protection",
+    "correct": false,
+    "why": "Wrong: ecological only."
+   },
+   {
+    "text": "LTc5 Electric Vehicles",
+    "correct": false,
+    "why": "Wrong: decarbonization only."
+   },
+   {
+    "text": "LTc2 Equitable Development",
+    "correct": false,
+    "why": "Wrong: quality of life only."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l01-q08",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l01",
+  "level": "recall",
+  "stem": "Which is NOT a sensitive land type in LTc1 Option 2?",
+  "options": [
+   {
+    "text": "A previously developed car park",
+    "correct": true,
+    "why": "Right: that's the kind of land LT encourages building on."
+   },
+   {
+    "text": "Prime farmland",
+    "correct": false,
+    "why": "Wrong: it's sensitive land."
+   },
+   {
+    "text": "A 100-year floodplain",
+    "correct": false,
+    "why": "Wrong: it's sensitive land."
+   },
+   {
+    "text": "Habitat for an endangered species",
+    "correct": false,
+    "why": "Wrong: it's sensitive land."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "recall",
+  "stem": "How many points does brownfield remediation earn in LTc2?",
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: the LTc2 maximum."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 point is the historic location path."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: LTc2 tops out at 2."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: it's rewarded."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "recall",
+  "stem": "For LTc2 affordable rental units, what income level must they be priced for?",
+  "options": [
+   {
+    "text": "Households earning up to 60% of area median income",
+    "correct": true,
+    "why": "Right: for-sale units are up to 80% AMI."
+   },
+   {
+    "text": "Up to 80% AMI",
+    "correct": false,
+    "why": "Wrong: that's for-sale units."
+   },
+   {
+    "text": "Up to 120% AMI",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "Any income",
+    "correct": false,
+    "why": "Wrong: units must be affordable."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "recall",
+  "stem": "What share of construction jobs must go to local residents for the LTc2 support local economy path?",
+  "options": [
+   {
+    "text": "15%",
+    "correct": true,
+    "why": "Right: people living in the project's administrative district."
+   },
+   {
+    "text": "50%",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "5%",
+    "correct": false,
+    "why": "Wrong: too low."
+   },
+   {
+    "text": "100%",
+    "correct": false,
+    "why": "Wrong: far too high."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "analysis",
+  "stem": "Using the chart, which unit type has the higher income cap?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "% AMI",
+    "max": 100,
+    "color": "lt",
+    "rows": [
+     {
+      "label": "Rental",
+      "value": 60
+     },
+     {
+      "label": "For-sale",
+      "value": 80
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "For-sale units (80% AMI)",
+    "correct": true,
+    "why": "Right: rentals are capped at 60% AMI."
+   },
+   {
+    "text": "Rental units (60% AMI)",
+    "correct": false,
+    "why": "Wrong: 60% is lower than 80%."
+   },
+   {
+    "text": "They're the same",
+    "correct": false,
+    "why": "Wrong: 60% vs 80%."
+   },
+   {
+    "text": "Neither has a cap",
+    "correct": false,
+    "why": "Wrong: both are capped."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q05",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "recall",
+  "stem": "How long must LTc2 affordable rental units stay affordable?",
+  "options": [
+   {
+    "text": "At least 15 years",
+    "correct": true,
+    "why": "Right."
+   },
+   {
+    "text": "5 years",
+    "correct": false,
+    "why": "Wrong: 15 years."
+   },
+   {
+    "text": "Until the building is sold",
+    "correct": false,
+    "why": "Wrong: a fixed minimum of 15 years."
+   },
+   {
+    "text": "50 years",
+    "correct": false,
+    "why": "Wrong: 15 years."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q06",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "application",
+  "stem": "A contractor enrols apprentices who work 18% of total construction hours. What can the project earn?",
+  "options": [
+   {
+    "text": "2 points under LTc2 Option 3 Equitable Construction",
+    "correct": true,
+    "why": "Right: 15% or more qualifies."
+   },
+   {
+    "text": "1 point",
+    "correct": false,
+    "why": "Wrong: Option 3 is worth 2."
+   },
+   {
+    "text": "Nothing; apprentices don't count",
+    "correct": false,
+    "why": "Wrong: registered apprenticeships are the job-skills route."
+   },
+   {
+    "text": "An Innovation point only",
+    "correct": false,
+    "why": "Wrong: it's part of LTc2."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q07",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "analysis",
+  "stem": "Which LTc2 route earns the fewest points?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "lt",
+    "items": [
+     {
+      "t": "Brownfield remediation",
+      "tag": "2"
+     },
+     {
+      "t": "Historic location",
+      "tag": "1"
+     },
+     {
+      "t": "Support local economy",
+      "tag": "1"
+     },
+     {
+      "t": "Affordable housing",
+      "tag": "2"
+     },
+     {
+      "t": "Equitable construction",
+      "tag": "2"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "Historic location",
+    "correct": true,
+    "why": "Right: 1 point."
+   },
+   {
+    "text": "Brownfield remediation",
+    "correct": false,
+    "why": "Wrong: 2 points."
+   },
+   {
+    "text": "Equitable construction",
+    "correct": false,
+    "why": "Wrong: 2 points."
+   },
+   {
+    "text": "Location-efficient affordable housing",
+    "correct": false,
+    "why": "Wrong: 2 points."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02-q08",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l02",
+  "level": "recall",
+  "stem": "What qualifies a site as a brownfield for LTc2?",
+  "options": [
+   {
+    "text": "Identified soil or groundwater contamination that the authority requires (or confirms) be remediated",
+    "correct": true,
+    "why": "Right: and remediation is done to the authority's satisfaction."
+   },
+   {
+    "text": "Any site with old buildings",
+    "correct": false,
+    "why": "Wrong: contamination must be identified."
+   },
+   {
+    "text": "A site next to a factory",
+    "correct": false,
+    "why": "Wrong: proximity isn't enough."
+   },
+   {
+    "text": "Any previously developed site",
+    "correct": false,
+    "why": "Wrong: that's LTc1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "recall",
+  "stem": "Within what walking distance of a passenger rail station must a functional entry be for LTc3 Access to Transit?",
+  "options": [
+   {
+    "text": "0.5 mi (800 m)",
+    "correct": true,
+    "why": "Right: bus and streetcar stops use 0.25 mi."
+   },
+   {
+    "text": "0.25 mi (400 m)",
+    "correct": false,
+    "why": "Wrong: that's for bus and streetcar stops."
+   },
+   {
+    "text": "1 mi",
+    "correct": false,
+    "why": "Wrong: too far."
+   },
+   {
+    "text": "0.1 mi",
+    "correct": false,
+    "why": "Wrong: too close."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "analysis",
+  "stem": "A site has 170 weekday and 125 weekend transit trips. Using the chart, how many points?",
+  "diagram": {
+   "id": "rows",
+   "props": {
+    "color": "lt",
+    "items": [
+     {
+      "t": "72 weekday / 30 weekend",
+      "tag": "1"
+     },
+     {
+      "t": "132 / 78",
+      "tag": "2"
+     },
+     {
+      "t": "160 / 120",
+      "tag": "3"
+     },
+     {
+      "t": "360 / 216",
+      "tag": "4"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "3",
+    "correct": true,
+    "why": "Right: it meets 160/120 but not 360/216."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 4 needs 360 weekday and 216 weekend."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: it clears the 160/120 threshold."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: it clears higher thresholds."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "recall",
+  "stem": "What Walk Score earns 3 points in LTc3 Option 3?",
+  "options": [
+   {
+    "text": "80 or more",
+    "correct": true,
+    "why": "Right: 60–69 earns 1, 70–79 earns 2."
+   },
+   {
+    "text": "70 or more",
+    "correct": false,
+    "why": "Wrong: 70–79 earns 2."
+   },
+   {
+    "text": "90 or more",
+    "correct": false,
+    "why": "Wrong: 80 is enough."
+   },
+   {
+    "text": "60 or more",
+    "correct": false,
+    "why": "Wrong: 60–69 earns 1."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "application",
+  "stem": "Within half a mile are four restaurants, one pharmacy and one bank. How many uses can be counted?",
+  "options": [
+   {
+    "text": "4: two restaurants, the pharmacy and the bank",
+    "correct": true,
+    "why": "Right: no more than two per use type."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: only two restaurants count."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: two restaurants count, not one."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: different use types each count."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q05",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "recall",
+  "stem": "How many of the five use categories must counted uses cover in LTc3 Option 3?",
+  "options": [
+   {
+    "text": "At least three",
+    "correct": true,
+    "why": "Right: food retail, community-serving retail, services, civic and community facilities, community anchor uses."
+   },
+   {
+    "text": "All five",
+    "correct": false,
+    "why": "Wrong: three is enough."
+   },
+   {
+    "text": "One",
+    "correct": false,
+    "why": "Wrong: at least three."
+   },
+   {
+    "text": "Two",
+    "correct": false,
+    "why": "Wrong: at least three."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q06",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "analysis",
+  "stem": "A Walk Score of 74 earns how many points?",
+  "diagram": {
+   "id": "scale",
+   "props": {
+    "unit": "",
+    "min": 50,
+    "max": 100,
+    "ticks": [
+     60,
+     70,
+     80,
+     100
+    ],
+    "marker": 74,
+    "segments": [
+     {
+      "from": 50,
+      "to": 60,
+      "label": "0",
+      "tone": "muted"
+     },
+     {
+      "from": 60,
+      "to": 70,
+      "label": "1",
+      "tone": "lt"
+     },
+     {
+      "from": 70,
+      "to": 80,
+      "label": "2",
+      "tone": "lt"
+     },
+     {
+      "from": 80,
+      "to": 100,
+      "label": "3",
+      "tone": "lt"
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "2",
+    "correct": true,
+    "why": "Right: 70–79."
+   },
+   {
+    "text": "1",
+    "correct": false,
+    "why": "Wrong: 1 is for 60–69."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 needs 80+."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: 74 qualifies."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q07",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "recall",
+  "stem": "When can a planned transit stop count for LTc3?",
+  "options": [
+   {
+    "text": "If it's sited, funded and under construction by the certificate of occupancy and complete within 24 months",
+    "correct": true,
+    "why": "Right: otherwise it can't count."
+   },
+   {
+    "text": "If it appears in any city plan",
+    "correct": false,
+    "why": "Wrong: it must be funded and under construction."
+   },
+   {
+    "text": "Never",
+    "correct": false,
+    "why": "Wrong: qualifying planned stops count."
+   },
+   {
+    "text": "If the developer lobbies for it",
+    "correct": false,
+    "why": "Wrong: not a criterion."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03-q08",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l03",
+  "level": "recall",
+  "stem": "What's the maximum number of points in LTc3 for New Construction?",
+  "options": [
+   {
+    "text": "6",
+    "correct": true,
+    "why": "Right: options combine up to 6."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "why": "Wrong: 4 is the transit option maximum."
+   },
+   {
+    "text": "9",
+    "correct": false,
+    "why": "Wrong: options add past 6, but the credit caps at 6."
+   },
+   {
+    "text": "15",
+    "correct": false,
+    "why": "Wrong: 15 is all of LT."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "analysis",
+  "stem": "A project provides 35% fewer parking spaces than the base ratios. Using the chart, how many points?",
+  "diagram": {
+   "id": "bars",
+   "props": {
+    "unit": "%",
+    "max": 100,
+    "color": "lt",
+    "rows": [
+     {
+      "label": "1 point",
+      "value": 30
+     },
+     {
+      "label": "2 points",
+      "value": 60
+     },
+     {
+      "label": "3 points",
+      "value": 100
+     }
+    ]
+   }
+  },
+  "options": [
+   {
+    "text": "1",
+    "correct": true,
+    "why": "Right: 30% earns 1; 60% is needed for 2."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 needs 60%."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 is for no parking."
+   },
+   {
+    "text": "0",
+    "correct": false,
+    "why": "Wrong: 35% clears 30%."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "recall",
+  "stem": "What does a TDM assessment estimate first?",
+  "options": [
+   {
+    "text": "Annual vehicle miles travelled (VMT) by regular building occupants",
+    "correct": true,
+    "why": "Right: then baseline and proposed carbon."
+   },
+   {
+    "text": "The number of parking spaces needed",
+    "correct": false,
+    "why": "Wrong: parking uses ITE base ratios in Option 1."
+   },
+   {
+    "text": "The project's energy use",
+    "correct": false,
+    "why": "Wrong: that's EA."
+   },
+   {
+    "text": "Construction truck trips",
+    "correct": false,
+    "why": "Wrong: it's about occupants' travel."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "recall",
+  "stem": "How far from a functional entry may long-term bicycle storage be in LTc4?",
+  "options": [
+   {
+    "text": "300 ft (90 m)",
+    "correct": true,
+    "why": "Right: short-term racks can be up to 600 ft from a main entrance."
+   },
+   {
+    "text": "600 ft (180 m)",
+    "correct": false,
+    "why": "Wrong: that's short-term storage."
+   },
+   {
+    "text": "0.25 mi",
+    "correct": false,
+    "why": "Wrong: too far."
+   },
+   {
+    "text": "50 ft",
+    "correct": false,
+    "why": "Wrong: closer than required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "recall",
+  "stem": "What share of regular building occupants do LTc4 showers and changing facilities serve?",
+  "options": [
+   {
+    "text": "1%",
+    "correct": true,
+    "why": "Right: with extra rules for large occupancies."
+   },
+   {
+    "text": "5%",
+    "correct": false,
+    "why": "Wrong: 5% is long-term bike storage for commercial projects."
+   },
+   {
+    "text": "10%",
+    "correct": false,
+    "why": "Wrong: too high."
+   },
+   {
+    "text": "15%",
+    "correct": false,
+    "why": "Wrong: 15% is residential long-term bike storage."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q05",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "analysis",
+  "stem": "A commercial project with 30 parking spaces installs 2 EV chargers. Using the diagram, what does LTc5 Option 1 earn?",
+  "diagram": {
+   "id": "compare",
+   "props": {
+    "left": {
+     "title": "1 point",
+     "tone": "lt",
+     "items": [
+      "5% of spaces or 2, whichever is greater"
+     ]
+    },
+    "right": {
+     "title": "2 points",
+     "tone": "lt",
+     "items": [
+      "10% of spaces or 4, whichever is greater"
+     ]
+    }
+   }
+  },
+  "options": [
+   {
+    "text": "1 point: at least 2 spaces (and 5% of 30 is 1.5)",
+    "correct": true,
+    "why": "Right: 2 points would need 10% or at least 4."
+   },
+   {
+    "text": "2 points",
+    "correct": false,
+    "why": "Wrong: 2 points needs at least 4 spaces here."
+   },
+   {
+    "text": "0 points",
+    "correct": false,
+    "why": "Wrong: 2 spaces meets the 1-point minimum."
+   },
+   {
+    "text": "It depends on the car brands",
+    "correct": false,
+    "why": "Wrong: irrelevant."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q06",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "recall",
+  "stem": "What must an LTc5 EV-ready space provide?",
+  "options": [
+   {
+    "text": "A full circuit at 208–240 V with 40-amp panel capacity, ending in a junction box or outlet",
+    "correct": true,
+    "why": "Right: ready for a charger to be added."
+   },
+   {
+    "text": "A sign saying \"EV only\"",
+    "correct": false,
+    "why": "Wrong: the circuit is what matters."
+   },
+   {
+    "text": "An installed Level 1 charger",
+    "correct": false,
+    "why": "Wrong: that isn't EV-ready as defined."
+   },
+   {
+    "text": "Solar panels over the space",
+    "correct": false,
+    "why": "Wrong: not required."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q07",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "application",
+  "stem": "A project charges for parking at below the local market rate. Can it earn the LTc4 parking fee path?",
+  "options": [
+   {
+    "text": "No: the fee must be at least the local market rate",
+    "correct": true,
+    "why": "Right: a discounted fee doesn't qualify."
+   },
+   {
+    "text": "Yes: any fee qualifies",
+    "correct": false,
+    "why": "Wrong: it must match or exceed the market rate."
+   },
+   {
+    "text": "Yes, if it's charged daily",
+    "correct": false,
+    "why": "Wrong: frequency isn't the issue."
+   },
+   {
+    "text": "Only for Core and Shell",
+    "correct": false,
+    "why": "Wrong: the rule is the same."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04-q08",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "lessonId": "ga-lt-l04",
+  "level": "recall",
+  "stem": "What's the maximum number of LTc4 points?",
+  "options": [
+   {
+    "text": "4",
+    "correct": true,
+    "why": "Right: parking and active travel options combine up to 4."
+   },
+   {
+    "text": "6",
+    "correct": false,
+    "why": "Wrong: 6 is LTc3."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "why": "Wrong: 3 is the most from parking alone."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "why": "Wrong: 2 is LTc5."
+   }
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

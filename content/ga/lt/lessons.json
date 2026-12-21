@@ -1,0 +1,789 @@
+[
+ {
+  "id": "ga-lt-l01",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "order": 1,
+  "title": "Location comes first",
+  "subtitle": "Why LT matters, and protecting sensitive land",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Where you build decides a lot",
+    "body": [
+     "A project's location shapes how people get there, who can use it, and what it does to local land and resources. [[LT]] is the **third-largest** category in v5.",
+     "**Transportation** causes nearly **one-quarter** of global energy-related carbon emissions. Buses and trains can cut emissions by **up to two-thirds** per passenger-kilometre compared with private cars."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Compact and connected",
+       "tone": "ok",
+       "icon": "train",
+       "items": [
+        "Transit, walking, cycling",
+        "Uses existing infrastructure"
+       ]
+      },
+      "right": {
+       "title": "Sprawl",
+       "tone": "bad",
+       "icon": "car",
+       "items": [
+        "Car dependence",
+        "Eats habitat and farmland"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Where LT's 15 points sit",
+    "body": [
+     "[[LT]] has **no prerequisites** and **15 points** in both New Construction and Core and Shell.",
+     "The biggest credit is **LTc3 Compact and Connected Development** with up to **6 points**."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "LT credits, points",
+      "color": "lt",
+      "rows": [
+       {
+        "label": "Compact and Connected Development",
+        "value": 6,
+        "highlight": true
+       },
+       {
+        "label": "Transportation Demand Management",
+        "value": 4
+       },
+       {
+        "label": "Equitable Development",
+        "value": 2
+       },
+       {
+        "label": "Electric Vehicles",
+        "value": 2
+       },
+       {
+        "label": "Sensitive Land Protection",
+        "value": 1
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "LTc1: build on land that's already been used",
+    "body": [
+     "**Option 1 (1 point):** put the development footprint on **previously developed** land, meaning land already altered by paving, infrastructure or buildings.",
+     "**Option 2 (1 point):** on undeveloped land, avoid **sensitive land**: prime farmland, floodplains, notable habitat, land within **100 ft (30 m) of water bodies** or **50 ft (15 m) of wetlands**, and protect a share of **steep slopes**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "lt",
+      "cols": 2,
+      "items": [
+       {
+        "t": "Prime farmland",
+        "icon": "leaf"
+       },
+       {
+        "t": "Floodplain",
+        "s": "1% annual chance",
+        "icon": "water"
+       },
+       {
+        "t": "Notable habitat",
+        "s": "Threatened species",
+        "icon": "tree"
+       },
+       {
+        "t": "Water bodies",
+        "s": "Within 100 ft",
+        "icon": "drop"
+       },
+       {
+        "t": "Wetlands",
+        "s": "Within 50 ft",
+        "icon": "drop"
+       },
+       {
+        "t": "Steep slopes",
+        "s": "Protect 40–60%",
+        "icon": "map"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Impact areas in LT",
+    "body": [
+     "**LTc1** sensitive land: ecological conservation. **LTc2** equitable development: quality of life.",
+     "**LTc3** compact and connected: **all three**. **LTc4** [[TDM]]: decarbonization and quality of life. **LTc5** EVs: decarbonization."
+    ],
+    "diagram": {
+     "id": "rows",
+     "props": {
+      "color": "lt",
+      "items": [
+       {
+        "t": "LTc1 Sensitive Land",
+        "s": "Ecological",
+        "color": "eco"
+       },
+       {
+        "t": "LTc2 Equitable Development",
+        "s": "Quality of life",
+        "color": "qol"
+       },
+       {
+        "t": "LTc3 Compact and Connected",
+        "s": "All three",
+        "color": "lt"
+       },
+       {
+        "t": "LTc4 TDM",
+        "s": "Decarbonization · quality of life",
+        "color": "decarb"
+       },
+       {
+        "t": "LTc5 Electric Vehicles",
+        "s": "Decarbonization",
+        "color": "decarb"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Why Hollin Yard is where it is",
+    "body": [
+     "The client looked at two sites: a field on the edge of town and the old car-repair yard near the rail station. The field is cheaper but is **prime farmland**, and part of it is within 100 ft of a stream.",
+     "The repair yard was paved and built on decades ago, so it's **previously developed**: **LTc1 Option 1, 1 point**. It also sets up points in LTc3 for transit and walkability."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"LT has a prerequisite for location.\"",
+      "fix": "[[LT]] has no prerequisites in v5 [[BD+C]]."
+     },
+     {
+      "trap": "\"Any land with a permit is previously developed.\"",
+      "fix": "It must actually have been altered by paving, infrastructure or buildings; farmland and forestry don't count."
+     },
+     {
+      "trap": "\"Wetlands and water bodies use the same buffer.\"",
+      "fix": "Water bodies 100 ft (30 m); wetlands 50 ft (15 m)."
+     },
+     {
+      "trap": "\"Building on farmland is fine if it's undeveloped.\"",
+      "fix": "Prime farmland is sensitive land in Option 2."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-lt-l01-q01",
+   "ga-lt-l01-q02",
+   "ga-lt-l01-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "Location and Transportation: Overview"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "Rating System Scorecards; Impact Area View"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc1 Sensitive Land Protection"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l02",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "order": 2,
+  "title": "Equitable development",
+  "subtitle": "LTc2: priority sites, housing and jobs",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Building that helps the neighbourhood",
+    "body": [
+     "LTc2 rewards projects that support local communities: building where development is harder, creating local jobs, adding affordable homes, or training construction workers.",
+     "It's worth up to **2 points**."
+    ],
+    "diagram": {
+     "id": "hub",
+     "props": {
+      "centre": "LTc2",
+      "color": "lt",
+      "items": [
+       {
+        "t": "Priority sites",
+        "icon": "pin"
+       },
+       {
+        "t": "Housing and jobs",
+        "icon": "home"
+       },
+       {
+        "t": "Equitable construction",
+        "icon": "people"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 1: priority sites",
+    "body": [
+     "**Brownfield remediation (2 points):** build on a site with identified soil or groundwater contamination that the authority requires to be cleaned up, and remediate it to their satisfaction.",
+     "**Historic location (1 point):** build in a historic district identified by the local government."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Brownfield",
+       "tone": "lt",
+       "icon": "crane",
+       "items": [
+        "Contamination identified",
+        "Remediate: 2 points"
+       ]
+      },
+      "right": {
+       "title": "Historic district",
+       "tone": "lt",
+       "icon": "building",
+       "items": [
+        "Locally identified",
+        "1 point"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 2: housing and jobs",
+    "body": [
+     "**Support local economy (1 point):** at least **15%** of construction jobs go to people living in the project's administrative district.",
+     "**Affordable housing (2 points):** at least **10%** of residential floor area as rentals for households up to **60% of area median income (AMI)**, kept affordable **15 years**, or for-sale units up to **80% AMI**, in a well-connected location."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Affordable housing price caps",
+      "unit": "% AMI",
+      "max": 100,
+      "color": "lt",
+      "rows": [
+       {
+        "label": "Rental units",
+        "value": 60
+       },
+       {
+        "label": "For-sale units",
+        "value": 80
+       }
+      ],
+      "caption": "Each type: at least 10% of residential floor area"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 3: equitable construction",
+    "body": [
+     "**2 points** for workforce training: at least **15%** of construction hours by people in registered **apprenticeship** programmes, **or** life-skills courses on site (such as financial literacy) **once a month** during construction.",
+     "Schools have extra options for sharing spaces with the public; data centres and warehouses must also stay **300 ft (90 m)** from sensitive receptors such as homes and schools."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "Job skills",
+       "tone": "lt",
+       "icon": "gear",
+       "items": [
+        "Apprentices do ≥ 15% of hours"
+       ]
+      },
+      "right": {
+       "title": "Life skills",
+       "tone": "lt",
+       "icon": "people",
+       "items": [
+        "On-site course every month"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's contaminated soil",
+    "body": [
+     "Site investigation finds oil and solvent contamination from the old repair yard. The local authority requires it to be cleaned up before building.",
+     "The contractor removes and treats the soil to the authority's satisfaction: **LTc2 Option 1, Brownfield remediation, 2 points**. That reaches LTc2's maximum."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Any old industrial site is a brownfield.\"",
+      "fix": "Contamination must be identified and remediation required (or confirmed) by the authority."
+     },
+     {
+      "trap": "\"Affordable rentals are priced for 80% AMI.\"",
+      "fix": "Rentals: up to 60% [[AMI]]. For-sale: up to 80% AMI."
+     },
+     {
+      "trap": "\"Local hiring needs 50% of jobs.\"",
+      "fix": "15% of construction jobs from the administrative district."
+     },
+     {
+      "trap": "\"Brownfield and historic district together give 3 points.\"",
+      "fix": "LTc2 is capped at 2 points."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-lt-l02-q01",
+   "ga-lt-l02-q02",
+   "ga-lt-l02-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc2 Equitable Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l03",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "order": 3,
+  "title": "Compact and connected",
+  "subtitle": "LTc3: density, transit and walkability",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "Three ways to up to 6 points",
+    "body": [
+     "**Option 1 Surrounding density (1–2):** measure existing density within **0.25 mi (400 m)** of the boundary.",
+     "**Option 2 Access to transit (1–4)** and **Option 3 Walkable location (1–3)**. Options combine up to **6 points**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "lt",
+      "cols": 1,
+      "items": [
+       {
+        "t": "Surrounding density",
+        "s": "Within 0.25 mi",
+        "badge": "1–2",
+        "icon": "building"
+       },
+       {
+        "t": "Access to transit",
+        "s": "Bus ¼ mi · rail ½ mi",
+        "badge": "1–4",
+        "icon": "train"
+       },
+       {
+        "t": "Walkable location",
+        "s": "Walk Score or nearby uses",
+        "badge": "1–3",
+        "icon": "person"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 2: access to transit",
+    "body": [
+     "A functional entry must be within **0.25 mi (400 m)** walk of bus or streetcar stops, or **0.5 mi (800 m)** of bus rapid transit, rail stations or ferry terminals.",
+     "Points depend on daily trips, **weekday and weekend**: **72/30 = 1 point, 132/78 = 2, 160/120 = 3, 360/216 = 4**. Count trips in one direction only."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Weekday trips needed",
+      "color": "lt",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 72
+       },
+       {
+        "label": "2 points",
+        "value": 132
+       },
+       {
+        "label": "3 points",
+        "value": 160
+       },
+       {
+        "label": "4 points",
+        "value": 360
+       }
+      ],
+      "caption": "Weekend minimums too: 30 · 78 · 120 · 216"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 3: walkable location",
+    "body": [
+     "Use a **Walk Score** of **60–69 (1), 70–79 (2), 80+ (3)**, **or** count publicly available uses within **0.5 mi (800 m)** walk: **4–7 (1), 8–10 (2), 11+ (3)**.",
+     "Counted uses must cover at least **3 of the 5 categories** (food retail, community-serving retail, services, civic and community facilities, community anchor uses), with no more than **2 per use type**."
+    ],
+    "diagram": {
+     "id": "scale",
+     "props": {
+      "unit": "",
+      "min": 50,
+      "max": 100,
+      "ticks": [
+       60,
+       70,
+       80,
+       100
+      ],
+      "segments": [
+       {
+        "from": 50,
+        "to": 60,
+        "label": "0",
+        "tone": "muted"
+       },
+       {
+        "from": 60,
+        "to": 70,
+        "label": "1",
+        "tone": "lt"
+       },
+       {
+        "from": 70,
+        "to": 80,
+        "label": "2",
+        "tone": "lt"
+       },
+       {
+        "from": 80,
+        "to": 100,
+        "label": "3 points",
+        "tone": "lt"
+       }
+      ],
+      "top": "Walk Score"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Don't mix these up",
+    "body": [
+     "**0.25 mi (400 m)**: bus and streetcar stops; also the radius for surrounding density.",
+     "**0.5 mi (800 m)**: rail, bus rapid transit and ferries; also the walking distance for counting uses."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "0.25 mi / 400 m",
+       "tone": "lt",
+       "icon": "car",
+       "items": [
+        "Bus, streetcar stops",
+        "Surrounding density radius"
+       ]
+      },
+      "right": {
+       "title": "0.5 mi / 800 m",
+       "tone": "lt",
+       "icon": "train",
+       "items": [
+        "Rail, BRT, ferry",
+        "Walkable uses"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's neighbourhood",
+    "body": [
+     "The rail station is a 0.4 mi walk, inside the **0.5 mi** limit. Its trains plus two bus routes give **180 weekday** and **130 weekend** trips in one direction: **3 points** for transit (short of the 360/216 needed for 4).",
+     "Within half a mile there's a supermarket, a pharmacy, a hardware store, two cafés, a bank, a gym, a hair salon, a library and a clinic: **10 uses** across four categories, so **2 points**. One point for surrounding density brings LTc3 to its **6-point** cap."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Rail stations count within 0.25 mi only.\"",
+      "fix": "Rail, [[BRT]] and ferries count within 0.5 mi; bus and streetcar within 0.25 mi."
+     },
+     {
+      "trap": "\"Count trips in both directions.\"",
+      "fix": "For public transit, count trips in one direction only."
+     },
+     {
+      "trap": "\"Five restaurants count as five uses.\"",
+      "fix": "No more than two uses of each type."
+     },
+     {
+      "trap": "\"Weekday trips alone decide the points.\"",
+      "fix": "Both weekday and weekend minimums must be met."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-lt-l03-q01",
+   "ga-lt-l03-q02",
+   "ga-lt-l03-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc3 Compact and Connected Development"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ },
+ {
+  "id": "ga-lt-l04",
+  "exam": "ga",
+  "domain": "lt",
+  "ratingSystem": "bdc",
+  "order": 4,
+  "title": "Fewer car trips, cleaner cars",
+  "subtitle": "LTc4 Transportation Demand Management and LTc5 Electric Vehicles",
+  "minutes": 5,
+  "screens": [
+   {
+    "kind": "concept",
+    "title": "LTc4 starts with an assessment",
+    "body": [
+     "Every LTc4 project first does a **transportation demand management (TDM) assessment**: estimate occupants' annual **vehicle miles travelled (VMT)** and carbon, assess [[TDM]] strategies, then estimate the reduction.",
+     "Projects in a government-mandated TDM programme, or near major transit (within **0.5 mi**) in certain project types, are exempt from the assessment."
+    ],
+    "diagram": {
+     "id": "steps",
+     "props": {
+      "color": "lt",
+      "items": [
+       {
+        "t": "Estimate annual VMT"
+       },
+       {
+        "t": "Baseline carbon"
+       },
+       {
+        "t": "Assess TDM strategies"
+       },
+       {
+        "t": "Proposed carbon"
+       },
+       {
+        "t": "Calculate the reduction"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 1: parking",
+    "body": [
+     "**Reduce parking** below base ratios (ITE Parking Generation Manual): **30% = 1 point, 60% = 2, no parking (100%) = 3**.",
+     "**Parking fee (2 points):** charge at least the **local market rate** daily, monthly or yearly."
+    ],
+    "diagram": {
+     "id": "bars",
+     "props": {
+      "title": "Parking reduction points",
+      "unit": "%",
+      "max": 100,
+      "color": "lt",
+      "rows": [
+       {
+        "label": "1 point",
+        "value": 30
+       },
+       {
+        "label": "2 points",
+        "value": 60
+       },
+       {
+        "label": "3 points",
+        "value": 100
+       }
+      ],
+      "caption": "Reduction from base parking ratios"
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "Option 2: active travel",
+    "body": [
+     "**Bike network and storage (1):** entry or storage within **600 ft (180 m)** of a bike network of at least **3 miles**; short-term racks within 600 ft of a main entrance, long-term storage within **300 ft (90 m)**.",
+     "**Showers and changing (1):** for **1%** of regular occupants. **Bike repair station (1):** tools and a pump. LTc4 caps at **4 points**."
+    ],
+    "diagram": {
+     "id": "tiles",
+     "props": {
+      "color": "lt",
+      "cols": 1,
+      "items": [
+       {
+        "t": "Bike network and storage",
+        "s": "600 ft to network · long-term ≤ 300 ft",
+        "badge": "1",
+        "icon": "bike"
+       },
+       {
+        "t": "Showers and changing",
+        "s": "1% of regular occupants",
+        "badge": "1",
+        "icon": "drop"
+       },
+       {
+        "t": "Bike maintenance",
+        "s": "Repair stand, tools, pump",
+        "badge": "1",
+        "icon": "gear"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "kind": "concept",
+    "title": "LTc5: electric vehicles",
+    "body": [
+     "**Option 1 EV supply equipment (EVSE):** Level 2 or 3 chargers, 208–240 V, smart (respond to time-of-use signals), at least one accessible. Commercial: **5% of spaces or 2 (1 point)**, **10% or 4 (2 points)**.",
+     "**Option 2 EV-ready (1 point):** full circuits with **40-amp** capacity to at least **10% of spaces or 10** (commercial). A space can't count in both options."
+    ],
+    "diagram": {
+     "id": "compare",
+     "props": {
+      "left": {
+       "title": "EVSE installed",
+       "tone": "lt",
+       "icon": "plug",
+       "items": [
+        "Commercial 5% or 2 → 1",
+        "10% or 4 → 2"
+       ]
+      },
+      "right": {
+       "title": "EV-ready",
+       "tone": "lt",
+       "icon": "bolt",
+       "items": [
+        "Circuit to the space",
+        "10% or 10 → 1"
+       ]
+      }
+     }
+    }
+   },
+   {
+    "kind": "example",
+    "title": "Hollin Yard's car park",
+    "body": [
+     "The ITE base ratio suggests 120 spaces. Because the station is so close, the team builds **45**, a **62.5%** reduction: **2 points**. They add secure bike storage near the entrance, showers and lockers, and a repair stand: **2 more**, reaching LTc4's **4-point** cap.",
+     "Of the 45 spaces, **5** get smart Level 2 chargers (over 10% and at least 4): **LTc5, 2 points**."
+    ]
+   },
+   {
+    "kind": "traps",
+    "title": "Exam traps",
+    "body": [],
+    "traps": [
+     {
+      "trap": "\"Reducing parking 50% earns 2 points.\"",
+      "fix": "30% earns 1; 60% earns 2; no parking earns 3."
+     },
+     {
+      "trap": "\"Long-term bike storage can be 600 ft away.\"",
+      "fix": "Long-term storage within 300 ft (90 m); short-term within 600 ft (180 m)."
+     },
+     {
+      "trap": "\"Count a charger in both EVSE and EV-ready.\"",
+      "fix": "A space with installed [[EVSE]] can't also count as EV-ready."
+     },
+     {
+      "trap": "\"Any charger counts.\"",
+      "fix": "Level 2 or 3, 208–240 V, with connected (smart) functionality."
+     }
+    ]
+   }
+  ],
+  "check": [
+   "ga-lt-l04-q01",
+   "ga-lt-l04-q02",
+   "ga-lt-l04-q03"
+  ],
+  "sources": [
+   {
+    "id": "rg-bdc",
+    "where": "LTc4 Transportation Demand Management"
+   },
+   {
+    "id": "rg-bdc",
+    "where": "LTc5 Electric Vehicles"
+   }
+  ],
+  "lastChecked": "2026-12-21",
+  "status": "verified"
+ }
+]

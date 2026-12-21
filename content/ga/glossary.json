@@ -1131,6 +1131,194 @@
     "status": "verified"
   },
   {
+    "term": "previously developed",
+    "definition": "Land altered by paving, infrastructure or buildings before the project's construction permit; not farmland, forestry or protected natural land.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "Glossary"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "greenfield",
+    "definition": "Land that hasn't been graded, compacted, cleared or disturbed and that supports (or could support) open space, habitat or natural hydrology.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "greenfield"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "floodplain",
+    "definition": "Land subject to flooding; in LTc1, an area with a 1% or greater chance of flooding each year (100-year floodplain) where no legal map exists.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc1 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "single-occupancy vehicle",
+    "abbr": "SOV",
+    "definition": "A vehicle carrying only its driver.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LT Overview"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "brownfield",
+    "definition": "Land where contamination has been identified and remediation is required or confirmed by the relevant authority.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc2 Option 1"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "area median income",
+    "abbr": "AMI",
+    "definition": "The middle household income for an area, used to set affordable housing prices.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc2 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "functional entry",
+    "definition": "An exterior pedestrian door that all occupants can use; it may or may not be the main entrance.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "usgbc-glossary-v5",
+      "where": "functional entry"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "bus rapid transit",
+    "abbr": "BRT",
+    "definition": "A bus system with features such as dedicated lanes that make it faster and more reliable than regular buses.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "Walk Score",
+    "definition": "A third-party score (0–100) of how walkable a location is, used in LTc3 Option 3.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc3 Option 3"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "transportation demand management",
+    "abbr": "TDM",
+    "definition": "Strategies that reduce single-occupancy car trips, such as limited parking, transit support and cycling facilities.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "vehicle miles traveled",
+    "abbr": "VMT",
+    "definition": "The total distance driven by vehicles, used to estimate transport emissions.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc4"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "electric vehicle supply equipment",
+    "abbr": "EVSE",
+    "definition": "Equipment that charges electric vehicles; LTc5 requires Level 2 or 3, 208–240 V and smart functions.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc5"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
+    "term": "EV-ready",
+    "definition": "A parking space with a complete circuit (208–240 V, 40 A) ready for a charger to be installed.",
+    "exam": [
+      "ga",
+      "ap-bdc"
+    ],
+    "source": {
+      "id": "rg-bdc",
+      "where": "LTc5 Option 2"
+    },
+    "lastChecked": "2026-12-21",
+    "status": "verified"
+  },
+  {
     "term": "embodied carbon",
     "definition": "Greenhouse gas emissions from extracting, manufacturing, transporting, installing and disposing of building products.",
     "exam": [
