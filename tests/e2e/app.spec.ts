@@ -28,7 +28,7 @@ async function doLesson(page: Page, id: string) {
 
 // Behave like the app opened from the Home Screen, so the one-time install guide stays out of the way.
 test.beforeEach(async ({ page }, info) => {
-  if (info.title.includes('install guide')) return;
+  if (info.title.includes('install guide') || info.title.includes('browser tab')) return;
   await page.addInitScript(() => Object.defineProperty(navigator, 'standalone', { get: () => true }));
 });
 
@@ -118,4 +118,23 @@ test('works offline after the first visit, and an update keeps progress', async 
   } finally {
     writeFileSync(swPath, original);
   }
+});
+
+test('in a browser tab with progress, Today and Settings warn to use the Home Screen app', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('Add LEED Sprout to your Home Screen')).toBeVisible();
+  await page.getByRole('button', { name: /close|done|got it/i }).first().click();
+  await doLesson(page, 'ga-proc-l01');
+  await page.goto('/');
+  await expect(page.getByText('You’re in a browser tab.')).toBeVisible();
+  await page.goto('/settings/');
+  await expect(page.getByTestId('storage-status')).toContainText('Open from your Home Screen');
+});
+
+test('from the Home Screen, Settings says progress is saved and Today shows no tab warning', async ({ page }) => {
+  await doLesson(page, 'ga-proc-l01');
+  await page.goto('/');
+  await expect(page.getByText('You’re in a browser tab.')).toHaveCount(0);
+  await page.goto('/settings/');
+  await expect(page.getByTestId('storage-status')).toContainText('Saved on this iPhone');
 });

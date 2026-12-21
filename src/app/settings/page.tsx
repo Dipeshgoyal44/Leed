@@ -6,6 +6,7 @@ import { InstallSteps } from '@/components/InstallSteps';
 import * as db from '@/lib/db';
 import { EXAM_NAMES } from '@/lib/domains';
 import type { ExamId } from '@/lib/types';
+import { useStorageStatus } from '@/lib/storageStatus';
 
 function Segmented<T extends string | number>({ value, options, onChange, label }: { value: T; options: { v: T; l: string }[]; onChange: (v: T) => void; label: string }) {
   return (
@@ -31,6 +32,7 @@ export default function Settings() {
   const [install, setInstall] = useState(false);
   const [pendingImport, setPendingImport] = useState<db.Backup | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const storage = useStorageStatus();
   if (!ready) return <Page title="Settings">{null}</Page>;
 
   const exportNow = async () => {
@@ -113,6 +115,26 @@ export default function Settings() {
         title="Backup"
         footer={settings.lastBackupAt ? `Last backup: ${new Date(settings.lastBackupAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}` : 'No backup yet. iPhone can clear website data, so a backup protects your progress.'}
       >
+        {storage ? (
+          <div data-testid="storage-status" className="border-b border-[var(--hairline)]/60 px-4 py-3">
+            {storage.standalone ? (
+              <>
+                <p className="font-semibold">✓ Saved on this iPhone</p>
+                <p className="t-foot mt-1">
+                  You’re using the Home Screen app, the safest place for your progress.
+                  {storage.persisted ? ' The phone has also agreed to keep it when storage runs low.' : ''} A backup still helps if the phone is lost or reset.
+                </p>
+              </>
+            ) : (
+              <>
+                <p className="font-semibold">⚠ Open from your Home Screen</p>
+                <p className="t-foot mt-1">
+                  You’re in a browser tab. On iPhone, progress made in a Safari tab is kept apart from the Home Screen app and Safari may clear it if the site isn’t used for a while. Use the Home Screen icon so progress stays in one safe place.
+                </p>
+              </>
+            )}
+          </div>
+        ) : null}
         <Row onClick={exportNow}>Back up progress</Row>
         <Row onClick={() => fileRef.current?.click()}>Restore from a backup…</Row>
         <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" onChange={(e) => onFile(e.target.files?.[0])} />

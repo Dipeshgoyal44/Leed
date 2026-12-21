@@ -10,6 +10,7 @@ import { addDays } from '@/lib/srs';
 import { Sprout, WeekDots, stageFor, SPROUT_STAGES } from '@/components/Sprout';
 import { DomainIcon } from '@/components/DomainIcon';
 import { Diagram } from '@/components/diagrams';
+import { useStorageStatus } from '@/lib/storageStatus';
 
 function greeting() {
   const h = new Date().getHours();
@@ -18,6 +19,7 @@ function greeting() {
 
 export default function Today() {
   const { ready, storageError, settings, items, lessons, days, today } = useApp();
+  const storage = useStorageStatus();
   if (!ready) return <Page title="Today">{null}</Page>;
 
   const exam = settings.exam;
@@ -39,6 +41,14 @@ export default function Today() {
       {storageError ? (
         <Notice>
           <strong>Progress can’t be saved in this browser mode.</strong> If you’re in Private Browsing, switch to a normal Safari tab or open the app from your Home Screen.
+        </Notice>
+      ) : null}
+      {!storageError && storage && !storage.standalone && hasProgress ? (
+        <Notice>
+          <strong>You’re in a browser tab.</strong> Open LEED Sprout from your Home Screen so your progress stays in one safe place.{' '}
+          <Link href="/settings/#backup" className="font-semibold underline">
+            Why?
+          </Link>
         </Notice>
       ) : null}
 
