@@ -99,6 +99,7 @@ for (const q of questions) {
     if (!o.why?.trim()) err(`${q.id}: option "${o.text}" has no explanation`);
     else if (o.correct && !/^Right/.test(o.why)) err(`${q.id}: correct option's explanation should start "Right"`);
     else if (!o.correct && !/^Wrong/.test(o.why)) err(`${q.id}: wrong option's explanation should start "Wrong"`);
+    else if (/^(Right|Wrong)[.:]?\s*$/.test(o.why.trim())) err(`${q.id}: option "${o.text}" needs a reason, not just "${o.why.trim()}"`);
   }
   checkText(q.id, q.stem);
 }

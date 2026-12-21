@@ -793,17 +793,17 @@
    {
     "text": "Low irrigation demand and grey infrastructure",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: grey infrastructure (pipes and drains) is what LID and GI aim to reduce."
    },
    {
     "text": "LEED innovation design and green investment",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: these aren't LEED terms."
    },
    {
     "text": "Light intensity design and glare index",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: lighting is SSc6 and EQ, not rainwater."
    }
   ],
   "sources": [
@@ -961,7 +961,7 @@
    {
     "text": "70th, 75th and 80th",
     "correct": true,
-    "why": "Right: 10 points lower than other projects."
+    "why": "Right: 10 percentile points lower than other projects."
    },
    {
     "text": "80th, 85th and 90th",
@@ -971,12 +971,12 @@
    {
     "text": "50th, 60th and 70th",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: zero lot line uses 70th, 75th and 80th."
    },
    {
     "text": "90th, 95th and 98th",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: these are higher than any SSc3 threshold."
    }
   ],
   "sources": [
@@ -1291,7 +1291,7 @@
    {
     "text": "Number of fittings, colour and cost",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: SSc6 limits light leaving the site, not fitting counts or cost."
    },
    {
     "text": "Only security lighting",
@@ -1325,7 +1325,7 @@
    {
     "text": "Pay a fee to the city",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: there's no fee path; the team adds tree canopy on site."
    },
    {
     "text": "Plant trees off site only",

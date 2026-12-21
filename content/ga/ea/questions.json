@@ -952,7 +952,7 @@
    {
     "text": "Commissioning on at least two projects of equal or larger scope and complexity",
     "correct": true,
-    "why": "Right."
+    "why": "Right: EAp3 asks for a CxP with at least two comparable commissioning projects."
    },
    {
     "text": "A LEED AP credential",
@@ -1779,7 +1779,7 @@
    {
     "text": "10 years, or prorated across 10 years for shorter contracts",
     "correct": true,
-    "why": "Right."
+    "why": "Right: EAc4 sets 10 years; a shorter contract is prorated across 10 years."
    },
    {
     "text": "1 year",

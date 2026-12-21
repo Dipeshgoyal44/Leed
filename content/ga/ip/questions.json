@@ -151,7 +151,7 @@
    {
     "text": "Higher energy use",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: a better envelope lowers loads, so energy use falls."
    },
    {
     "text": "Nothing; systems are independent",
@@ -416,12 +416,12 @@
    {
     "text": "The local utility",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: IPp3 says USGBC provides the projection, not the utility."
    },
    {
     "text": "The commissioning provider",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: the CxP verifies systems (EAp3); USGBC provides the projection."
    }
   ],
   "sources": [
@@ -549,17 +549,17 @@
    {
     "text": "WEc1 Water Metering",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: WEc1 is about water submeters and leak detection, not hazards."
    },
    {
     "text": "MRc3 Low-Emitting Materials",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: MRc3 is about product emissions, not climate hazards."
    },
    {
     "text": "LTc5 Electric Vehicles",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: LTc5 is about EV charging, not climate hazards."
    }
   ],
   "sources": [
@@ -696,7 +696,7 @@
    {
     "text": "BD+C: New Construction only",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: New Construction has no tenant guidelines prerequisite; it's Core and Shell."
    },
    {
     "text": "Both",
@@ -706,7 +706,7 @@
    {
     "text": "Neither",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: it's a Core and Shell prerequisite."
    }
   ],
   "sources": [
@@ -915,7 +915,7 @@
    {
     "text": "The tenant's energy bills",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: guidelines are shared before the lease, so there are no bills yet."
    },
    {
     "text": "A signed green lease",
@@ -925,7 +925,7 @@
    {
     "text": "A full energy model",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: guidelines describe features and fit-out advice, not a model."
    }
   ],
   "sources": [
@@ -987,7 +987,7 @@
    {
     "text": "None",
     "correct": false,
-    "why": "Wrong."
+    "why": "Wrong: every v5 item is tagged to at least one impact area."
    }
   ],
   "sources": [
